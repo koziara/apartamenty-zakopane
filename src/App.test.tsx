@@ -34,7 +34,7 @@ test('renders all six apartments and switches the home page to English', () => {
 
   expect(screen.getByRole('heading', { level: 1, name: 'Your place in Zakopane' })).toBeInTheDocument();
   expect(document.documentElement.lang).toBe('en');
-  expect(document.querySelector('.apartment-container[href="/en/Apartament/6"]')).toBeInTheDocument();
+  expect(document.querySelector('.apartment-container[href="/en/apartment/6"]')).toBeInTheDocument();
 });
 
 test('every listed apartment has text and matching photo descriptions in every language', () => {

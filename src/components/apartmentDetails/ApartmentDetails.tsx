@@ -27,7 +27,7 @@ type Item = {
 };
 
 const ApartmentDetails = () => {
-  const { t, tp, lang, intl, messages, photoAlt, apartment: apartmentText } = useI18n();
+  const { t, tp, intl, messages, photoAlt, path, apartment: apartmentText } = useI18n();
   const { id } = useParams<{ id: string }>();
   const apartmentId = id ? parseInt(id, 10) : null;
   const apartment = list.find((item: Item) => item.apartmentId === apartmentId);
@@ -104,7 +104,7 @@ useEffect(() => {
           description={meta.description}
           path={`/Apartament/${apartment.apartmentId}`}
           image={apartment.photo}
-          jsonLd={apartmentJsonLd(apartment, text, `${SITE_URL}${lang === 'pl' ? '' : `/${lang}`}/Apartament/${apartment.apartmentId}`, intl)}
+          jsonLd={apartmentJsonLd(apartment, text, new URL(path(`/Apartament/${apartment.apartmentId}`), SITE_URL).href, intl)}
         />
         <div className='details-container'>
           <Navbar />

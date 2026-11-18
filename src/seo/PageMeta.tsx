@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Lang, languages, useI18n } from '../i18n';
+import { localizePath } from '../i18n/routing';
 
 export const SITE_URL = 'https://www.apartamentydolinastrazyska.pl';
 const DEFAULT_IMAGE = '/img/og-image.jpg';
@@ -13,10 +14,7 @@ type Props = {
   noindex?: boolean;
 };
 
-const urlFor = (lang: Lang, path: string) => {
-  const prefix = lang === 'pl' ? '' : `/${lang}`;
-  return SITE_URL + (path === '/' ? `${prefix}/` : prefix + path);
-};
+const urlFor = (lang: Lang, path: string) => new URL(localizePath(path, lang), SITE_URL).href;
 
 const upsert = (tag: 'meta' | 'link', match: Record<string, string>, attrs: Record<string, string>) => {
   const selector = tag + Object.entries(match).map(([k, v]) => `[${k}="${v}"]`).join('');

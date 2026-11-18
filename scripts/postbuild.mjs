@@ -4,15 +4,10 @@ import { readFile, writeFile, mkdir, copyFile, readdir } from 'node:fs/promises'
 import { existsSync, statSync } from 'node:fs';
 import { dirname, extname, join } from 'node:path';
 import puppeteer from 'puppeteer';
+import { SITE, languages, pages, routes, localizePath, languageFromPath, fileForRoute, writeRoutingFiles } from './route-config.mjs';
 
-const SITE = 'https://www.apartamentydolinastrazyska.pl';
 const BUILD = new URL('../build/', import.meta.url).pathname;
-const apartments = JSON.parse(await readFile(new URL('../src/lists/apartmentList.json', import.meta.url), 'utf8'));
-const languages = Object.keys(JSON.parse(await readFile(new URL('../src/i18n/languageConfig.json', import.meta.url), 'utf8')));
-
-const pages = ['/', '/Rezerwacje', '/Kontakt', '/Szlaki', ...apartments.map(a => `/Apartament/${a.apartmentId}`)];
-const localizedPath = (lang, page) => (lang === 'pl' ? '' : `/${lang}`) + page;
-const routes = languages.flatMap(lang => pages.map(page => localizedPath(lang, page)));
+await writeRoutingFiles(BUILD);
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.pdf': 'application/pdf' };
 
@@ -36,10 +31,7 @@ await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const origin = `http://127.0.0.1:${server.address().port}`;
 
 const browser = await puppeteer.launch({ args: ['--no-sandbox'] });
-const fileFor = route => {
-  if (route.endsWith('/')) return join(BUILD, route, 'index.html');
-  return join(BUILD, `${route}.html`);
-};
+const fileFor = route => join(BUILD, fileForRoute(route));
 
 try {
   for (const route of routes) {
@@ -52,6 +44,13 @@ try {
     page.on('request', req => (req.url().startsWith(origin) ? req.continue() : req.abort()));
     await page.goto(origin + route, { waitUntil: 'networkidle0' });
     await page.waitForSelector('#root > *');
+    const metadata = await page.evaluate(() => ({
+      canonical: document.querySelector('link[rel="canonical"]')?.getAttribute('href'),
+      lang: document.documentElement.lang,
+    }));
+    if (metadata.canonical !== new URL(route, SITE).href || metadata.lang !== languageFromPath(route)) {
+      throw new Error(`Incorrect page metadata for ${route}: ${JSON.stringify(metadata)}`);
+    }
     const html = '<!DOCTYPE html>' + await page.evaluate(() => document.documentElement.outerHTML);
     await mkdir(dirname(fileFor(route)), { recursive: true });
     await writeFile(fileFor(route), html);
@@ -64,7 +63,7 @@ try {
 }
 
 const today = new Date().toISOString().slice(0, 10);
-const loc = (lang, page) => SITE + localizedPath(lang, page);
+const loc = (lang, page) => new URL(localizePath(page, lang), SITE).href;
 const alt = page => languages.map(l => `    <xhtml:link rel="alternate" hreflang="${l}" href="${loc(l, page)}"/>`)
   .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${loc('pl', page)}"/>`).join('\n');
 const urls = pages.flatMap(page => languages.map(lang =>

@@ -2,9 +2,10 @@
 <html lang="pl">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <link rel="icon" type="image/png" sizes="192x192" href="%PUBLIC_URL%/icon-192.png" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png">
+    <link rel="icon" href="%PUBLIC_URL%/favicon-full-logo-8278e374776b.ico" sizes="16x16 32x32 48x48 64x64" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/favicon-full-logo-8278e374776b-32.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="%PUBLIC_URL%/favicon-full-logo-8278e374776b.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/favicon-full-logo-8278e374776b-180.png">
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b1118" />
     <meta name="description" content="Komfortowe apartamenty w Zakopanem blisko Doliny Strążyskiej. Idealne dla par i rodzin. Bezpłatny parking, Wi-Fi i bliskość górskich szlaków. Sprawdź dostępność!"/>
@@ -19,7 +20,8 @@
     <script>
       // paint the right colour before React mounts (dark for the hero pages, cream for Kontakt/Rezerwacje) and start loading the hero photo early
       (function () {
-        var cream = /^\/(?:[a-z]{2}\/)?(Kontakt|Rezerwacje)(?:\/|$)/i.test(location.pathname);
+        var segments = decodeURI(location.pathname).split('/').filter(Boolean);
+        var cream = ["rezerwacje","kontakt","reservations","contact","rezervacie","foglalas","kapcsolat","rezervace","buchung","broniuvannia","rezervacija","kontaktai","kontakti","الحجوزات","اتصل-بنا"].indexOf((segments[segments.length - 1] || '').toLowerCase()) !== -1;
         document.documentElement.style.backgroundColor = cream ? '#faf8f3' : '#0b1118';
         if (!cream) {
           var l = document.createElement('link');

@@ -1,0 +1,12 @@
+{
+  "pl": { "reservations": "rezerwacje", "contact": "kontakt", "trails": "szlaki", "apartment": "apartament" },
+  "en": { "reservations": "reservations", "contact": "contact", "trails": "hiking-trails", "apartment": "apartment" },
+  "sk": { "reservations": "rezervacie", "contact": "kontakt", "trails": "turisticke-trasy", "apartment": "apartman" },
+  "hu": { "reservations": "foglalas", "contact": "kapcsolat", "trails": "turautvonalak", "apartment": "apartman" },
+  "cs": { "reservations": "rezervace", "contact": "kontakt", "trails": "turisticke-trasy", "apartment": "apartman" },
+  "de": { "reservations": "buchung", "contact": "kontakt", "trails": "wanderwege", "apartment": "ferienwohnung" },
+  "uk": { "reservations": "broniuvannia", "contact": "kontakt", "trails": "pishi-marshruty", "apartment": "apartament" },
+  "lt": { "reservations": "rezervacija", "contact": "kontaktai", "trails": "zygiu-marsrutai", "apartment": "apartamentas" },
+  "lv": { "reservations": "rezervacija", "contact": "kontakti", "trails": "pargajienu-marsruti", "apartment": "apartaments" },
+  "ar": { "reservations": "الحجوزات", "contact": "اتصل-بنا", "trails": "مسارات-المشي", "apartment": "شقة" }
+}

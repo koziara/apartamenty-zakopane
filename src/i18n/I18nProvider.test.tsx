@@ -4,6 +4,7 @@ import { I18nProvider, useI18n } from './I18nProvider';
 import { languages, Lang } from './languages';
 import type { PluralMessage } from './types';
 import LanguageSwitcher from '../elements/languageSwitcher/LanguageSwitcher';
+import routeSlugs from './routeSlugs.json';
 
 const Probe = () => {
   const { t, tp, path, dateLocale, lang } = useI18n();
@@ -35,7 +36,7 @@ test.each(Object.keys(languages) as Lang[])('%s URLs load translated messages, p
   expect(screen.getAllByRole('button')).toHaveLength(11);
   expect(document.documentElement.lang).toBe(lang);
   expect(document.documentElement.dir).toBe(language.direction);
-  expect(screen.getByRole('link')).toHaveAttribute('href', lang === 'pl' ? '/Rezerwacje' : `/${lang}/Rezerwacje`);
+  expect(screen.getByRole('link')).toHaveAttribute('href', `${lang === 'pl' ? '' : `/${lang}`}/${routeSlugs[lang].reservations}`);
   expect(screen.getByTestId('calendar')).toHaveTextContent('localized');
   const forms: PluralMessage = language.messages.rooms.guests;
   const category = new Intl.PluralRules(language.intl).select(5);
@@ -43,14 +44,14 @@ test.each(Object.keys(languages) as Lang[])('%s URLs load translated messages, p
 });
 
 test('switching languages preserves apartment, booking dates and anchor, and resets RTL', () => {
-  renderAt('/de/Apartament/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
+  renderAt('/de/ferienwohnung/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   openSwitcher();
   fireEvent.click(screen.getByRole('button', { name: 'العربية' }));
-  expect(screen.getByTestId('url')).toHaveTextContent('/ar/Apartament/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
+  expect(screen.getByTestId('url')).toHaveTextContent('/ar/شقة/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   expect(document.documentElement.dir).toBe('rtl');
   openSwitcher();
   fireEvent.click(screen.getByRole('button', { name: 'Polski' }));
-  expect(screen.getByTestId('url')).toHaveTextContent('/Apartament/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
+  expect(screen.getByTestId('url')).toHaveTextContent('/apartament/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   expect(document.documentElement.dir).toBe('ltr');
 });
 

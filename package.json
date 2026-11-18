@@ -23,7 +23,9 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
+    "dev": "react-scripts start",
     "start": "react-scripts start",
+    "prebuild": "node scripts/route-config.mjs",
     "build": "react-scripts build",
     "postbuild": "node scripts/postbuild.mjs",
     "test": "react-scripts test",

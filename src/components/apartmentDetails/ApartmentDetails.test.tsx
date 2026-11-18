@@ -19,9 +19,9 @@ beforeEach(() => {
 
 test('gallery labels are translated on load and update after changing language', () => {
   render(
-    <MemoryRouter initialEntries={['/de/Apartament/1']}>
+    <MemoryRouter initialEntries={['/de/ferienwohnung/1']}>
       <I18nProvider>
-        <Routes><Route path='/:lang/Apartament/:id' element={<ApartmentDetails />} /></Routes>
+        <Routes><Route path='/:lang/:apartmentSlug/:id' element={<ApartmentDetails />} /></Routes>
       </I18nProvider>
     </MemoryRouter>
   );

@@ -2,6 +2,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { I18nProvider, languages, Lang } from '../../i18n';
 import NearbyTrails from './NearbyTrails';
+import { localizePath } from '../../i18n/routing';
 
 beforeEach(() => {
   window.scrollTo = jest.fn();
@@ -19,7 +20,7 @@ const renderAt = (url: string) => render(
 );
 
 test.each(Object.keys(languages) as Lang[])('%s renders all eight translated trails and the supplied notes', lang => {
-  renderAt(lang === 'pl' ? '/Szlaki' : `/${lang}/Szlaki`);
+  renderAt(localizePath('/Szlaki', lang));
   const copy = languages[lang].messages.nearbyTrails;
   const cards = screen.getAllByRole('article');
   expect(cards).toHaveLength(8);
@@ -42,17 +43,20 @@ test.each(Object.keys(languages) as Lang[])('%s renders all eight translated tra
   expect(document.querySelector('meta[property="og:description"]')).toHaveAttribute('content', copy.metaDescription);
   expect(document.querySelector('meta[name="twitter:title"]')).toHaveAttribute('content', copy.metaTitle);
   expect(document.querySelector('meta[name="twitter:description"]')).toHaveAttribute('content', copy.metaDescription);
+  expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute('href', new URL(localizePath('/Szlaki', lang), 'https://www.apartamentydolinastrazyska.pl').href);
+  expect(document.querySelector('link[hreflang="en"]')).toHaveAttribute('href', 'https://www.apartamentydolinastrazyska.pl/en/hiking-trails');
+  expect(document.querySelector('link[hreflang="ar"]')).toHaveAttribute('href', new URL('/ar/مسارات-المشي', 'https://www.apartamentydolinastrazyska.pl').href);
 });
 
 test('switching to Arabic and back updates the trails, page controls and direction', () => {
-  renderAt('/en/Szlaki');
+  renderAt('/en/hiking-trails');
   expect(screen.getByRole('heading', { name: 'Strążyska Valley' })).toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Language: English' }));
   fireEvent.click(screen.getByRole('button', { name: 'العربية' }));
   expect(screen.getByRole('heading', { name: 'وادي سترونجيسكا (Dolina Strążyska)' })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'Strążyska Valley' })).not.toBeInTheDocument();
   expect(document.documentElement.dir).toBe('rtl');
-  expect(screen.getAllByRole('link', { name: 'مسارات قريبة' })[0]).toHaveAttribute('href', '/ar/Szlaki');
+  expect(screen.getAllByRole('link', { name: 'مسارات قريبة' })[0]).toHaveAttribute('href', '/ar/مسارات-المشي');
   expect(screen.getByRole('link', { name: 'استعرض الشقق' })).toHaveAttribute('href', '/ar/');
   fireEvent.click(screen.getByRole('button', { name: `${languages.ar.messages.language.label}: العربية` }));
   fireEvent.click(screen.getByRole('button', { name: 'Polski' }));

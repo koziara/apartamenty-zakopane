@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import type { DayPickerProps } from 'react-day-picker';
 import { DEFAULT_LANG, Lang, languages } from './languages';
 import type { ApartmentText, Messages, MessagePath, PluralMessage, PluralPath } from './types';
+import { languageFromPath, localizePath } from './routing';
 
 type Vars = Record<string, string | number>;
 
@@ -22,22 +23,6 @@ type I18n = {
 
 const I18nContext = createContext<I18n | null>(null);
 
-// the language lives in the URL: the default language has no prefix, every other one gets /<code>
-const langFromPath = (pathname: string): Lang => {
-  const first = pathname.split('/')[1];
-  return first !== DEFAULT_LANG && Object.prototype.hasOwnProperty.call(languages, first) ? first as Lang : DEFAULT_LANG;
-};
-
-const withLang = (lang: Lang, to: string) => {
-  if (lang === DEFAULT_LANG || !to.startsWith('/')) return to;
-  return to === '/' ? `/${lang}/` : to.startsWith('/?') ? `/${lang}/${to.slice(1)}` : `/${lang}${to}`;
-};
-
-const stripLang = (pathname: string) => {
-  const lang = langFromPath(pathname);
-  return lang === DEFAULT_LANG ? pathname : pathname.slice(lang.length + 1) || '/';
-};
-
 const lookup = (messages: unknown, path: string) =>
   path.split('.').reduce<any>((node, key) => node?.[key], messages);
 
@@ -47,10 +32,10 @@ const fill = (text: string, vars?: Vars) =>
 export const I18nProvider = ({ children }: { children: ReactNode }) => {
   const { pathname, search, hash } = useLocation();
   const navigate = useNavigate();
-  const lang = langFromPath(pathname);
+  const lang = languageFromPath(pathname) as Lang;
 
   const setLang = useCallback((next: Lang) => {
-    navigate(withLang(next, stripLang(pathname)) + search + hash);
+    navigate(localizePath(pathname, next) + search + hash);
   }, [navigate, pathname, search, hash]);
 
   const value = useMemo<I18n>(() => {
@@ -64,7 +49,7 @@ export const I18nProvider = ({ children }: { children: ReactNode }) => {
     return {
       lang,
       setLang,
-      path: to => withLang(lang, to),
+      path: to => localizePath(to, lang),
       messages,
       intl,
       direction,
