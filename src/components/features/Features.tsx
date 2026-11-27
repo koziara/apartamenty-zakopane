@@ -25,7 +25,7 @@ const Features = () => {
             const { title, text } = messages.facilities.items[key];
             return (
             <li key={key}>
-              <img className='facilities-grid__icon' src={icon} alt='' draggable={false} />
+              <img className='facilities-grid__icon' src={icon} alt='' draggable={false} loading='lazy' decoding='async' />
               <h3>{title}</h3>
               <p>{text}</p>
             </li>

@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
-
 .header-container
 {
     --hero-gold: #c9964f;
@@ -10,8 +8,10 @@
     position: relative;
     width: 100%;
     min-height: 100vh;
+    min-height: 100svh; /* the small viewport keeps the search form clear of a phone's browser toolbar */
     z-index: 500;
-    background-color: #0b1118;
+    /* tiny blurred copy of the photo: the first paint already has the right colours while the real one loads */
+    background: #0b1118 url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAArAEADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAgMEAQAFBv/EACoQAAEEAQMDAwMFAAAAAAAAAAEAAgMREgQhMSJBYRNRcQUjMjNCYpGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGREBAQEBAQEAAAAAAAAAAAAAAAERAkES/9oADAMBAAIRAxEAPwD4gBFSwI6QDSw7CykyyOEpDSaAXAyStLQ0bbk9gE1Tc245ZCvdTyagn8NgO/uumiLNR6J24snakWohjje5jJDbdjdUf6WfqGU5rg5oI7rrSoY5GR25pwJ2KMlWXQZOLST2CUycuc4Dc3t8JoiknBbHgQBZyNKWEGOaiBfcHhLTDjISTbaiJF4gkfPkrXywtk+047iiSKpLkmIc/qaeoUAlSPDjle9e1LMWqHROdOGve05b3V2FTHpTIXYzRHjpIo0P8UXrj1w4EuAAAJ8K2CGSd0uoicGguPTV+VmzpqWNGlkjhlAa8ZVRYbaflSXzfI5VuhbIJpXEh23F+V52q/WkFfuJtXjfUueLG6osNY7eEEg08pJMZB/i5TOK0HhaxGPgZfQ4/DkoxOHIJVDwMSe6S17gdiUQusTSs02ow074xK5pJsCuUGRPO6bpwBIHACwbBpNFunkeyTRu9QiORxa4X8KX6tE6DVyx1QNOrnsvVhOTMi1t+4aAp9bK90UgJsYnkKD/2Q==") center 25% / cover no-repeat;
     isolation: isolate;
     overflow: hidden;
     display: flex;
@@ -27,17 +27,42 @@
     inset: -10vh 0 -5vh 0; /* lower the photo while keeping extra room for parallax */
     z-index: -1;
     background: url("/public/img/house.webp") center calc(25%) / cover no-repeat;
-    will-change: transform, filter;
+    will-change: transform, opacity;
     animation:
         hero-zoom 4.5s cubic-bezier(0.16, 1, 0.3, 1) both,
         hero-drift 24s ease-in-out 4.5s infinite alternate;
 }
 
-/* starts dark and slightly too close, then opens up into the full-colour photo */
+/* fades in over the dark preview, slightly too close, then settles into place */
 @keyframes hero-zoom
 {
-    from { transform: scale(1.18); filter: brightness(0.45) saturate(0.8); }
-    to { transform: scale(1); filter: brightness(1) saturate(1); }
+    from { transform: scale(1.16); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes hero-fade
+{
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* index.html adds hero-gate and then photo-ready / text-ready, so the photo and the text start when they can be seen */
+html.hero-gate:not(.photo-ready) .header-container::after
+{
+    opacity: 0;
+    animation: none;
+}
+
+html.hero-gate:not(.text-ready) .header-container_content > *,
+html.hero-gate:not(.text-ready) .header-container .navbar-container
+{
+    opacity: 0;
+    animation: none;
+}
+
+html.hero-gate.text-ready .header-container .navbar-container
+{
+    animation: hero-fade 800ms ease-out both;
 }
 
 /* afterwards the photo keeps breathing very slowly so the page never feels frozen */
@@ -245,6 +270,7 @@
     .header-container::after
     {
         inset: 0;
+        background-image: url("/public/img/house-mobile.webp");
         animation: hero-zoom 4.5s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
     /* width:100% plus side margins overflowed the viewport, cutting off text and the form */

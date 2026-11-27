@@ -11,9 +11,14 @@ await writeRoutingFiles(BUILD);
 
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.pdf': 'application/pdf' };
 
-// the hero preload must request the same hashed file the CSS uses, or the browser downloads it twice
-const hero = (await readdir(join(BUILD, 'static/media'))).find(f => /^house\..+\.webp$/.test(f));
-if (hero) await writeFile(join(BUILD, 'index.html'), (await readFile(join(BUILD, 'index.html'), 'utf8')).replace('/img/house.webp', `/static/media/${hero}`));
+// the hero preload and the intro script must request the same hashed files the CSS uses, or the browser downloads them twice
+const media = await readdir(join(BUILD, 'static/media'));
+let shellHtml = await readFile(join(BUILD, 'index.html'), 'utf8');
+for (const name of ['house', 'house-mobile']) {
+  const file = media.find(f => new RegExp(`^${name}\\.[0-9a-f]+\\.webp$`).test(f));
+  if (file) shellHtml = shellHtml.replaceAll(`/img/${name}.webp`, `/static/media/${file}`);
+}
+await writeFile(join(BUILD, 'index.html'), shellHtml);
 
 // the app shell doubles as the 404 page (see public/.htaccess)
 await copyFile(join(BUILD, 'index.html'), join(BUILD, '404.html'));
@@ -51,7 +56,23 @@ try {
     if (metadata.canonical !== new URL(route, SITE).href || metadata.lang !== languageFromPath(route)) {
       throw new Error(`Incorrect page metadata for ${route}: ${JSON.stringify(metadata)}`);
     }
-    const html = '<!DOCTYPE html>' + await page.evaluate(() => document.documentElement.outerHTML);
+    // undo what the page did to itself so the saved copy starts like a fresh visit: the intro replays in order,
+    // fonts stay non-blocking, and the hero photo preload is chosen again at runtime (phone and desktop use different files)
+    const html = '<!DOCTYPE html>' + await page.evaluate(() => {
+      document.documentElement.classList.remove('hero-gate', 'photo-ready', 'text-ready');
+      document.querySelectorAll('link[rel="preload"][as="image"]').forEach(link => link.remove());
+      // two text nodes in a row (JSX such as {label} <Icon/>) merge into one when parsed again, which React reads as a mismatch;
+      // an empty comment between them is what React's own server renderer writes, and hydration skips it
+      const walker = document.createTreeWalker(document.getElementById('root'), NodeFilter.SHOW_TEXT);
+      const texts = [];
+      while (walker.nextNode()) texts.push(walker.currentNode);
+      texts.forEach(text => {
+        if (text.previousSibling?.nodeType === Node.TEXT_NODE) text.before(document.createComment(''));
+      });
+      const fonts = document.getElementById('gf');
+      if (fonts) fonts.setAttribute('media', 'print');
+      return document.documentElement.outerHTML;
+    });
     await mkdir(dirname(fileFor(route)), { recursive: true });
     await writeFile(fileFor(route), html);
     await page.close();

@@ -1,0 +1,317 @@
+{
+  "common": {
+    "difficultyLabel": "Trudność",
+    "websiteLink": "Strona internetowa",
+    "newTab": "nowa karta"
+  },
+  "winter": {
+    "navLabel": "Zima i narty",
+    "metaTitle": "Narty w Zakopanem - stoki blisko apartamentów | Dolina Strążyska",
+    "metaDescription": "Stoki narciarskie w pobliżu Apartamentów Dolina Strążyska w Zakopanem: Polana Szymoszkowa, Nosal, Kasprowy Wierch i Białka Tatrzańska. Czas dojazdu i praktyczne wskazówki.",
+    "heroLine1": "Zima w Tatrach.",
+    "heroLine2": "Na nartach.",
+    "heroPhotoAlt": "Stok narciarski w Zakopanem zimą.",
+    "intro": "Pierwsze skręty, spokojne zjazdy czy narciarskie wyzwania? Odkryj stoki w Zakopanem i okolicy i wybierz miejsce na swój zimowy dzień.",
+    "explore": "Zobacz stoki",
+    "locationIntro": "Twój zimowy wypoczynek zaczyna się tutaj",
+    "featured": "Najbliżej",
+    "heading": "Stoki w pobliżu",
+    "items": [
+      {
+        "name": "Polana Szymoszkowa",
+        "difficulty": "Łatwa-umiarkowana",
+        "description": "Malowniczy stok z pięknym widokiem na panoramę Tatr. Łagodniejsza trasa doskonale sprawdzi się podczas nauki jazdy, a dłuższy zjazd zapewni więcej emocji osobom, które czują się już pewnie na nartach. Świetny wybór na kilka godzin zimowej aktywności.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 5-10 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Początkujący i średnio zaawansowani"
+      },
+      {
+        "name": "Nosal",
+        "difficulty": "Łatwa",
+        "description": "Idealne miejsce na pierwsze kroki na nartach. Krótkie, łagodne trasy, szkółki narciarskie i przyjazna atmosfera sprawiają, że Nosal jest szczególnie dobrym wyborem dla dzieci, rodzin i osób rozpoczynających przygodę z narciarstwem.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 10-15 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Początkujący i dzieci"
+      },
+      {
+        "name": "Kasprowy Wierch",
+        "difficulty": "Trudna",
+        "description": "Narciarstwo w sercu Tatr, w otoczeniu wysokogórskich szczytów. Wymagające trasy w Kotłach Gąsienicowym i Goryczkowym oraz wyjątkowe widoki sprawiają, że to propozycja dla doświadczonych narciarzy. Prawdziwa górska przygoda dla tych, którzy szukają czegoś więcej niż spokojnego zjazdu.",
+        "fact1Label": "Dojazd",
+        "fact1": "Do Kuźnic, następnie kolejką na Kasprowy Wierch",
+        "fact2Label": "Dla kogo",
+        "fact2": "Zaawansowani narciarze"
+      },
+      {
+        "name": "Białka Tatrzańska",
+        "difficulty": "Łatwa-umiarkowana",
+        "description": "Rozległy kompleks narciarski z szerokimi trasami, nowoczesnymi wyciągami i doskonałym zapleczem dla narciarzy. Znajdziesz tu zarówno łagodne stoki do nauki, jak i trasy na dłuższe zjazdy. Idealne miejsce na całodniowy wypad, który możesz zakończyć relaksem w pobliskich termach.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 45-60 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Początkujący, rodziny i średnio zaawansowani"
+      }
+    ],
+    "tips": [
+      {
+        "title": "Karnety",
+        "text": "Przed wyjazdem sprawdź ceny i dostępne rodzaje karnetów. W niektórych ośrodkach możesz kupić je online."
+      },
+      {
+        "title": "Sprzęt",
+        "text": "Nie musisz zabierać wszystkiego ze sobą. Przy stokach działają wypożyczalnie nart, snowboardów i akcesoriów."
+      },
+      {
+        "title": "Dojazd",
+        "text": "W sezonie zimowym drogi i parkingi bywają zatłoczone. Warto wyruszyć wcześniej, szczególnie w weekendy i ferie."
+      },
+      {
+        "title": "Nauka jazdy",
+        "text": "Jeśli dopiero zaczynasz, skorzystaj z pomocy instruktora. Przy wielu stokach działają szkółki dla dzieci i dorosłych."
+      }
+    ],
+    "timeNote": "Podane czasy dojazdu są orientacyjne i dotyczą podróży samochodem z okolic apartamentów, bez uwzględnienia większych korków. Na Kasprowy Wierch wyrusza się kolejką z Kuźnic, do których nie można bezpośrednio dojechać prywatnym samochodem.",
+    "conditionsNote": "Przed wyjazdem sprawdź aktualne warunki śniegowe, pogodę oraz dostępność tras i wyciągów.",
+    "stayHeading": "Twój apartament blisko stoków",
+    "stayText": "Po dniu na stoku wróć do ciszy i odpoczynku u podnóża Tatr. Wybierz apartament dla siebie i ciesz się zimą w Zakopanem.",
+    "mapLink": "Zobacz na mapie",
+    "tipsHeading": "Praktyczne wskazówki",
+    "moreGuides": "Więcej w przewodniku",
+    "viewApartments": "Zobacz apartamenty"
+  },
+  "attractions": {
+    "navLabel": "Atrakcje",
+    "metaTitle": "Atrakcje Zakopanego blisko apartamentów | Dolina Strążyska",
+    "metaDescription": "Najciekawsze atrakcje Zakopanego w pobliżu Apartamentów Dolina Strążyska: Krupówki, Gubałówka, Wielka Krokiew i Willa Atma. Czas dojścia i praktyczne wskazówki.",
+    "heroLine1": "Zakopane.",
+    "heroLine2": "Nie tylko góry.",
+    "heroPhotoAlt": "Ulica Krupówki w Zakopanem.",
+    "intro": "Spacer po Krupówkach, widoki z Gubałówki czy odkrywanie zakopiańskiej historii? Poznaj atrakcje w pobliżu naszych apartamentów i wybierz coś dla siebie.",
+    "explore": "Zobacz atrakcje",
+    "locationIntro": "Odkrywaj Zakopane we własnym tempie",
+    "featured": "Serce Zakopanego",
+    "heading": "Co zobaczyć w okolicy",
+    "mapLink": "Zobacz na mapie",
+    "items": [
+      {
+        "name": "Krupówki",
+        "description": "Najsłynniejszy deptak Zakopanego, pełen regionalnych restauracji, kawiarni i sklepików. Idealne miejsce na niespieszny spacer, spróbowanie góralskich przysmaków i poczucie wyjątkowej atmosfery miasta.",
+        "fact1Label": "Dojście",
+        "fact1": "ok. 15 min pieszo",
+        "fact2Label": "Na miejscu",
+        "fact2": "Spacer, restauracje i zakupy"
+      },
+      {
+        "name": "Gubałówka",
+        "description": "Jeden z najbardziej rozpoznawalnych punktów widokowych w Zakopanem. Kolejka linowo-terenowa zabierze Cię na szczyt, skąd rozciąga się piękna panorama Tatr i całego miasta. Na górze czekają również restauracje, tarasy widokowe i miejsca na spokojny spacer.",
+        "fact1Label": "Dojście",
+        "fact1": "ok. 20-30 min pieszo do dolnej stacji kolejki",
+        "fact2Label": "Na miejscu",
+        "fact2": "Panorama Tatr i Zakopanego"
+      },
+      {
+        "name": "Wielka Krokiew",
+        "description": "Słynna skocznia narciarska, na której odbywają się zawody Pucharu Świata. Zobacz z bliska miejsce największych sukcesów polskich skoczków, a jeśli kolej krzesełkowa jest czynna, wyjedź na górę i podziwiaj widok z perspektywy zawodników.",
+        "fact1Label": "Dojście",
+        "fact1": "ok. 25-35 min pieszo",
+        "fact2Label": "Na miejscu",
+        "fact2": "Skocznia narciarska i punkt widokowy"
+      },
+      {
+        "name": "Willa Atma",
+        "description": "Zabytkowa drewniana willa, w której mieszkał wybitny polski kompozytor Karol Szymanowski. Dziś mieści się tu kameralne muzeum z pamiątkami po artyście, pozwalające odkryć muzyczną historię Zakopanego. Idealne miejsce na spokojne popołudnie z odrobiną kultury.",
+        "fact1Label": "Dojście",
+        "fact1": "ok. 10-15 min pieszo",
+        "fact2Label": "Na miejscu",
+        "fact2": "Muzeum i historia Zakopanego"
+      }
+    ],
+    "tipsHeading": "Praktyczne wskazówki",
+    "tips": [
+      {
+        "title": "Godziny otwarcia",
+        "text": "Przed wyjściem sprawdź aktualne godziny zwiedzania muzeum oraz działania kolejek i wyciągów."
+      },
+      {
+        "title": "Bilety",
+        "text": "Na Gubałówkę możesz kupić bilety online. W sezonie warto zaplanować wizytę wcześniej, aby uniknąć kolejek."
+      },
+      {
+        "title": "Najlepsza pora",
+        "text": "Na Gubałówkę wybierz się przy dobrej widoczności, a Krupówki odwiedź również wieczorem, gdy miasto nabiera wyjątkowego klimatu."
+      },
+      {
+        "title": "Zwiedzanie pieszo",
+        "text": "Wiele zakopiańskich atrakcji możesz odkryć bez samochodu, łącząc kilka miejsc podczas jednego spaceru."
+      }
+    ],
+    "timeNote": "Podane czasy dojścia są orientacyjne i dotyczą spaceru w jedną stronę od apartamentów przy ul. Strążyskiej 4A, bez przerw. Czas na Gubałówkę obejmuje wyłącznie dojście do dolnej stacji kolejki, bez wjazdu na szczyt.",
+    "conditionsNote": "Przed wyjściem sprawdź aktualne godziny otwarcia i dostępność wybranych atrakcji.",
+    "moreGuides": "Więcej w przewodniku",
+    "stayHeading": "Twój apartament blisko atrakcji",
+    "stayText": "Odkrywaj Zakopane we własnym tempie, a po dniu pełnym wrażeń wróć do spokoju u podnóża Tatr. Wybierz apartament dla siebie i zaplanuj swój pobyt.",
+    "viewApartments": "Zobacz apartamenty"
+  },
+  "morskieOko": {
+    "navLabel": "Morskie Oko",
+    "metaTitle": "Jak dojechać nad Morskie Oko z Zakopanego | Dolina Strążyska",
+    "metaDescription": "Jak dotrzeć nad Morskie Oko z Apartamentów Dolina Strążyska: bus, samochód i parking na Palenicy Białczańskiej, e-bus TPN i szlak pieszy. Czas dojazdu i praktyczne wskazówki.",
+    "heroLine1": "Morskie Oko.",
+    "heroLine2": "Krok po kroku.",
+    "heroPhotoAlt": "Jezioro Morskie Oko otoczone tatrzańskimi szczytami.",
+    "intro": "Jedno z najpiękniejszych miejsc w Tatrach, otoczone majestatycznymi szczytami. Dowiedz się, jak dotrzeć nad Morskie Oko, wybierz najwygodniejszy sposób dojazdu i zaplanuj swoją górską wycieczkę.",
+    "explore": "Zobacz, jak dojechać",
+    "locationIntro": "Twoja wyprawa zaczyna się tutaj",
+    "featured": "Polecane",
+    "heading": "Jak tam dotrzeć",
+    "mapLink": "Zobacz na mapie",
+    "items": [
+      {
+        "name": "Bus",
+        "description": "Wygodny sposób na dotarcie do początku szlaku bez martwienia się o parking. Regularne busy odjeżdżają z dworca autobusowego w Zakopanem i dowożą turystów na Palenicę Białczańską. Stamtąd możesz rozpocząć pieszą wędrówkę nad Morskie Oko.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 40-60 min z dworca w Zakopanem",
+        "fact2Label": "Informacja",
+        "fact2": "Bilet kupisz u kierowcy"
+      },
+      {
+        "name": "Samochód i parking",
+        "description": "Jeśli wolisz podróżować własnym samochodem, możesz dojechać na parking TPN przy Palenicy Białczańskiej. Miejsca warto zarezerwować online z wyprzedzeniem, szczególnie w sezonie i weekendy. Z parkingu rozpoczniesz pieszą trasę nad jezioro.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 40-60 min autem",
+        "fact2Label": "Informacja",
+        "fact2": "Wcześniejszy zakup biletu parkingowego"
+      },
+      {
+        "name": "E-bus TPN",
+        "description": "Elektryczne busy Tatrzańskiego Parku Narodowego to alternatywa dla długiego marszu. Na wybranych trasach dowożą turystów z Zakopanego lub Palenicy Białczańskiej na Polanę Włosienicę, skąd do Morskiego Oka pozostaje już tylko krótki spacer.",
+        "fact1Label": "Dojście",
+        "fact1": "ok. 30-40 min pieszo z Włosienicy",
+        "fact2Label": "Informacja",
+        "fact2": "Przejazdy według aktualnego rozkładu TPN",
+        "linkLabel": "Sprawdź przejazdy"
+      },
+      {
+        "name": "Pieszo z Palenicy",
+        "description": "Najpopularniejsza droga nad Morskie Oko prowadzi czerwonym szlakiem przez malowniczą Dolinę Białki. Po drodze miniesz Wodogrzmoty Mickiewicza i Polanę Włosienicę, a na końcu czeka na Ciebie niezwykły widok jeziora otoczonego tatrzańskimi szczytami.",
+        "fact1Label": "Czas",
+        "fact1": "ok. 2 godz. 30 min w jedną stronę",
+        "fact2Label": "Trasa",
+        "fact2": "ok. 8 km, głównie asfaltową drogą"
+      }
+    ],
+    "tipsHeading": "Praktyczne wskazówki",
+    "tips": [
+      {
+        "title": "Parking",
+        "text": "Kup bilet parkingowy wcześniej na stronie TPN. Liczba miejsc jest ograniczona, a wcześniejszy przyjazd zwiększa szansę na zaparkowanie blisko wejścia na szlak."
+      },
+      {
+        "title": "Bilety wstępu",
+        "text": "Wejście na teren Tatrzańskiego Parku Narodowego jest płatne. Bilet możesz kupić online, aby uniknąć kolejki."
+      },
+      {
+        "title": "Godzina wyjścia",
+        "text": "Najlepiej wyruszyć wcześnie rano. Na całą wycieczkę pieszą z Palenicy warto przeznaczyć co najmniej 7 godzin, nie licząc dojazdu."
+      },
+      {
+        "title": "Warunki na szlaku",
+        "text": "Droga jest technicznie łatwa w dobrych warunkach, ale długa i prowadzi pod górę. Zimą może być oblodzona, a niektóre odcinki bywają zamykane ze względu na zagrożenie lawinowe."
+      },
+      {
+        "title": "Transport konny",
+        "text": "Wozy konne kursują na skróconej trasie do Wodogrzmotów Mickiewicza. Dalszą drogę nad jezioro trzeba pokonać pieszo."
+      },
+      {
+        "title": "Przyroda",
+        "text": "Na szlak do Morskiego Oka nie można zabierać psów. Wszystkie śmieci zabierz ze sobą z powrotem."
+      }
+    ],
+    "timeNote": "Podane czasy są orientacyjne i zależą od natężenia ruchu, pogody oraz indywidualnego tempa. Przejazdy e-busami są uzależnione od rozkładu i warunków; zimą mogą być zawieszone.",
+    "conditionsNote": "Przed wycieczką sprawdź aktualne warunki i zasady obowiązujące w Tatrzańskim Parku Narodowym.",
+    "infoLink": "Informacje TPN",
+    "moreGuides": "Więcej w przewodniku",
+    "stayHeading": "Wyrusz nad Morskie Oko z apartamentu",
+    "stayText": "Zaplanuj dzień pełen tatrzańskich widoków, a po powrocie odpocznij w spokojnej okolicy u podnóża gór. Wybierz apartament dla siebie i odkrywaj Tatry we własnym tempie.",
+    "viewApartments": "Zobacz apartamenty"
+  },
+  "thermalPools": {
+    "navLabel": "Termy i baseny",
+    "metaTitle": "Termy i baseny blisko Zakopanego | Dolina Strążyska",
+    "metaDescription": "Termy i baseny w pobliżu Apartamentów Dolina Strążyska: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA i Terma Bania. Czas dojazdu i praktyczne wskazówki.",
+    "heroLine1": "Termy i baseny.",
+    "heroLine2": "Czas na relaks.",
+    "heroPhotoAlt": "Basen termalny z widokiem na Tatry.",
+    "intro": "Ciepłe baseny, wodne atrakcje czy spokojny odpoczynek z widokiem na góry? Odkryj termy w Zakopanem i okolicy i znajdź idealne miejsce na chwilę relaksu po dniu pełnym wrażeń.",
+    "explore": "Odkryj pobliskie termy",
+    "locationIntro": "Odpoczywaj tak, jak lubisz",
+    "featured": "Najbliżej",
+    "heading": "Termy i baseny w okolicy",
+    "mapLink": "Zobacz na mapie",
+    "items": [
+      {
+        "name": "Termy Zakopiańskie",
+        "description": "Kompleks basenów w samym sercu Zakopanego. Znajdziesz tu baseny rekreacyjne, zjeżdżalnie, sauny i zewnętrzny basen z widokiem na Tatry. Świetny wybór na kilka godzin wodnej zabawy lub odpoczynku bez wyjeżdżania z miasta.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 10-15 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Rodziny, dzieci i miłośnicy pływania"
+      },
+      {
+        "name": "Chochołowskie Termy",
+        "description": "Rozległy kompleks z basenami termalnymi wewnątrz i na świeżym powietrzu. Czekają tu wodne atrakcje, zjeżdżalnie, hydromasaże i bogata strefa saun. Idealne miejsce zarówno na rodzinny dzień pełen zabawy, jak i spokojny relaks w ciepłej wodzie.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 30-40 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Rodziny, pary i miłośnicy relaksu"
+      },
+      {
+        "name": "Termy BUKOVINA",
+        "description": "Nowoczesne termy położone w otoczeniu tatrzańskiej przyrody. Baseny wewnętrzne i zewnętrzne, jacuzzi, sauny i zjeżdżalnie pozwalają połączyć wypoczynek z wodną zabawą. Doskonały wybór na spokojne popołudnie lub dłuższy relaks po górskiej wędrówce.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 35-50 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Pary, rodziny i miłośnicy wellness"
+      },
+      {
+        "name": "Terma Bania",
+        "description": "Popularny kompleks termalny w Białce Tatrzańskiej, oferujący zarówno wodną zabawę, jak i spokojny wypoczynek. Zjeżdżalnie i baseny dla dzieci, strefa relaksu z ciepłą wodą oraz saunarium sprawiają, że każdy znajdzie tu coś dla siebie. Świetny pomysł na całodniowy rodzinny wyjazd.",
+        "fact1Label": "Dojazd",
+        "fact1": "ok. 40-60 min autem",
+        "fact2Label": "Dla kogo",
+        "fact2": "Rodziny, dzieci i miłośnicy wodnych atrakcji"
+      }
+    ],
+    "tipsHeading": "Praktyczne wskazówki",
+    "tips": [
+      {
+        "title": "Bilety",
+        "text": "Przed wyjazdem sprawdź ceny i dostępne pakiety. W wielu kompleksach możesz kupić bilety online i wybrać czas pobytu."
+      },
+      {
+        "title": "Co zabrać",
+        "text": "Przygotuj strój kąpielowy, ręcznik i klapki. Niektóre termy oferują dodatkowe akcesoria za opłatą."
+      },
+      {
+        "title": "Strefy relaksu",
+        "text": "Sprawdź, co obejmuje wybrany bilet. Wstęp do saunarium lub stref wellness może wymagać dodatkowej opłaty."
+      },
+      {
+        "title": "Dojazd",
+        "text": "W weekendy i ferie termy bywają bardzo popularne. Warto zaplanować wyjazd wcześniej, aby uniknąć największego ruchu."
+      },
+      {
+        "title": "Odpoczynek zimą",
+        "text": "Kąpiel w ciepłym basenie na świeżym powietrzu to wyjątkowe doświadczenie. Przed wizytą sprawdź dostępność atrakcji zewnętrznych."
+      }
+    ],
+    "timeNote": "Podane czasy dojazdu są orientacyjne i dotyczą podróży samochodem z apartamentów przy ul. Strążyskiej 4A, bez uwzględnienia większych korków.",
+    "conditionsNote": "Przed wyjazdem sprawdź aktualne godziny otwarcia, ceny biletów oraz dostępność basenów i atrakcji.",
+    "moreGuides": "Więcej w przewodniku",
+    "stayHeading": "Twój apartament blisko term",
+    "stayText": "Po dniu pełnym relaksu wróć do ciszy i spokoju u podnóża Tatr. Wybierz apartament dla siebie i ciesz się wypoczynkiem w Zakopanem.",
+    "viewApartments": "Zobacz apartamenty"
+  }
+}

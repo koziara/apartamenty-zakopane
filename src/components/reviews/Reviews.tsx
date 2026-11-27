@@ -78,7 +78,7 @@ const Reviews = () => {
             const content = (
               <>
                 <span className='reviews-scores__source'>
-                  <img src={logo} alt='' draggable={false} />
+                  <img src={logo} alt='' draggable={false} loading='lazy' decoding='async' />
                   {source}
                 </span>
                 <span className='reviews-scores__rating'>
@@ -108,7 +108,7 @@ const Reviews = () => {
                 <blockquote>{messages.reviews.texts[id]}</blockquote>
                 <footer>
                   <span className='reviews-grid__source'>
-                    {logo && <img src={logo} alt='' draggable={false} />}
+                    {logo && <img src={logo} alt='' draggable={false} loading='lazy' decoding='async' />}
                     {source}
                   </span>
                   {date && (

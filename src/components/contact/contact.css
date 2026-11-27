@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;500;600&display=swap');
 
 .contact-page {
     --font-family: 'Inter', sans-serif;
@@ -12,10 +11,11 @@
 }
 
 .contact-page .navbar-links { color: var(--contact-ink); }
-.contact-page .hover-underline-animation::after { background: var(--contact-gold); }
+.contact-page .hover-underline-animation::after { background: color-mix(in srgb, var(--contact-gold) 14%, transparent); }
 .contact-page .navbar-toggle { color: var(--contact-ink); }
 .contact-page .navbar-navbar_links .language-switcher { color: var(--contact-ink); }
 .contact-page .navbar-container.is-scrolled { background: rgba(250, 248, 243, 0.82); box-shadow: 0 4px 24px rgba(51, 45, 37, 0.08); }
+
 .contact-page .navbar-menu_container {
     min-width: 200px;
     padding: 24px;

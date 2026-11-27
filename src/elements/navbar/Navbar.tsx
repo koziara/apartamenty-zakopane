@@ -3,10 +3,10 @@ import { useLocation } from 'react-router-dom';
 import { RiMenu3Line, RiCloseLine } from 'react-icons/ri';
 import { useI18n, LangLink } from '../../i18n';
 import LanguageSwitcher from '../languageSwitcher/LanguageSwitcher';
-import { decodeSegment } from '../../i18n/routing';
+import GuideMenu from './GuideMenu';
 import "./navbar.css"
 
-const Links = () =>{
+const Links = ({ inMenu = false }: { inMenu?: boolean }) =>{
   const { t, path } = useI18n();
   const { pathname } = useLocation();
   const moveToApartments = (e: React.MouseEvent) => {
@@ -19,7 +19,7 @@ const Links = () =>{
     <ul className='navbar-navbar_links'>
       <li><LangLink to={"/"} state={{ scrollTo: "apartments" }} onClick={moveToApartments} className='navbar-links hover-underline-animation'>{t('nav.apartments')}</LangLink></li>
       <li><LangLink to={"/Rezerwacje"} className='navbar-links hover-underline-animation'>{t('nav.reservations')}</LangLink></li>
-      <li><LangLink to='/Szlaki' className='navbar-links hover-underline-animation' aria-current={decodeSegment(pathname).replace(/\/$/, '') === path('/Szlaki') ? 'page' : undefined}>{t('nearbyTrails.navLabel')}</LangLink></li>
+      <GuideMenu inMenu={inMenu} />
       <li><LangLink to={"/Kontakt"} className='navbar-links hover-underline-animation'>{t('nav.contact')}</LangLink></li>
       <li><LanguageSwitcher /></li>
     </ul>
@@ -82,7 +82,7 @@ const Navbar = ({ dark = false }: { dark?: boolean }) => {
         {toggleMenu && (
           <div className={`navbar-menu_container ${closing ? 'scale-down-center' : 'scale-up-center'}`} onClick={closeMenu}>
             <div>
-              <Links />
+              <Links inMenu />
             </div>
           </div>
         )}

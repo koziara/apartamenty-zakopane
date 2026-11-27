@@ -103,23 +103,24 @@
   }
 }
 
+/* solid dark card (same as the flag panel) so every item stays readable over the photo */
 .navbar-menu_container{
     display: flex;
     justify-content: flex-end;
     align-items: flex-end;
     flex-direction: column;
     text-align: end;
-    backdrop-filter: blur(1px);
-    background-color: rgba(0, 0, 0, 0.35);
-    padding:1rem;
+    background-color: #1d2228;
+    padding: 1.25rem 1.5rem;
     position: absolute;
-    top: 38px;
-    inset-inline-end: 0;
-    max-height: calc(100dvh - 12rem);
+    top: 52px;
+    inset-inline-end: -8px;
+    max-height: calc(100dvh - 6rem);
     overflow-y: auto;
-    min-width: 150px;
-    border-radius: 5px;
-    box-shadow: 0 0 5 rgba(0, 0, 0, 0.2);
+    min-width: 230px;
+    border: 1px solid rgba(193, 148, 97, 0.55);
+    border-radius: 14px;
+    box-shadow: 0 14px 38px rgba(4, 12, 24, 0.45);
 }
 
 .navbar-navbar_links li{
@@ -151,19 +152,20 @@
 .hover-underline-animation::after {
     content: '';
     position: absolute;
-    width: 100%;
-    transform: scaleX(0);
-    height: 2px;
-    bottom: 0;
-    left: 0;
-    background-color: var(--color-light);
-    transform-origin: bottom right;
-    transition: transform 0.25s ease-out;
+    inset: -8px -14px;
+    z-index: -1;
+    border-radius: 999px;
+    background-color: color-mix(in srgb, currentColor 12%, transparent);
+    opacity: 0;
+    transform: scale(0.92);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
   }
-  
-  .hover-underline-animation:hover::after {
-    transform: scaleX(1);
-    transform-origin: bottom left;
+
+  .hover-underline-animation:hover::after,
+  .hover-underline-animation:focus-visible::after {
+    opacity: 1;
+    transform: scale(1);
   }
 
   @media screen and (max-width: 1200px){
@@ -192,6 +194,9 @@
     }
     .navbar-navbar_links li{
         margin: 0 0 1rem 0;
+    }
+    .navbar-menu_container .navbar-links{
+        font-size: 20px;
     }
   }
 
@@ -222,4 +227,104 @@
     font-size: 19px;
     font-weight: 600;
     letter-spacing: 0.02em;
+}
+
+/* Guide menu: dropdown on desktop, indented group in the mobile menu */
+.guide-menu__trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2em;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: inherit;
+}
+
+.guide-menu__trigger svg {
+    transition: transform 0.2s ease;
+}
+
+.guide-menu__trigger svg.is-open {
+    transform: rotate(180deg);
+}
+
+.guide-menu__trigger.is-active::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* dark card with a gold edge, like the language flags */
+.guide-menu__panel {
+    position: absolute;
+    top: calc(100% + 18px);
+    inset-inline-start: -18px;
+    min-width: 230px;
+    margin: 0;
+    padding: 8px;
+    border: 1px solid rgba(193, 148, 97, 0.55);
+    border-radius: 14px;
+    background: #1d2228;
+    box-shadow: 0 14px 38px rgba(4, 12, 24, 0.35);
+    list-style: none;
+}
+
+.navbar-navbar_links .guide-menu__panel li {
+    margin: 0;
+}
+
+.guide-menu__panel .guide-menu__link {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: var(--color-light);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.guide-menu__panel .guide-menu__link:hover,
+.guide-menu__panel .guide-menu__link:focus-visible,
+.guide-menu__panel .guide-menu__link[aria-current='page'] {
+    background: rgba(193, 148, 97, 0.18);
+    color: var(--color-gold);
+}
+
+.guide-menu--inline ul {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-navbar_links .guide-menu--inline li {
+    margin: 0 0 0.6rem;
+}
+
+.navbar-links.guide-menu__link {
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.85;
+}
+
+.navbar-links.guide-menu__link[aria-current='page'] {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* mobile menu: "Guide" is a normal item, its links sit below it, smaller, behind a thin gold line */
+.navbar-menu_container .guide-menu--inline ul {
+    margin: 0.6rem 0 0.4rem;
+    padding-inline-end: 0.9rem;
+    border-inline-end: 2px solid rgba(193, 148, 97, 0.6);
+}
+
+.navbar-menu_container .navbar-links.guide-menu__link {
+    font-size: 17px;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.navbar-menu_container .navbar-links.guide-menu__link[aria-current='page'] {
+    opacity: 1;
 }

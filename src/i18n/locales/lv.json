@@ -50,7 +50,8 @@
     "reservations": "Rezervācijas",
     "contact": "Kontakti",
     "openMenu": "Atvērt izvēlni",
-    "closeMenu": "Aizvērt izvēlni"
+    "closeMenu": "Aizvērt izvēlni",
+    "guide": "Ceļvedis"
   },
   "language": {
     "label": "Valoda"
@@ -601,5 +602,322 @@
     "informationHeading": "Informācija par pārgājienu takām",
     "metaTitle": "Pārgājienu takas pie Strążyska ielejas | Zakopane un Tatri",
     "metaDescription": "Atklājiet pārgājienu takas netālu no Strążyska ielejas Zakopanē. Siklawica ūdenskritums, Sarnia Skała, Białego ieleja un citi skaisti maršruti Tatros."
+  },
+  "guides": {
+    "common": {
+      "difficultyLabel": "Grūtības pakāpe",
+      "websiteLink": "Tīmekļa vietne",
+      "newTab": "jauna cilne"
+    },
+    "winter": {
+      "navLabel": "Ziema un slēpošana",
+      "metaTitle": "Slēpošana Zakopanē - trases apartamentu tuvumā | Dolina Strążyska",
+      "metaDescription": "Slēpošanas trases netālu no Dolina Strążyska apartamentiem Zakopanē: Polana Szymoszkowa, Nosal, Kasprowy Wierch un Białka Tatrzańska. Brauciena laiks un praktiski padomi.",
+      "heroLine1": "Ziema Tatros.",
+      "heroLine2": "Uz slēpēm.",
+      "heroPhotoAlt": "Slēpošanas trase Zakopanē ziemā.",
+      "intro": "Pirmie pagriezieni, mierīgi nobraucieni vai jauni slēpošanas izaicinājumi? Atklāj Zakopanes un tās apkārtnes slēpošanas trases un izvēlies vietu savai ziemas dienai.",
+      "explore": "Apskati slēpošanas trases",
+      "locationIntro": "Tava ziemas atpūta sākas šeit",
+      "featured": "Vistuvāk",
+      "heading": "Slēpošanas trases tuvumā",
+      "items": [
+        {
+          "name": "Polana Szymoszkowa",
+          "difficulty": "Viegla-vidēja",
+          "description": "Gleznaina slēpošanas trase ar skaistu panorāmas skatu uz Tatriem. Lēzenākā trase lieliski piemērota slēpošanas apguvei, savukārt garākais nobrauciens sniegs vairāk piedzīvojumu tiem, kuri uz slēpēm jau jūtas droši. Lieliska izvēle dažām aktīvām ziemas stundām.",
+          "fact1Label": "Ar automašīnu",
+          "fact1": "apmēram 5-10 min",
+          "fact2Label": "Piemērota",
+          "fact2": "Iesācējiem un vidēja līmeņa slēpotājiem"
+        },
+        {
+          "name": "Nosal",
+          "difficulty": "Viegla",
+          "description": "Ideāla vieta pirmajiem soļiem uz slēpēm. Īsas, lēzenas trases, slēpošanas skolas un draudzīga atmosfēra padara Nosal par īpaši labu izvēli bērniem, ģimenēm un ikvienam, kurš tikai sāk slēpot.",
+          "fact1Label": "Ar automašīnu",
+          "fact1": "apmēram 10-15 min",
+          "fact2Label": "Piemērota",
+          "fact2": "Iesācējiem un bērniem"
+        },
+        {
+          "name": "Kasprowy Wierch",
+          "difficulty": "Augsta",
+          "description": "Slēpošana pašā Tatru sirdī, augstu kalnu virsotņu ieskautā vidē. Sarežģītās trases Gąsienicowy un Goryczkowy kalnu ieplakās un izcilie skati padara šo vietu par lielisku galamērķi pieredzējušiem slēpotājiem. Īsts kalnu piedzīvojums tiem, kuri meklē ko vairāk par mierīgu nobraucienu.",
+          "fact1Label": "Nokļūšana",
+          "fact1": "Līdz Kuźnice, pēc tam ar trošu vagoniņu uz Kasprowy Wierch",
+          "fact2Label": "Piemērota",
+          "fact2": "Pieredzējušiem slēpotājiem"
+        },
+        {
+          "name": "Białka Tatrzańska",
+          "difficulty": "Viegla-vidēja",
+          "description": "Plašs slēpošanas kūrorts ar platām trasēm, moderniem pacēlājiem un lielisku infrastruktūru. Šeit atradīsi gan lēzenas nogāzes mācībām, gan garākas trases patīkamiem nobraucieniem. Ideāls galamērķis visas dienas izbraucienam, kuru vari noslēgt ar atpūtu tuvējajos termālajos baseinos.",
+          "fact1Label": "Ar automašīnu",
+          "fact1": "apmēram 45-60 min",
+          "fact2Label": "Piemērota",
+          "fact2": "Iesācējiem, ģimenēm un vidēja līmeņa slēpotājiem"
+        }
+      ],
+      "tips": [
+        {
+          "title": "Slēpošanas caurlaides",
+          "text": "Pirms došanās ceļā pārbaudi cenas un pieejamos caurlaižu veidus. Dažos kūrortos tās var iegādāties tiešsaistē."
+        },
+        {
+          "title": "Inventārs",
+          "text": "Viss nav jāņem līdzi. Trašu tuvumā darbojas slēpju, snovborda dēļu un cita aprīkojuma nomas punkti."
+        },
+        {
+          "title": "Nokļūšana",
+          "text": "Ziemas sezonā ceļi un autostāvvietas var būt pārpildītas. Vērts izbraukt agrāk, īpaši nedēļas nogalēs un skolēnu brīvlaikā."
+        },
+        {
+          "title": "Slēpošanas nodarbības",
+          "text": "Ja tikai sāc slēpot, izmanto instruktora palīdzību. Pie daudzām trasēm ir slēpošanas skolas bērniem un pieaugušajiem."
+        }
+      ],
+      "timeNote": "Norādītais brauciena laiks ir aptuvens un attiecas uz braucienu ar automašīnu no apartamentu apkārtnes, neņemot vērā lielus satiksmes sastrēgumus. Uz Kasprowy Wierch var nokļūt ar trošu vagoniņu no Kuźnice; ar privātu automašīnu tieši pie apakšējās stacijas piebraukt nevar.",
+      "conditionsNote": "Pirms izbraukšanas pārbaudi aktuālos sniega un laikapstākļus, kā arī trašu un pacēlāju darbību.",
+      "stayHeading": "Tavs apartaments slēpošanas trašu tuvumā",
+      "stayText": "Pēc dienas uz slēpēm atgriezies mierā un atpūtā Tatru pakājē. Izvēlies sev piemērotāko apartamentu un izbaudi ziemu Zakopanē.",
+      "mapLink": "Skatīt kartē",
+      "tipsHeading": "Praktiski padomi",
+      "moreGuides": "Vairāk mūsu ceļvedī",
+      "viewApartments": "Apskatīt apartamentus"
+    },
+    "attractions": {
+      "navLabel": "Apskates vietas",
+      "metaTitle": "Zakopanes apskates vietas apartamentu tuvumā | Dolina Strążyska",
+      "metaDescription": "Interesantākās Zakopanes apskates vietas netālu no Dolina Strążyska apartamentiem: Krupówki, Gubałówka, Wielka Krokiew un Willa Atma. Pastaigas laiki un praktiski padomi.",
+      "heroLine1": "Zakopane.",
+      "heroLine2": "Ne tikai kalni.",
+      "heroPhotoAlt": "Krupówki iela Zakopanē.",
+      "intro": "Pastaiga pa Krupówki ielu, skati no Gubałówka kalna vai Zakopanes vēstures iepazīšana? Atklājiet apskates vietas mūsu apartamentu tuvumā un izvēlieties sev tīkamāko.",
+      "explore": "Apskatīt apskates vietas",
+      "locationIntro": "Iepazīstiet Zakopani savā tempā",
+      "featured": "Zakopanes sirds",
+      "heading": "Ko apskatīt apkārtnē",
+      "mapLink": "Skatīt kartē",
+      "items": [
+        {
+          "name": "Krupówki",
+          "description": "Zakopanes slavenākā gājēju iela ar reģionālajiem restorāniem, kafejnīcām un nelieliem veikaliņiem. Lieliska vieta nesteidzīgai pastaigai, vietējo kalniešu ēdienu nogaršošanai un pilsētas īpašās noskaņas baudīšanai.",
+          "fact1Label": "Kājām",
+          "fact1": "apm. 15 min kājām",
+          "fact2Label": "Uz vietas",
+          "fact2": "Pastaigas, restorāni un iepirkšanās"
+        },
+        {
+          "name": "Gubałówka",
+          "description": "Viena no populārākajām skatu vietām Zakopanē. Ar funikulieri var uzbraukt kalnā un baudīt skaistu Tatru un visas pilsētas panorāmu. Augšā ir arī restorāni, skatu terases un jaukas pastaigu vietas.",
+          "fact1Label": "Kājām",
+          "fact1": "apm. 20-30 min kājām līdz funikuliera apakšējai stacijai",
+          "fact2Label": "Uz vietas",
+          "fact2": "Tatru un Zakopanes panorāma"
+        },
+        {
+          "name": "Wielka Krokiew",
+          "description": "Slavenais tramplīns, kurā notiek Pasaules kausa sacensības tramplīnlēkšanā. Apskatiet vietu, kur Polijas sportisti guvuši ievērojamus panākumus. Ja krēslu pacēlājs darbojas, uzbrauciet augšā un izbaudiet skatu no sportistu skatpunkta.",
+          "fact1Label": "Kājām",
+          "fact1": "apm. 25-35 min kājām",
+          "fact2Label": "Uz vietas",
+          "fact2": "Tramplīns un skatu vieta"
+        },
+        {
+          "name": "Willa Atma",
+          "description": "Vēsturiska koka villa, kurā dzīvoja ievērojamais poļu komponists Karols Šimanovskis. Mūsdienās šeit atrodas neliels muzejs ar mākslinieka piemiņas lietām, kas iepazīstina ar Zakopanes mūzikas vēsturi. Skaista vieta mierīgai kultūras pēcpusdienai.",
+          "fact1Label": "Kājām",
+          "fact1": "apm. 10-15 min kājām",
+          "fact2Label": "Uz vietas",
+          "fact2": "Muzejs un Zakopanes vēsture"
+        }
+      ],
+      "tipsHeading": "Praktiski padomi",
+      "tips": [
+        {
+          "title": "Darba laiks",
+          "text": "Pirms došanās pārbaudiet muzeja aktuālo darba laiku un funikuliera un pacēlāju darbību."
+        },
+        {
+          "title": "Biļetes",
+          "text": "Biļetes funikulierim uz Gubałówka var iegādāties internetā. Sezonas laikā apmeklējumu ieteicams plānot iepriekš, lai izvairītos no rindām."
+        },
+        {
+          "title": "Labākais laiks",
+          "text": "Uz Gubałówka dodieties labas redzamības laikā, bet Krupówki ielu ir vērts apmeklēt arī vakarā, kad pilsētā valda īpaša atmosfēra."
+        },
+        {
+          "title": "Pastaigas kājām",
+          "text": "Daudzus Zakopanes apskates objektus var apmeklēt bez automašīnas, apvienojot vairākas vietas vienā pastaigā."
+        }
+      ],
+      "timeNote": "Norādītie pastaigas laiki ir aptuveni un attiecas uz ceļu vienā virzienā no apartamentiem Strążyska 4A, neiekļaujot apstāšanās reizes. Laiks līdz Gubałówka attiecas tikai uz pastaigu līdz funikuliera apakšējai stacijai, nevis braucienu augšup.",
+      "conditionsNote": "Pirms došanās pārbaudiet apskates vietu aktuālo darba laiku un pieejamību.",
+      "moreGuides": "Vairāk mūsu ceļvedī",
+      "stayHeading": "Jūsu apartamenti netālu no apskates vietām",
+      "stayText": "Iepazīstiet Zakopani savā tempā un pēc iespaidiem bagātas dienas atgriezieties mierā Tatru pakājē. Izvēlieties apartamentus un plānojiet savu atpūtu.",
+      "viewApartments": "Apskatīt apartamentus"
+    },
+    "morskieOko": {
+      "navLabel": "Morskie Oko",
+      "metaTitle": "Kā nokļūt līdz Morskie Oko no Zakopanes | Dolina Strążyska",
+      "metaDescription": "Kā nokļūt līdz Morskie Oko no Dolina Strążyska apartamentiem: mikroautobuss, automašīna un stāvvieta Palenica Białczańska, TPN elektriskais mikroautobuss un kājāmgājēju maršruts. Ceļā pavadītais laiks un praktiski padomi.",
+      "heroLine1": "Morskie Oko.",
+      "heroLine2": "Soli pa solim.",
+      "heroPhotoAlt": "Morskie Oko ezers Tatru virsotņu ielokā.",
+      "intro": "Viena no skaistākajām vietām Tatros, ko ieskauj majestātiskas kalnu virsotnes. Uzziniet, kā nokļūt līdz Morskie Oko ezeram, izvēlieties ērtāko transporta veidu un saplānojiet savu kalnu pārgājienu.",
+      "explore": "Uzziniet, kā nokļūt",
+      "locationIntro": "Jūsu piedzīvojums sākas šeit",
+      "featured": "Iesakām",
+      "heading": "Kā tur nokļūt",
+      "mapLink": "Skatīt kartē",
+      "items": [
+        {
+          "name": "Mikroautobuss",
+          "description": "Ērts veids, kā nokļūt pārgājiena sākumpunktā, neraizējoties par automašīnas novietošanu. No Zakopanes autoostas regulāri kursē mikroautobusi uz Palenica Białczańska. No turienes varat sākt pārgājienu līdz Morskie Oko ezeram.",
+          "fact1Label": "Brauciena ilgums",
+          "fact1": "apmēram 40-60 min no Zakopanes autoostas",
+          "fact2Label": "Noderīgi zināt",
+          "fact2": "Biļeti var iegādāties pie vadītāja"
+        },
+        {
+          "name": "Ar automašīnu un stāvvieta",
+          "description": "Ja vēlaties braukt ar savu automašīnu, to varat novietot Tatru nacionālā parka (TPN) stāvvietā pie Palenica Białczańska. Vietu ieteicams rezervēt tiešsaistē jau laikus, īpaši sezonas laikā un nedēļas nogalēs. No stāvvietas sākas gājēju maršruts uz ezeru.",
+          "fact1Label": "Brauciena ilgums",
+          "fact1": "apmēram 40-60 min ar automašīnu",
+          "fact2Label": "Noderīgi zināt",
+          "fact2": "Stāvvietas biļeti iegādājieties iepriekš"
+        },
+        {
+          "name": "TPN elektriskais mikroautobuss",
+          "description": "Tatru nacionālā parka elektriskie mikroautobusi ir alternatīva garam pārgājienam kājām. Atsevišķi reisi ved apmeklētājus no Zakopanes vai Palenica Białczańska līdz Włosienica klajumam, no kura līdz Morskie Oko ezeram atlicis vien īss gājiens.",
+          "fact1Label": "Kājām",
+          "fact1": "apmēram 30-40 min no Włosienica",
+          "fact2Label": "Noderīgi zināt",
+          "fact2": "Reisi notiek saskaņā ar aktuālo TPN kustības sarakstu",
+          "linkLabel": "Pārbaudīt reisus"
+        },
+        {
+          "name": "Kājām no Palenica",
+          "description": "Populārākais ceļš uz Morskie Oko ezeru ved pa sarkani marķētu taku cauri gleznainajai Białka ielejai. Pa ceļam redzēsiet Wodogrzmoty Mickiewicza ūdenskritumus un Włosienica klajumu, bet galamērķī pavērsies brīnišķīgs skats uz Tatru virsotņu ieskauto ezeru.",
+          "fact1Label": "Ilgums",
+          "fact1": "apmēram 2 st. 30 min vienā virzienā",
+          "fact2Label": "Maršruts",
+          "fact2": "apmēram 8 km, pārsvarā pa asfaltētu ceļu"
+        }
+      ],
+      "tipsHeading": "Praktiski padomi",
+      "tips": [
+        {
+          "title": "Autostāvvieta",
+          "text": "Iegādājieties stāvvietas biļeti iepriekš TPN tīmekļvietnē. Vietu skaits ir ierobežots, un agrāka ierašanās palielina iespēju novietot auto tuvāk takas sākumam."
+        },
+        {
+          "title": "Ieejas biļetes",
+          "text": "Ieeja Tatru nacionālajā parkā ir par maksu. Biļeti var iegādāties tiešsaistē, lai izvairītos no rindām."
+        },
+        {
+          "title": "Kad doties ceļā",
+          "text": "Vislabāk iziet agri no rīta. Visam pārgājienam no Palenica līdz ezeram un atpakaļ paredziet vismaz 7 stundas, neskaitot nokļūšanu līdz takai."
+        },
+        {
+          "title": "Takas apstākļi",
+          "text": "Labos apstākļos maršruts tehniski nav sarežģīts, tomēr tas ir garš un ved kalnup. Ziemā ceļš var būt apledojis, un atsevišķus posmus var slēgt lavīnu riska dēļ."
+        },
+        {
+          "title": "Zirgu pajūgi",
+          "text": "Zirgu pajūgi kursē tikai saīsinātajā maršrutā līdz Wodogrzmoty Mickiewicza ūdenskritumiem. Atlikušais ceļš līdz ezeram jāveic kājām."
+        },
+        {
+          "title": "Daba",
+          "text": "Takā uz Morskie Oko ezeru nedrīkst doties ar suņiem. Visus atkritumus paņemiet sev līdzi."
+        }
+      ],
+      "timeNote": "Norādītie laiki ir aptuveni un atkarīgi no satiksmes, laikapstākļiem un iešanas tempa. Elektrisko mikroautobusu reisi ir atkarīgi no kustības saraksta un apstākļiem; ziemā to darbība var tikt pārtraukta.",
+      "conditionsNote": "Pirms došanās ceļā pārbaudiet aktuālos takas apstākļus un Tatru nacionālā parka noteikumus.",
+      "infoLink": "TPN informācija",
+      "moreGuides": "Vairāk mūsu ceļvedī",
+      "stayHeading": "Dodieties uz Morskie Oko no sava apartamenta",
+      "stayText": "Ieplānojiet dienu ar skaistiem Tatru skatiem un pēc atgriešanās atpūtieties mierīgā vietā kalnu pakājē. Izvēlieties apartamentu un iepazīstiet Tatrus savā tempā.",
+      "viewApartments": "Skatīt apartamentus"
+    },
+    "thermalPools": {
+      "navLabel": "Termālie baseini un peldbaseini",
+      "metaTitle": "Termālie baseini Zakopanes tuvumā | Dolina Strążyska",
+      "metaDescription": "Termālie baseini netālu no Dolina Strążyska apartamentiem: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA un Terma Bania. Brauciena laiki un praktiski padomi.",
+      "heroLine1": "Termālie baseini un ūdens atpūta.",
+      "heroLine2": "Laiks atpūsties.",
+      "heroPhotoAlt": "Termālais baseins ar skatu uz Tatriem.",
+      "intro": "Silti baseini, ūdens atrakcijas vai mierīga atpūta ar skatu uz kalniem? Atklājiet termālos kompleksus Zakopanē un tās apkārtnē un izvēlieties ideālu vietu atpūtai pēc iespaidiem bagātas dienas.",
+      "explore": "Atklājiet tuvākos termālos baseinus",
+      "locationIntro": "Atpūtieties tā, kā jums patīk",
+      "featured": "Vistuvāk",
+      "heading": "Termālie baseini tuvākajā apkārtnē",
+      "mapLink": "Skatīt kartē",
+      "items": [
+        {
+          "name": "Termy Zakopiańskie",
+          "description": "Baseinu komplekss pašā Zakopanes sirdī. Šeit atradīsiet atpūtas baseinus, ūdens slidkalniņus, saunas un āra baseinu ar skatu uz Tatriem. Lieliska izvēle dažām stundām ūdens prieku vai mierīgas atpūtas, neizbraucot no pilsētas.",
+          "fact1Label": "Brauciens",
+          "fact1": "aptuveni 10-15 min ar auto",
+          "fact2Label": "Piemērots",
+          "fact2": "Ģimenēm, bērniem un peldēšanas cienītājiem"
+        },
+        {
+          "name": "Chochołowskie Termy",
+          "description": "Plašs komplekss ar iekštelpu un āra termālajiem baseiniem. Te jūs gaida ūdens atrakcijas, slidkalniņi, hidromasāža un daudzveidīga saunu zona. Ideāla vieta gan jautrai dienai kopā ar ģimeni, gan mierīgai atpūtai siltā ūdenī.",
+          "fact1Label": "Brauciens",
+          "fact1": "aptuveni 30-40 min ar auto",
+          "fact2Label": "Piemērots",
+          "fact2": "Ģimenēm, pāriem un atpūtas cienītājiem"
+        },
+        {
+          "name": "Termy BUKOVINA",
+          "description": "Mūsdienīgs termālais komplekss Tatru dabas ielokā. Iekštelpu un āra baseini, burbuļvannas, saunas un ūdens slidkalniņi ļauj apvienot atpūtu ar izklaidi. Lieliska izvēle mierīgai pēcpusdienai vai ilgākai atpūtai pēc pārgājiena kalnos.",
+          "fact1Label": "Brauciens",
+          "fact1": "aptuveni 35-50 min ar auto",
+          "fact2Label": "Piemērots",
+          "fact2": "Pāriem, ģimenēm un labsajūtas procedūru cienītājiem"
+        },
+        {
+          "name": "Terma Bania",
+          "description": "Populārs termālais komplekss Białka Tatrzańska, kur ūdens prieki apvienoti ar mierīgu atpūtu. Slidkalniņi un bērnu baseini, atpūtas zona ar siltu ūdeni un saunas nodrošina izklaidi ikvienam. Lieliska ideja visas dienas ģimenes izbraucienam.",
+          "fact1Label": "Brauciens",
+          "fact1": "aptuveni 40-60 min ar auto",
+          "fact2Label": "Piemērots",
+          "fact2": "Ģimenēm, bērniem un ūdens atrakciju cienītājiem"
+        }
+      ],
+      "tipsHeading": "Praktiski padomi",
+      "tips": [
+        {
+          "title": "Biļetes",
+          "text": "Pirms brauciena pārbaudiet cenas un pieejamos piedāvājumus. Daudzos kompleksos biļetes var iegādāties tiešsaistē un izvēlēties apmeklējuma ilgumu."
+        },
+        {
+          "title": "Ko ņemt līdzi",
+          "text": "Sagatavojiet peldkostīmu vai peldbikses, dvieli un čības. Daži termālie kompleksi piedāvā papildu piederumus par maksu."
+        },
+        {
+          "title": "Atpūtas zonas",
+          "text": "Noskaidrojiet, kas iekļauts izvēlētajā biļetē. Par saunu vai labsajūtas zonu apmeklējumu var būt jāmaksā atsevišķi."
+        },
+        {
+          "title": "Ceļš",
+          "text": "Nedēļas nogalēs un skolēnu brīvlaikā termālie kompleksi mēdz būt ļoti apmeklēti. Ieplānojiet braucienu laikus, lai izvairītos no lielākajiem sastrēgumiem."
+        },
+        {
+          "title": "Ziemas atpūta",
+          "text": "Pelde siltā āra baseinā ir īpašs piedzīvojums. Pirms apmeklējuma pārbaudiet, kuras āra atrakcijas ir pieejamas."
+        }
+      ],
+      "timeNote": "Norādītie brauciena laiki ir aptuveni un attiecas uz braucienu ar automašīnu no apartamentiem Strążyska 4A, neņemot vērā lielus satiksmes sastrēgumus.",
+      "conditionsNote": "Pirms izbraukšanas pārbaudiet aktuālo darba laiku, biļešu cenas un baseinu un atrakciju pieejamību.",
+      "moreGuides": "Vairāk mūsu ceļvedī",
+      "stayHeading": "Jūsu apartamenti netālu no termālajiem baseiniem",
+      "stayText": "Pēc relaksējošas dienas atgriezieties klusumā un mierā Tatru pakājē. Izvēlieties sev piemērotus apartamentus un izbaudiet atpūtu Zakopanē.",
+      "viewApartments": "Apskatīt apartamentus"
+    }
   }
 }

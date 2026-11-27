@@ -23,13 +23,47 @@
         var segments = decodeURI(location.pathname).split('/').filter(Boolean);
         var cream = ["rezerwacje","kontakt","reservations","contact","rezervacie","foglalas","kapcsolat","rezervace","buchung","broniuvannia","rezervacija","kontaktai","kontakti","الحجوزات","اتصل-بنا"].indexOf((segments[segments.length - 1] || '').toLowerCase()) !== -1;
         document.documentElement.style.backgroundColor = cream ? '#faf8f3' : '#0b1118';
-        if (!cream) {
+        window.__fontsReady = function () {};
+        if (cream) return;
+
+        // hero intro: the photo and the text only start once the photo is decoded and the hero fonts are in, so nothing animates over an empty background
+        var root = document.documentElement;
+        var HERO = window.matchMedia('(max-width: 700px)').matches ? '/img/house-mobile.webp' : '/img/house.webp';
+        // a pre-rendered page was saved after the intro finished, so reset it to replay in order
+        root.className = root.className.replace(/\b(photo-ready|text-ready)\b/g, '').replace(/\bhero-gate\b/, '') + ' hero-gate';
+        var photo = false, fonts = false, shown = false;
+        var showText = function () { if (!shown) { shown = true; root.className += ' text-ready'; } };
+        var check = function () { if (photo && fonts) showText(); };
+        var photoDone = function () { if (!photo) { photo = true; root.className += ' photo-ready'; check(); } };
+        var fontsDone = function () { fonts = true; check(); };
+
+        if (!document.querySelector('link[rel="preload"][as="image"]')) {
           var l = document.createElement('link');
-          l.rel = 'preload'; l.as = 'image'; l.href = '/img/house.webp';
+          l.rel = 'preload'; l.as = 'image'; l.href = HERO; l.setAttribute('fetchpriority', 'high');
           document.head.appendChild(l);
         }
+        var img = new Image();
+        img.setAttribute('fetchpriority', 'high');
+        img.onload = function () { (img.decode ? img.decode() : Promise.resolve()).then(photoDone, photoDone); };
+        img.onerror = photoDone;
+        img.src = HERO;
+
+        window.__fontsReady = function () {
+          if (!document.fonts || !document.fonts.load) { fontsDone(); return; }
+          var sample = ((document.body && document.body.textContent) || 'a').slice(0, 600);
+          Promise.all(['400 1em "Playfair Display"', '300 1em Inter', '500 1em Inter', '700 1em "Roboto Slab"']
+            .map(function (font) { return document.fonts.load(font, sample); })).then(fontsDone, fontsDone);
+        };
+        // never leave the hero empty: show the text 1.8s after the first frame even if the photo or fonts are slow
+        requestAnimationFrame(function () { setTimeout(showText, 1800); });
+        setTimeout(showText, 6000);
       })();
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- fonts load without blocking the first paint; media flips to "all" once the stylesheet has arrived -->
+    <link id="gf" rel="stylesheet" media="print" onload="this.media='all';__fontsReady()" onerror="__fontsReady()" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:wght@400;500;600;700&family=Roboto+Slab:wght@100..900&display=swap">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:wght@400;500;600;700&family=Roboto+Slab:wght@100..900&display=swap"></noscript>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>

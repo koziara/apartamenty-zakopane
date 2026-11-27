@@ -1,11 +1,15 @@
-import React, { useState } from 'react'
+import React, { lazy, Suspense, useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { DateRange } from 'react-day-picker'
+import type { DateRange } from 'react-day-picker'
 import { FaRegCalendarAlt, FaArrowRight } from 'react-icons/fa'
 import { Navbar } from '../../elements'
-import DateRangeModal from './DateRangeModal'
+import whenIdle from '../../elements/whenIdle'
 import { useI18n } from '../../i18n'
 import "./header.css"
+
+// the calendar (and its date library) is a separate download, fetched in the background so the first click is instant
+const loadModal = () => import('./DateRangeModal');
+const DateRangeModal = lazy(loadModal);
 
 const toIso = (d: Date) => {
   const pad = (n: number) => String(n).padStart(2, '0');
@@ -18,6 +22,7 @@ const Header = () => {
   const navigate = useNavigate();
   const [range, setRange] = useState<DateRange | undefined>();
   const [open, setOpen] = useState(false);
+  useEffect(() => whenIdle(() => { loadModal(); }), []);
 
   const search = (e: React.FormEvent) => {
     e.preventDefault();
@@ -49,11 +54,13 @@ const Header = () => {
           </form>
         </div>
         {open && (
-          <DateRangeModal
-            initial={range}
-            onConfirm={r => { setRange(r); setOpen(false); }}
-            onClose={() => setOpen(false)}
-          />
+          <Suspense fallback={null}>
+            <DateRangeModal
+              initial={range}
+              onConfirm={r => { setRange(r); setOpen(false); }}
+              onClose={() => setOpen(false)}
+            />
+          </Suspense>
         )}
     </header>
   )

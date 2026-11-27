@@ -50,7 +50,8 @@
     "reservations": "Foglalások",
     "contact": "Kapcsolat",
     "openMenu": "Menü megnyitása",
-    "closeMenu": "Menü bezárása"
+    "closeMenu": "Menü bezárása",
+    "guide": "Útikalauz"
   },
   "language": {
     "label": "Nyelv"
@@ -601,5 +602,322 @@
     "informationHeading": "Információk a túraútvonalakról",
     "metaTitle": "Túraútvonalak a Strążyska-völgy közelében | Zakopane",
     "metaDescription": "Fedezze fel a Strążyska-völgy környéki túraútvonalakat Zakopanéban. Siklawica-vízesés, Sarnia Skała, Białego-völgy és további gyönyörű hegyi túrák."
+  },
+  "guides": {
+    "common": {
+      "difficultyLabel": "Nehézség",
+      "websiteLink": "Weboldal",
+      "newTab": "új lap"
+    },
+    "winter": {
+      "navLabel": "Tél és síelés",
+      "metaTitle": "Síelés Zakopanéban - sípályák az apartmanok közelében | Dolina Strążyska",
+      "metaDescription": "Sípályák a Dolina Strążyska apartmanok közelében, Zakopanéban: Polana Szymoszkowa, Nosal, Kasprowy Wierch és Białka Tatrzańska. Menetidők és hasznos tudnivalók.",
+      "heroLine1": "Tél a Tátrában.",
+      "heroLine2": "Síléceken.",
+      "heroPhotoAlt": "Sípálya Zakopanéban télen.",
+      "intro": "Az első kanyarok, kényelmes lesiklások vagy egy izgalmas síkihívás? Fedezd fel Zakopane és környéke sípályáit, és válaszd ki a tökéletes helyet egy téli naphoz.",
+      "explore": "Fedezd fel a sípályákat",
+      "locationIntro": "A téli pihenésed itt kezdődik",
+      "featured": "A legközelebb",
+      "heading": "Sípályák a közelben",
+      "items": [
+        {
+          "name": "Polana Szymoszkowa",
+          "difficulty": "Könnyű-közepes",
+          "description": "Festői sípálya gyönyörű kilátással a Tátrára. Az enyhébb lejtő tökéletes a síelés tanulásához, a hosszabb lesiklópálya pedig több izgalmat kínál azoknak, akik már magabiztosan állnak a sílécen. Remek választás néhány órányi téli kikapcsolódáshoz.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 5-10 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Kezdőknek és középhaladóknak"
+        },
+        {
+          "name": "Nosal",
+          "difficulty": "Könnyű",
+          "description": "Ideális hely az első síélményekhez. A rövid, enyhe pályák, a síiskolák és a barátságos hangulat miatt Nosal különösen jó választás gyerekeknek, családoknak és mindenkinek, aki most ismerkedik a síeléssel.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 10-15 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Kezdőknek és gyerekeknek"
+        },
+        {
+          "name": "Kasprowy Wierch",
+          "difficulty": "Nehéz",
+          "description": "Síelés a Tátra szívében, magas hegycsúcsok ölelésében. A Gąsienicowy- és a Goryczkowy-katlan kihívást jelentő pályái és a különleges panoráma miatt ez a hely a tapasztalt síelőknek ajánlott. Igazi hegyi kaland azoknak, akik egy könnyed lesiklásnál többre vágynak.",
+          "fact1Label": "Megközelítés",
+          "fact1": "Kuźnicéig, majd felvonóval a Kasprowy Wierch csúcsára",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Haladó síelőknek"
+        },
+        {
+          "name": "Białka Tatrzańska",
+          "difficulty": "Könnyű-közepes",
+          "description": "Nagy síközpont széles pályákkal, modern felvonókkal és kiváló szolgáltatásokkal. Enyhe tanulópályák és hosszabb lesiklások egyaránt várnak. Tökéletes egész napos program, amelyet a közeli termálfürdőben töltött pihenéssel zárhatsz.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 45-60 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Kezdőknek, családoknak és középhaladóknak"
+        }
+      ],
+      "tips": [
+        {
+          "title": "Síbérletek",
+          "text": "Indulás előtt nézd meg az árakat és a választható bérlettípusokat. Egyes síközpontokban online is vásárolhatsz."
+        },
+        {
+          "title": "Felszerelés",
+          "text": "Nem kell mindent magaddal hoznod. A pályák közelében sí-, snowboard- és felszereléskölcsönzők működnek."
+        },
+        {
+          "title": "Megközelítés",
+          "text": "Télen az utak és a parkolók zsúfoltak lehetnek. Érdemes korán indulni, különösen hétvégén és az iskolai szünetek idején."
+        },
+        {
+          "title": "Síoktatás",
+          "text": "Ha most kezded, kérd oktató segítségét. Sok pálya mellett gyerekeknek és felnőtteknek is működnek síiskolák."
+        }
+      ],
+      "timeNote": "A megadott menetidők tájékoztató jellegűek, az apartmanok környékéről induló autóútra vonatkoznak, jelentős forgalmi dugók nélkül. A Kasprowy Wierch csúcsára Kuźnicéből indul felvonó; annak alsó állomását magánautóval nem lehet közvetlenül megközelíteni.",
+      "conditionsNote": "Indulás előtt ellenőrizd az aktuális hó- és időjárási viszonyokat, valamint a pályák és felvonók nyitvatartását.",
+      "stayHeading": "Apartmanod a sípályák közelében",
+      "stayText": "Egy síeléssel töltött nap után térj vissza a Tátra lábánál váró nyugalomba. Válaszd ki a hozzád illő apartmant, és élvezd a telet Zakopanéban.",
+      "mapLink": "Megtekintés a térképen",
+      "tipsHeading": "Hasznos tudnivalók",
+      "moreGuides": "További tippek az útikalauzban",
+      "viewApartments": "Apartmanok megtekintése"
+    },
+    "attractions": {
+      "navLabel": "Látnivalók",
+      "metaTitle": "Zakopane látnivalói az apartmanok közelében | Dolina Strążyska",
+      "metaDescription": "Zakopane legérdekesebb látnivalói a Dolina Strążyska apartmanok közelében: Krupówki, Gubałówka, Wielka Krokiew és Willa Atma. Gyaloglási idők és hasznos tudnivalók.",
+      "heroLine1": "Zakopane.",
+      "heroLine2": "Több mint hegyek.",
+      "heroPhotoAlt": "A Krupówki utca Zakopanéban.",
+      "intro": "Séta a Krupówki utcán, panoráma a Gubałówkáról vagy Zakopane történetének felfedezése? Ismerd meg az apartmanjaink közelében található látnivalókat, és válaszd ki a kedvencedet.",
+      "explore": "Látnivalók felfedezése",
+      "locationIntro": "Fedezd fel Zakopanét a saját tempódban",
+      "featured": "Zakopane szíve",
+      "heading": "Látnivalók a környéken",
+      "mapLink": "Megtekintés térképen",
+      "items": [
+        {
+          "name": "Krupówki",
+          "description": "Zakopane legismertebb sétálóutcáját helyi éttermek, kávézók és kis üzletek szegélyezik. Tökéletes egy kényelmes sétához, a hegyvidéki finomságok megkóstolásához és a város különleges hangulatának átéléséhez.",
+          "fact1Label": "Gyalog",
+          "fact1": "kb. 15 perc gyalog",
+          "fact2Label": "A helyszínen",
+          "fact2": "Séta, éttermek és vásárlás"
+        },
+        {
+          "name": "Gubałówka",
+          "description": "Zakopane egyik legismertebb kilátóhelye. A siklóval feljuthatsz a csúcsra, ahonnan gyönyörű panoráma nyílik a Tátrára és az egész városra. Fent éttermek, kilátóteraszok és kellemes sétautak is várnak.",
+          "fact1Label": "Gyalog",
+          "fact1": "kb. 20-30 perc gyalog a sikló alsó állomásáig",
+          "fact2Label": "A helyszínen",
+          "fact2": "Panoráma a Tátrára és Zakopanéra"
+        },
+        {
+          "name": "Wielka Krokiew",
+          "description": "A híres síugrósáncon világkupa-versenyeket rendeznek. Nézd meg közelről a lengyel síugrók nagy sikereinek helyszínét! Ha a libegő üzemel, felmehetsz, és a versenyzők szemszögéből csodálhatod meg a kilátást.",
+          "fact1Label": "Gyalog",
+          "fact1": "kb. 25-35 perc gyalog",
+          "fact2Label": "A helyszínen",
+          "fact2": "Síugrósánc és kilátópont"
+        },
+        {
+          "name": "Willa Atma",
+          "description": "Ebben a történelmi faházban élt Karol Szymanowski, a neves lengyel zeneszerző. Ma hangulatos múzeum működik itt, amely személyes emlékeken keresztül mutatja be a művészt és Zakopane zenei múltját. Kiváló választás egy nyugodt, kulturális délutánhoz.",
+          "fact1Label": "Gyalog",
+          "fact1": "kb. 10-15 perc gyalog",
+          "fact2Label": "A helyszínen",
+          "fact2": "Múzeum és helytörténet"
+        }
+      ],
+      "tipsHeading": "Hasznos tudnivalók",
+      "tips": [
+        {
+          "title": "Nyitvatartás",
+          "text": "Indulás előtt ellenőrizd a múzeum aktuális nyitvatartását, valamint a sikló és a felvonók működését."
+        },
+        {
+          "title": "Jegyek",
+          "text": "A Gubałówkára közlekedő siklóra online is vásárolhatsz jegyet. Főszezonban érdemes előre tervezni, hogy elkerüld a sorban állást."
+        },
+        {
+          "title": "Mikor érdemes menni?",
+          "text": "A Gubałówkára tiszta időben menj fel, a Krupówki utcát pedig este is érdemes felkeresni, amikor különleges a város hangulata."
+        },
+        {
+          "title": "Gyalogos városnézés",
+          "text": "Zakopane számos látnivalója autó nélkül is felfedezhető, így egyetlen séta során több helyet is meglátogathatsz."
+        }
+      ],
+      "timeNote": "A megadott gyaloglási idők becslések, és az apartmanoktól (Strążyska utca 4A) egy irányba, megállók nélkül értendők. A Gubałówkához megadott idő csak a sikló alsó állomásáig tartó sétát jelenti, nem tartalmazza a feljutást a csúcsra.",
+      "conditionsNote": "Indulás előtt ellenőrizd a látnivalók aktuális nyitvatartását és elérhetőségét.",
+      "moreGuides": "További tippek az útikalauzban",
+      "stayHeading": "Apartmanod a látnivalók közelében",
+      "stayText": "Fedezd fel Zakopanét a saját tempódban, majd egy élményekkel teli nap után térj vissza a Tátra lábánál váró nyugalomba. Válaszd ki az apartmanodat, és tervezd meg a pihenésedet.",
+      "viewApartments": "Apartmanok megtekintése"
+    },
+    "morskieOko": {
+      "navLabel": "Morskie Oko",
+      "metaTitle": "Így juthatsz el a Morskie Oko-tóhoz Zakopanéból | Dolina Strążyska",
+      "metaDescription": "Így juthatsz el a Morskie Oko-tóhoz a Dolina Strążyska apartmanoktól: minibusz, autó és parkolás Palenica Białczańskán, TPN elektromos busz és gyalogos útvonal. Menetidők és hasznos tanácsok.",
+      "heroLine1": "Morskie Oko.",
+      "heroLine2": "Lépésről lépésre.",
+      "heroPhotoAlt": "A Morskie Oko-tó a tátrai csúcsok ölelésében.",
+      "intro": "A Tátra egyik legszebb helye, fenséges hegycsúcsok ölelésében. Tudd meg, hogyan juthatsz el a Morskie Oko-tóhoz, válaszd ki a számodra legkényelmesebb közlekedési módot, és tervezd meg hegyi kirándulásodat.",
+      "explore": "Így juthatsz el oda",
+      "locationIntro": "A kalandod itt kezdődik",
+      "featured": "Ajánljuk",
+      "heading": "Hogyan juthatsz el oda?",
+      "mapLink": "Megtekintés térképen",
+      "items": [
+        {
+          "name": "Minibusz",
+          "description": "Kényelmes módja annak, hogy parkolási gondok nélkül eljuss a túraútvonal kezdetéhez. Zakopane autóbusz-állomásáról rendszeresen indulnak minibuszok Palenica Białczańskába. Onnan gyalog indulhatsz tovább a Morskie Oko-tóhoz.",
+          "fact1Label": "Menetidő",
+          "fact1": "kb. 40-60 perc Zakopane buszpályaudvaráról",
+          "fact2Label": "Tudnivaló",
+          "fact2": "A jegyet a sofőrnél vásárolhatod meg"
+        },
+        {
+          "name": "Autó és parkolás",
+          "description": "Ha inkább saját autóval utaznál, Palenica Białczańskában, a Tátrai Nemzeti Park (TPN) parkolójában hagyhatod az autódat. Különösen főszezonban és hétvégén érdemes előre, online parkolóhelyet foglalni. A tóhoz vezető gyalogos útvonal a parkolóból indul.",
+          "fact1Label": "Menetidő",
+          "fact1": "kb. 40-60 perc autóval",
+          "fact2Label": "Tudnivaló",
+          "fact2": "A parkolójegyet előre vásárold meg"
+        },
+        {
+          "name": "TPN elektromos busz",
+          "description": "A Tátrai Nemzeti Park elektromos buszai alternatívát kínálnak a hosszú gyalogtúra helyett. Egyes járatok Zakopanéból vagy Palenica Białczańskából a Włosienica tisztásig viszik az utasokat, ahonnan már csak egy rövid séta választ el a Morskie Oko-tótól.",
+          "fact1Label": "Gyaloglás",
+          "fact1": "kb. 30-40 perc Włosienicától",
+          "fact2Label": "Tudnivaló",
+          "fact2": "A járatok a TPN aktuális menetrendje szerint közlekednek",
+          "linkLabel": "Járatok ellenőrzése"
+        },
+        {
+          "name": "Gyalog Palenicából",
+          "description": "A Morskie Oko-tóhoz vezető legnépszerűbb út a piros jelzésen halad a festői Białka-völgyben. Útközben elhaladsz a Wodogrzmoty Mickiewicza vízesések és a Włosienica tisztás mellett, végül pedig eléd tárul a tátrai csúcsokkal körülvett tó lenyűgöző látványa.",
+          "fact1Label": "Időtartam",
+          "fact1": "kb. 2 óra 30 perc egy irányba",
+          "fact2Label": "Útvonal",
+          "fact2": "kb. 8 km, nagyrészt aszfaltozott úton"
+        }
+      ],
+      "tipsHeading": "Hasznos tanácsok",
+      "tips": [
+        {
+          "title": "Parkolás",
+          "text": "Vásárold meg előre a parkolójegyet a TPN honlapján. A helyek száma korlátozott, a korai érkezés pedig növeli az esélyt, hogy a túraútvonal bejáratához közel parkolhass."
+        },
+        {
+          "title": "Belépőjegyek",
+          "text": "A Tátrai Nemzeti Parkba belépőjegy szükséges. Online vásárlással elkerülheted a sorban állást."
+        },
+        {
+          "title": "Indulás",
+          "text": "Érdemes kora reggel elindulni. A teljes, Palenicából induló oda-vissza gyalogtúrára az utazási idő nélkül legalább 7 órát szánj."
+        },
+        {
+          "title": "Útviszonyok",
+          "text": "Jó körülmények között az út technikailag könnyű, de hosszú és emelkedőkkel tarkított. Télen jeges lehet, és egyes szakaszokat lavinaveszély miatt lezárhatnak."
+        },
+        {
+          "title": "Lovas kocsik",
+          "text": "A lovas kocsik csak a Wodogrzmoty Mickiewicza vízesésekig közlekedő, rövidített útvonalon járnak. Onnan a tóhoz gyalog kell továbbmenni."
+        },
+        {
+          "title": "Természetvédelem",
+          "text": "A Morskie Oko-tóhoz vezető útvonalra kutyát nem szabad vinni. Minden szemetet vigyél magaddal vissza."
+        }
+      ],
+      "timeNote": "A megadott idők tájékoztató jellegűek, és a forgalomtól, az időjárástól, valamint a gyaloglás tempójától függenek. Az elektromos buszok menetrend és időjárási viszonyok szerint közlekednek, télen a szolgáltatás szünetelhet.",
+      "conditionsNote": "Indulás előtt ellenőrizd az aktuális túraútviszonyokat és a Tátrai Nemzeti Park szabályait.",
+      "infoLink": "TPN-információk",
+      "moreGuides": "További ötletek az útikalauzban",
+      "stayHeading": "Indulj a Morskie Oko-tóhoz az apartmanodból",
+      "stayText": "Tervezz egy napot tátrai panorámákkal, majd térj vissza a hegyek lábánál fekvő nyugodt környezetbe pihenni. Válaszd ki az apartmanodat, és fedezd fel a Tátrát a saját tempódban.",
+      "viewApartments": "Apartmanok megtekintése"
+    },
+    "thermalPools": {
+      "navLabel": "Termálfürdők és medencék",
+      "metaTitle": "Termálfürdők és medencék Zakopane közelében | Dolina Strążyska",
+      "metaDescription": "Termálfürdők és medencék a Dolina Strążyska apartmanok közelében: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA és Terma Bania. Menetidők és hasznos tudnivalók.",
+      "heroLine1": "Termálfürdők és medencék.",
+      "heroLine2": "Itt az ideje a pihenésnek.",
+      "heroPhotoAlt": "Termálmedence kilátással a Tátrára.",
+      "intro": "Meleg vizes medencék, vízi élmények vagy nyugodt kikapcsolódás hegyi panorámával? Fedezd fel Zakopane és környéke termálfürdőit, és találd meg a tökéletes helyet a feltöltődéshez egy élményekkel teli nap után.",
+      "explore": "Fedezd fel a közeli termálfürdőket",
+      "locationIntro": "Pihenj a saját ritmusodban",
+      "featured": "A legközelebb",
+      "heading": "Termálfürdők és medencék a környéken",
+      "mapLink": "Megtekintés a térképen",
+      "items": [
+        {
+          "name": "Termy Zakopiańskie",
+          "description": "Medencekomplexum Zakopane szívében. Élmény- és pihenőmedencék, csúszdák, szaunák, valamint a Tátrára néző szabadtéri medence vár. Remek választás néhány órás vízi szórakozáshoz vagy pihenéshez anélkül, hogy el kellene hagynod a várost.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 10-15 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Családoknak, gyerekeknek és az úszás szerelmeseinek"
+        },
+        {
+          "name": "Chochołowskie Termy",
+          "description": "Tágas fürdőkomplexum beltéri és szabadtéri termálmedencékkel. Vízi attrakciók, csúszdák, hidromasszázs és gazdag szaunakínálat vár. Ideális hely egy vidám családi naphoz vagy a meleg vízben töltött nyugodt pihenéshez.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 30-40 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Családoknak, pároknak és a pihenés kedvelőinek"
+        },
+        {
+          "name": "Termy BUKOVINA",
+          "description": "Modern termálfürdő a Tátra természeti környezetében. Beltéri és kültéri medencék, pezsgőfürdők, szaunák és csúszdák ötvözik a kikapcsolódást a vízi szórakozással. Kiváló választás egy nyugodt délutánhoz vagy egy hosszabb feltöltődéshez hegyi túra után.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 35-50 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Pároknak, családoknak és a wellness kedvelőinek"
+        },
+        {
+          "name": "Terma Bania",
+          "description": "Białka Tatrzańska népszerű termálfürdője egyszerre kínál vízi élményeket és nyugodt pihenést. Csúszdák, gyermekmedencék, meleg vizes pihenőzóna és szaunavilág gondoskodik arról, hogy mindenki találjon kedvére valót. Remek ötlet egy egész napos családi kiránduláshoz.",
+          "fact1Label": "Autóval",
+          "fact1": "kb. 40-60 perc",
+          "fact2Label": "Kinek ajánljuk",
+          "fact2": "Családoknak, gyerekeknek és a vízi élmények kedvelőinek"
+        }
+      ],
+      "tipsHeading": "Hasznos tudnivalók",
+      "tips": [
+        {
+          "title": "Belépők",
+          "text": "Indulás előtt ellenőrizd az árakat és az elérhető jegytípusokat. Sok helyen online is vásárolhatsz belépőt, és kiválaszthatod a tartózkodás időtartamát."
+        },
+        {
+          "title": "Mit vigyél magaddal",
+          "text": "Fürdőruhát, törölközőt és papucsot mindenképp készíts be. Egyes fürdők felár ellenében további felszerelést is biztosítanak."
+        },
+        {
+          "title": "Pihenőzónák",
+          "text": "Nézd meg, pontosan mire jogosít a jegyed. A szaunavilág vagy a wellnessrészleg használatáért külön díjat számíthatnak fel."
+        },
+        {
+          "title": "Utazás",
+          "text": "Hétvégén és iskolai szünetekben a termálfürdők nagyon népszerűek. Érdemes előre megtervezni az utat, hogy elkerüld a legnagyobb forgalmat."
+        },
+        {
+          "title": "Téli pihenés",
+          "text": "A meleg szabadtéri medencében fürdőzés különleges élmény. Látogatás előtt ellenőrizd, mely szabadtéri attrakciók üzemelnek."
+        }
+      ],
+      "timeNote": "A megadott menetidők tájékoztató jellegűek, és a Strążyska 4A alatti apartmanoktól induló autóútra vonatkoznak, jelentősebb forgalmi dugók nélkül.",
+      "conditionsNote": "Indulás előtt ellenőrizd a nyitvatartást, a jegyárakat, valamint a medencék és attrakciók elérhetőségét.",
+      "moreGuides": "További tippek az útikalauzban",
+      "stayHeading": "Apartmanod a termálfürdők közelében",
+      "stayText": "Egy pihentető nap után térj vissza a Tátra lábánál található csendes környezetbe. Válaszd ki a hozzád illő apartmant, és élvezd a zakopanei kikapcsolódást.",
+      "viewApartments": "Apartmanok megtekintése"
+    }
   }
 }

@@ -4,6 +4,7 @@ import { FiMail } from 'react-icons/fi';
 import { MdPlace } from 'react-icons/md';
 import { FaInstagram, FaFacebook, FaWhatsapp } from "react-icons/fa";
 import { useI18n, LangLink } from '../../i18n';
+import { guideKeys, guides } from '../guides/guides';
 import './footer.css';
 
 type FooterProps = {
@@ -17,7 +18,7 @@ const socials = [
 ];
 
 const Footer = (props: FooterProps) => {
-  const { t } = useI18n();
+  const { t, messages } = useI18n();
   const moveToApartments = () => {
     const element: HTMLElement | null = document.getElementById("apartments")
     if(element){
@@ -41,7 +42,7 @@ const Footer = (props: FooterProps) => {
     <footer className='site-footer'>
       <div className='site-footer__grid' data-nosnippet>
         <LangLink to='/' className='site-footer__brand' aria-label={t('brand.home')}>
-          <img src='/img/logo-dark.svg' alt={t('brand.name')} width={2139} height={973} />
+          <img src='/img/logo-dark.svg' alt={t('brand.name')} width={2139} height={973} loading='lazy' decoding='async' />
         </LangLink>
 
         <nav className='site-footer__column' aria-label={t('footer.links')}>
@@ -49,6 +50,7 @@ const Footer = (props: FooterProps) => {
           <LangLink to={"/"} state={{ scrollTo: 'apartments' }} onClick={moveToApartments}>{t('nav.apartments')}</LangLink>
           <LangLink to={"/Rezerwacje"}>{t('nav.reservations')}</LangLink>
           <LangLink to='/Szlaki'>{t('nearbyTrails.navLabel')}</LangLink>
+          {guideKeys.map(key => <LangLink key={key} to={guides[key].path}>{messages.guides[key].navLabel}</LangLink>)}
           <LangLink to={"/Kontakt"}>{t('nav.contact')}</LangLink>
         </nav>
 

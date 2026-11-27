@@ -1,6 +1,6 @@
 // Shared by React and the Node build; the caller supplies the JSON slug mapping.
 export function createRouting(routeSlugs) {
-  const legacySlugs = { reservations: 'Rezerwacje', contact: 'Kontakt', trails: 'Szlaki', apartment: 'Apartament' };
+  const legacySlugs = { reservations: 'Rezerwacje', contact: 'Kontakt', trails: 'Szlaki', apartment: 'Apartament', winter: 'Zima', attractions: 'Atrakcje', morskieOko: 'Morskie-Oko', thermalPools: 'Termy' };
   const decodeSegment = value => {
     try { return decodeURIComponent(value); } catch { return value; }
   };

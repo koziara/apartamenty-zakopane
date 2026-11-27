@@ -15,7 +15,7 @@ const Slide = ({ src, alt, hidden }: { src?: string; alt: string; hidden: boolea
   useEffect(() => { if (ref.current?.complete && ref.current.naturalWidth) setLoaded(true); }, [src]);
   return (
     <div className='apartment-container__slide' aria-hidden={hidden}>
-      {src && <img ref={ref} src={src} alt={alt} draggable={false} className={loaded ? 'is-loaded' : ''} onLoad={() => setLoaded(true)} />}
+      {src && <img ref={ref} src={src} alt={alt} draggable={false} loading='lazy' decoding='async' className={loaded ? 'is-loaded' : ''} onLoad={() => setLoaded(true)} />}
     </div>
   );
 };
@@ -158,7 +158,7 @@ const Apartment = (props:ListProps) => {
         <div className='apartment-container__details'>
           <span><FiUsers aria-hidden='true' /> {t('card.capacity', { count: props.capacity })}</span>
           <span><FiMaximize aria-hidden='true' /> {props.size}</span>
-          <span><img src={highlight.icon} alt='' aria-hidden='true' draggable={false} />{highlight.label}</span>
+          <span><img src={highlight.icon} alt='' aria-hidden='true' draggable={false} loading='lazy' decoding='async' />{highlight.label}</span>
         </div>
 
         <span className='apartment-container__button'>

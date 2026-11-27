@@ -1,7 +1,7 @@
 import { ComponentProps, createContext, ReactNode, useCallback, useContext, useEffect, useMemo } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import type { DayPickerProps } from 'react-day-picker';
-import { DEFAULT_LANG, Lang, languages } from './languages';
+import { DEFAULT_LANG, Lang, isLanguageLoaded, languages, loadLanguage } from './languages';
 import type { ApartmentText, Messages, MessagePath, PluralMessage, PluralPath } from './types';
 import { languageFromPath, localizePath } from './routing';
 
@@ -35,7 +35,9 @@ export const I18nProvider = ({ children }: { children: ReactNode }) => {
   const lang = languageFromPath(pathname) as Lang;
 
   const setLang = useCallback((next: Lang) => {
-    navigate(localizePath(pathname, next) + search + hash);
+    const go = () => navigate(localizePath(pathname, next) + search + hash);
+    // the new language's texts are a separate download, so switch once they are here
+    if (isLanguageLoaded(next)) go(); else loadLanguage(next).then(go);
   }, [navigate, pathname, search, hash]);
 
   const value = useMemo<I18n>(() => {

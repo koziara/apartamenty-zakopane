@@ -4,6 +4,7 @@ import terms from './terms';
 import privacy from './privacy';
 import photoAlts from './photoAlts';
 import nearbyTrails from './nearbyTrails.json';
+import guides from './guides.json';
 
 // Polish is the default language and the master shape: every other language must define the same keys
 const pl = {
@@ -59,6 +60,7 @@ const pl = {
     contact: 'Kontakt',
     openMenu: 'Otwórz menu',
     closeMenu: 'Zamknij menu',
+    guide: 'Przewodnik',
   },
   language: {
     label: 'Język',
@@ -232,6 +234,7 @@ const pl = {
   apartments,
   photoAlts,
   nearbyTrails,
+  guides,
 };
 
 export default pl;

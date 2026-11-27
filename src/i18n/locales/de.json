@@ -50,7 +50,8 @@
     "reservations": "Buchungen",
     "contact": "Kontakt",
     "openMenu": "Menü öffnen",
-    "closeMenu": "Menü schließen"
+    "closeMenu": "Menü schließen",
+    "guide": "Reiseführer"
   },
   "language": {
     "label": "Sprache"
@@ -601,5 +602,322 @@
     "informationHeading": "Informationen zu den Wanderwegen",
     "metaTitle": "Wanderwege rund um das Strążyska-Tal | Zakopane & Tatra",
     "metaDescription": "Entdecken Sie Wanderwege nahe dem Strążyska-Tal in Zakopane. Siklawica-Wasserfall, Sarnia Skała, Białego-Tal und weitere schöne Wanderrouten in der Tatra."
+  },
+  "guides": {
+    "common": {
+      "difficultyLabel": "Schwierigkeitsgrad",
+      "websiteLink": "Webseite",
+      "newTab": "neuer Tab"
+    },
+    "winter": {
+      "navLabel": "Winter und Skifahren",
+      "metaTitle": "Skifahren in Zakopane - Pisten nahe den Apartments | Dolina Strążyska",
+      "metaDescription": "Skipisten in der Nähe der Apartments Dolina Strążyska in Zakopane: Polana Szymoszkowa, Nosal, Kasprowy Wierch und Białka Tatrzańska. Fahrzeiten und praktische Tipps.",
+      "heroLine1": "Winter in der Tatra.",
+      "heroLine2": "Auf Skiern.",
+      "heroPhotoAlt": "Skipiste in Zakopane im Winter.",
+      "intro": "Die ersten Schwünge, gemütliche Abfahrten oder eine neue Herausforderung auf Skiern? Entdecke die Skipisten in Zakopane und Umgebung und finde das passende Ziel für deinen Wintertag.",
+      "explore": "Skipisten entdecken",
+      "locationIntro": "Dein Winterurlaub beginnt hier",
+      "featured": "Am nächsten",
+      "heading": "Skipisten in der Nähe",
+      "items": [
+        {
+          "name": "Polana Szymoszkowa",
+          "difficulty": "Leicht-mittel",
+          "description": "Eine malerische Skipiste mit herrlichem Panoramablick auf die Tatra. Die sanftere Abfahrt eignet sich hervorragend zum Skifahrenlernen, während die längere Strecke für alle, die bereits sicher auf Skiern stehen, mehr Abwechslung bietet. Eine tolle Wahl für ein paar aktive Stunden im Schnee.",
+          "fact1Label": "Mit dem Auto",
+          "fact1": "ca. 5-10 Min.",
+          "fact2Label": "Geeignet für",
+          "fact2": "Anfänger und Fortgeschrittene mit etwas Erfahrung"
+        },
+        {
+          "name": "Nosal",
+          "difficulty": "Leicht",
+          "description": "Der ideale Ort für die ersten Schritte auf Skiern. Kurze, sanfte Pisten, Skischulen und eine freundliche Atmosphäre machen Nosal besonders attraktiv für Kinder, Familien und alle, die gerade erst mit dem Skifahren beginnen.",
+          "fact1Label": "Mit dem Auto",
+          "fact1": "ca. 10-15 Min.",
+          "fact2Label": "Geeignet für",
+          "fact2": "Anfänger und Kinder"
+        },
+        {
+          "name": "Kasprowy Wierch",
+          "difficulty": "Schwer",
+          "description": "Skifahren im Herzen der Tatra, umgeben von hohen Berggipfeln. Anspruchsvolle Abfahrten in den Kesseln Gąsienicowy und Goryczkowy sowie außergewöhnliche Ausblicke machen dieses Gebiet zu einem Ziel für erfahrene Skifahrer. Ein echtes Bergerlebnis für alle, denen eine gemütliche Abfahrt nicht genügt.",
+          "fact1Label": "Anreise",
+          "fact1": "Nach Kuźnice, anschließend mit der Seilbahn auf den Kasprowy Wierch",
+          "fact2Label": "Geeignet für",
+          "fact2": "Erfahrene Skifahrer"
+        },
+        {
+          "name": "Białka Tatrzańska",
+          "difficulty": "Leicht-mittel",
+          "description": "Ein weitläufiges Skigebiet mit breiten Pisten, modernen Liften und einer hervorragenden Infrastruktur. Hier findest du sowohl sanfte Übungshänge als auch längere Abfahrten. Ideal für einen Tagesausflug, den du mit Entspannung in einer nahe gelegenen Therme ausklingen lassen kannst.",
+          "fact1Label": "Mit dem Auto",
+          "fact1": "ca. 45-60 Min.",
+          "fact2Label": "Geeignet für",
+          "fact2": "Anfänger, Familien und leicht Fortgeschrittene"
+        }
+      ],
+      "tips": [
+        {
+          "title": "Skipässe",
+          "text": "Informiere dich vor der Abfahrt über Preise und verfügbare Ticketarten. In manchen Skigebieten kannst du Skipässe online kaufen."
+        },
+        {
+          "title": "Ausrüstung",
+          "text": "Du musst nicht alles selbst mitbringen. In der Nähe der Pisten gibt es Verleihe für Ski, Snowboards und Zubehör."
+        },
+        {
+          "title": "Anreise",
+          "text": "Im Winter können Straßen und Parkplätze stark ausgelastet sein. Besonders an Wochenenden und in den Ferien lohnt es sich, früh loszufahren."
+        },
+        {
+          "title": "Skikurse",
+          "text": "Wenn du gerade anfängst, hilft dir ein Skilehrer beim Einstieg. An vielen Pisten gibt es Skischulen für Kinder und Erwachsene."
+        }
+      ],
+      "timeNote": "Die angegebenen Fahrzeiten sind Richtwerte für Autofahrten aus der Umgebung der Apartments, ohne größere Verkehrsstaus. Zum Kasprowy Wierch gelangst du mit der Seilbahn ab Kuźnice; die Talstation kann nicht direkt mit dem Privatwagen angefahren werden.",
+      "conditionsNote": "Informiere dich vor dem Ausflug über die aktuelle Schnee- und Wetterlage sowie über geöffnete Pisten und Lifte.",
+      "stayHeading": "Dein Apartment in Pistennähe",
+      "stayText": "Nach einem Tag auf der Piste kehrst du zur Ruhe und Erholung am Fuß der Tatra zurück. Wähle dein passendes Apartment und genieße den Winter in Zakopane.",
+      "mapLink": "Auf der Karte ansehen",
+      "tipsHeading": "Praktische Tipps",
+      "moreGuides": "Mehr im Reiseführer",
+      "viewApartments": "Apartments ansehen"
+    },
+    "attractions": {
+      "navLabel": "Sehenswürdigkeiten",
+      "metaTitle": "Sehenswürdigkeiten in Zakopane nahe den Apartments | Dolina Strążyska",
+      "metaDescription": "Die schönsten Sehenswürdigkeiten Zakopanes nahe den Apartments Dolina Strążyska: Krupówki, Gubałówka, Wielka Krokiew und Willa Atma. Gehzeiten und praktische Tipps.",
+      "heroLine1": "Zakopane.",
+      "heroLine2": "Mehr als nur Berge.",
+      "heroPhotoAlt": "Die Krupówki-Straße in Zakopane.",
+      "intro": "Ein Bummel über die Krupówki, die Aussicht von der Gubałówka oder ein Einblick in Zakopanes Geschichte? Entdecken Sie die Sehenswürdigkeiten in der Nähe unserer Apartments und finden Sie Ihr persönliches Highlight.",
+      "explore": "Sehenswürdigkeiten entdecken",
+      "locationIntro": "Entdecken Sie Zakopane in Ihrem eigenen Tempo",
+      "featured": "Das Herz von Zakopane",
+      "heading": "Sehenswertes in der Umgebung",
+      "mapLink": "Auf der Karte ansehen",
+      "items": [
+        {
+          "name": "Krupówki",
+          "description": "Zakopanes bekannteste Fußgängerzone ist gesäumt von regionalen Restaurants, Cafés und kleinen Geschäften. Ideal für einen gemütlichen Spaziergang, zum Probieren von Spezialitäten der Region und um die besondere Atmosphäre der Stadt zu erleben.",
+          "fact1Label": "Zu Fuß",
+          "fact1": "ca. 15 Min. zu Fuß",
+          "fact2Label": "Vor Ort",
+          "fact2": "Spazieren, essen und einkaufen"
+        },
+        {
+          "name": "Gubałówka",
+          "description": "Einer der bekanntesten Aussichtspunkte von Zakopane. Die Standseilbahn bringt Sie auf den Berg, wo Sie ein herrliches Panorama auf die Tatra und die Stadt erwartet. Oben gibt es außerdem Restaurants, Aussichtsterrassen und schöne Wege für einen Spaziergang.",
+          "fact1Label": "Zu Fuß",
+          "fact1": "ca. 20-30 Min. zu Fuß bis zur Talstation der Standseilbahn",
+          "fact2Label": "Vor Ort",
+          "fact2": "Panorama der Tatra und von Zakopane"
+        },
+        {
+          "name": "Wielka Krokiew",
+          "description": "Auf dieser berühmten Skisprungschanze finden Weltcup-Wettbewerbe statt. Besichtigen Sie den Schauplatz großer Erfolge polnischer Skispringer. Wenn der Sessellift in Betrieb ist, können Sie hinauffahren und die Aussicht aus der Perspektive der Sportler genießen.",
+          "fact1Label": "Zu Fuß",
+          "fact1": "ca. 25-35 Min. zu Fuß",
+          "fact2Label": "Vor Ort",
+          "fact2": "Skisprungschanze und Aussichtspunkt"
+        },
+        {
+          "name": "Willa Atma",
+          "description": "In dieser historischen Holzvilla lebte der bedeutende polnische Komponist Karol Szymanowski. Heute befindet sich hier ein kleines Museum mit Erinnerungsstücken des Künstlers, das Einblicke in Zakopanes Musikgeschichte bietet. Ein schönes Ziel für einen ruhigen kulturellen Nachmittag.",
+          "fact1Label": "Zu Fuß",
+          "fact1": "ca. 10-15 Min. zu Fuß",
+          "fact2Label": "Vor Ort",
+          "fact2": "Museum und Stadtgeschichte"
+        }
+      ],
+      "tipsHeading": "Praktische Tipps",
+      "tips": [
+        {
+          "title": "Öffnungszeiten",
+          "text": "Prüfen Sie vor dem Besuch die aktuellen Öffnungszeiten des Museums und ob Standseilbahn und Lifte in Betrieb sind."
+        },
+        {
+          "title": "Tickets",
+          "text": "Fahrkarten für die Standseilbahn auf die Gubałówka können Sie online kaufen. In der Hauptsaison lohnt sich eine frühzeitige Planung, um Warteschlangen zu vermeiden."
+        },
+        {
+          "title": "Beste Besuchszeit",
+          "text": "Für die Gubałówka empfiehlt sich ein Tag mit guter Sicht. Die Krupówki sind auch am Abend einen Besuch wert, wenn die Stadt eine besondere Atmosphäre hat."
+        },
+        {
+          "title": "Zu Fuß unterwegs",
+          "text": "Viele Sehenswürdigkeiten Zakopanes sind zu Fuß erreichbar. So können Sie mehrere Ziele bequem bei einem Spaziergang verbinden."
+        }
+      ],
+      "timeNote": "Die Gehzeiten sind ungefähre Angaben für den einfachen Weg von den Apartments in der Strążyska 4A, ohne Pausen. Die Zeit für die Gubałówka bezieht sich nur auf den Fußweg zur Talstation der Standseilbahn, nicht auf die Fahrt zum Gipfel.",
+      "conditionsNote": "Prüfen Sie vor Ihrem Ausflug die aktuellen Öffnungszeiten und die Verfügbarkeit der Attraktionen.",
+      "moreGuides": "Mehr in unserem Reiseführer",
+      "stayHeading": "Ihr Apartment nahe den Sehenswürdigkeiten",
+      "stayText": "Erkunden Sie Zakopane in Ihrem eigenen Tempo und kehren Sie nach einem erlebnisreichen Tag zur Ruhe am Fuße der Tatra zurück. Wählen Sie Ihr Apartment und planen Sie Ihren Aufenthalt.",
+      "viewApartments": "Apartments ansehen"
+    },
+    "morskieOko": {
+      "navLabel": "Morskie Oko",
+      "metaTitle": "So kommst du von Zakopane zum Morskie Oko | Dolina Strążyska",
+      "metaDescription": "So erreichst du das Morskie Oko von den Apartments Dolina Strążyska: Kleinbus, Auto und Parkplatz in Palenica Białczańska, TPN-Elektroshuttle und Wanderweg. Fahrzeiten und praktische Tipps.",
+      "heroLine1": "Morskie Oko.",
+      "heroLine2": "Schritt für Schritt.",
+      "heroPhotoAlt": "Der See Morskie Oko, umgeben von Gipfeln der Tatra.",
+      "intro": "Einer der schönsten Orte in der Tatra, umgeben von majestätischen Gipfeln. Erfahre, wie du zum Bergsee Morskie Oko gelangst, wähle die bequemste Anreise und plane deinen Ausflug in die Berge.",
+      "explore": "So kommst du hin",
+      "locationIntro": "Dein Abenteuer beginnt hier",
+      "featured": "Unsere Empfehlung",
+      "heading": "So kommst du hin",
+      "mapLink": "Auf der Karte anzeigen",
+      "items": [
+        {
+          "name": "Kleinbus",
+          "description": "Eine bequeme Möglichkeit, den Ausgangspunkt der Wanderung ohne Parkplatzsuche zu erreichen. Vom Busbahnhof in Zakopane fahren regelmäßig Kleinbusse nach Palenica Białczańska. Dort beginnt die Wanderung zum Morskie Oko.",
+          "fact1Label": "Fahrzeit",
+          "fact1": "ca. 40-60 Min. ab Busbahnhof Zakopane",
+          "fact2Label": "Gut zu wissen",
+          "fact2": "Das Ticket kaufst du beim Fahrer"
+        },
+        {
+          "name": "Auto und Parkplatz",
+          "description": "Wenn du lieber mit dem eigenen Auto fährst, kannst du auf dem Parkplatz des Tatra-Nationalparks (TPN) in Palenica Białczańska parken. Besonders in der Hauptsaison und an Wochenenden solltest du deinen Stellplatz frühzeitig online reservieren. Die Wanderung zum See beginnt direkt am Parkplatz.",
+          "fact1Label": "Fahrzeit",
+          "fact1": "ca. 40-60 Min. mit dem Auto",
+          "fact2Label": "Gut zu wissen",
+          "fact2": "Parkticket im Voraus kaufen"
+        },
+        {
+          "name": "TPN-Elektroshuttle",
+          "description": "Die Elektroshuttles des Tatra-Nationalparks bieten eine Alternative zum langen Fußmarsch. Ausgewählte Verbindungen bringen Besucher von Zakopane oder Palenica Białczańska zur Lichtung Włosienica. Von dort ist es nur noch ein kurzer Spaziergang bis zum Morskie Oko.",
+          "fact1Label": "Fußweg",
+          "fact1": "ca. 30-40 Min. ab Włosienica",
+          "fact2Label": "Gut zu wissen",
+          "fact2": "Fahrten nach aktuellem TPN-Fahrplan",
+          "linkLabel": "Verbindungen prüfen"
+        },
+        {
+          "name": "Zu Fuß ab Palenica",
+          "description": "Der beliebteste Weg zum Morskie Oko führt auf dem rot markierten Wanderweg durch das malerische Białka-Tal. Unterwegs kommst du an den Wasserfällen Wodogrzmoty Mickiewicza und der Lichtung Włosienica vorbei. Am Ziel erwartet dich ein beeindruckender Blick auf den von Tatragipfeln umgebenen See.",
+          "fact1Label": "Dauer",
+          "fact1": "ca. 2 Std. 30 Min. pro Strecke",
+          "fact2Label": "Route",
+          "fact2": "ca. 8 km, überwiegend auf asphaltierter Straße"
+        }
+      ],
+      "tipsHeading": "Praktische Tipps",
+      "tips": [
+        {
+          "title": "Parken",
+          "text": "Kaufe dein Parkticket im Voraus auf der TPN-Website. Die Stellplätze sind begrenzt; wer früh ankommt, hat bessere Chancen auf einen Platz nahe dem Wanderwegeingang."
+        },
+        {
+          "title": "Eintritt",
+          "text": "Für den Tatra-Nationalpark benötigst du ein Eintrittsticket. Online kannst du es im Voraus kaufen und Warteschlangen vermeiden."
+        },
+        {
+          "title": "Startzeit",
+          "text": "Am besten startest du früh morgens. Plane für die gesamte Wanderung ab Palenica und zurück mindestens 7 Stunden ein, ohne An- und Abreise."
+        },
+        {
+          "title": "Wegverhältnisse",
+          "text": "Bei guten Bedingungen ist der Weg technisch einfach, aber lang und ansteigend. Im Winter kann er vereist sein; bei Lawinengefahr können einzelne Abschnitte gesperrt werden."
+        },
+        {
+          "title": "Pferdekutschen",
+          "text": "Pferdekutschen verkehren nur auf der verkürzten Strecke bis zu den Wasserfällen Wodogrzmoty Mickiewicza. Den restlichen Weg zum See musst du zu Fuß zurücklegen."
+        },
+        {
+          "title": "Naturschutz",
+          "text": "Hunde sind auf dem Weg zum Morskie Oko nicht erlaubt. Bitte nimm deinen gesamten Müll wieder mit."
+        }
+      ],
+      "timeNote": "Alle Zeitangaben sind Richtwerte und hängen von Verkehr, Wetter und deinem Gehtempo ab. Die Elektroshuttles verkehren fahrplan- und wetterabhängig; im Winter kann der Betrieb ausgesetzt werden.",
+      "conditionsNote": "Informiere dich vor deinem Ausflug über die aktuellen Bedingungen und Regeln im Tatra-Nationalpark.",
+      "infoLink": "TPN-Informationen",
+      "moreGuides": "Mehr in unserem Reiseführer",
+      "stayHeading": "Von deinem Apartment zum Morskie Oko",
+      "stayText": "Plane einen Tag voller Tatra-Panoramen und genieße nach deiner Rückkehr die Ruhe am Fuß der Berge. Finde dein passendes Apartment und entdecke die Tatra in deinem eigenen Tempo.",
+      "viewApartments": "Apartments ansehen"
+    },
+    "thermalPools": {
+      "navLabel": "Thermen und Schwimmbäder",
+      "metaTitle": "Thermen und Schwimmbäder bei Zakopane | Dolina Strążyska",
+      "metaDescription": "Thermen und Schwimmbäder in der Nähe der Apartments Dolina Strążyska: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA und Terma Bania. Fahrzeiten und praktische Tipps.",
+      "heroLine1": "Thermen und Schwimmbäder.",
+      "heroLine2": "Zeit zum Entspannen.",
+      "heroPhotoAlt": "Ein Thermalbecken mit Blick auf die Tatra.",
+      "intro": "Warme Becken, Wasserspaß oder erholsame Stunden mit Blick auf die Berge? Entdecke die Thermen in Zakopane und Umgebung und finde den perfekten Ort zum Entspannen nach einem erlebnisreichen Tag.",
+      "explore": "Thermen in der Nähe entdecken",
+      "locationIntro": "Erhol dich ganz nach deinem Geschmack",
+      "featured": "Am nächsten",
+      "heading": "Thermen und Schwimmbäder in der Umgebung",
+      "mapLink": "Auf der Karte ansehen",
+      "items": [
+        {
+          "name": "Termy Zakopiańskie",
+          "description": "Ein Badekomplex mitten im Herzen von Zakopane. Hier erwarten dich Freizeitbecken, Wasserrutschen, Saunen und ein Außenbecken mit Blick auf die Tatra. Eine tolle Wahl für ein paar Stunden Wasserspaß oder Entspannung, ohne die Stadt zu verlassen.",
+          "fact1Label": "Anfahrt",
+          "fact1": "ca. 10-15 Min. mit dem Auto",
+          "fact2Label": "Ideal für",
+          "fact2": "Familien, Kinder und Schwimmbegeisterte"
+        },
+        {
+          "name": "Chochołowskie Termy",
+          "description": "Eine weitläufige Anlage mit Thermalbecken im Innen- und Außenbereich. Dich erwarten Wasserattraktionen, Rutschen, Hydromassage und eine große Saunalandschaft. Ideal für einen abwechslungsreichen Familientag ebenso wie für entspannte Stunden im warmen Wasser.",
+          "fact1Label": "Anfahrt",
+          "fact1": "ca. 30-40 Min. mit dem Auto",
+          "fact2Label": "Ideal für",
+          "fact2": "Familien, Paare und Erholungssuchende"
+        },
+        {
+          "name": "Termy BUKOVINA",
+          "description": "Eine moderne Therme inmitten der Natur der Tatra. Innen- und Außenbecken, Whirlpools, Saunen und Wasserrutschen verbinden Erholung mit Badespaß. Perfekt für einen ruhigen Nachmittag oder eine längere Auszeit nach einer Bergwanderung.",
+          "fact1Label": "Anfahrt",
+          "fact1": "ca. 35-50 Min. mit dem Auto",
+          "fact2Label": "Ideal für",
+          "fact2": "Paare, Familien und Wellnessfans"
+        },
+        {
+          "name": "Terma Bania",
+          "description": "Ein beliebter Thermalkomplex in Białka Tatrzańska, der Wasserspaß und ruhige Erholung vereint. Rutschen und Kinderbecken, ein Entspannungsbereich mit warmem Wasser sowie eine Saunalandschaft bieten für jeden etwas. Eine schöne Idee für einen Familienausflug über den ganzen Tag.",
+          "fact1Label": "Anfahrt",
+          "fact1": "ca. 40-60 Min. mit dem Auto",
+          "fact2Label": "Ideal für",
+          "fact2": "Familien, Kinder und alle, die Wasserspaß lieben"
+        }
+      ],
+      "tipsHeading": "Praktische Tipps",
+      "tips": [
+        {
+          "title": "Tickets",
+          "text": "Informiere dich vor der Abfahrt über Preise und verfügbare Angebote. In vielen Anlagen kannst du Tickets online kaufen und die Aufenthaltsdauer wählen."
+        },
+        {
+          "title": "Was du mitbringen solltest",
+          "text": "Pack Badesachen, ein Handtuch und Badeschlappen ein. Einige Thermen bieten weitere Ausstattung gegen Gebühr an."
+        },
+        {
+          "title": "Ruhebereiche",
+          "text": "Prüfe, welche Bereiche in deinem Ticket enthalten sind. Für den Zugang zur Saunawelt oder zu Wellnessbereichen kann ein Aufpreis anfallen."
+        },
+        {
+          "title": "Anreise",
+          "text": "An Wochenenden und in den Schulferien sind Thermen besonders beliebt. Plane deine Fahrt frühzeitig, um den stärksten Verkehr zu vermeiden."
+        },
+        {
+          "title": "Winterliche Entspannung",
+          "text": "Ein Bad im warmen Außenbecken ist ein besonderes Erlebnis. Prüfe vor dem Besuch, welche Außenattraktionen geöffnet sind."
+        }
+      ],
+      "timeNote": "Die angegebenen Fahrzeiten sind Richtwerte für die Anreise mit dem Auto von den Apartments in der Strążyska 4A, ohne größere Verkehrsstaus.",
+      "conditionsNote": "Prüfe vor der Abfahrt die aktuellen Öffnungszeiten, Ticketpreise und die Verfügbarkeit der Becken und Attraktionen.",
+      "moreGuides": "Mehr in unserem Reiseführer",
+      "stayHeading": "Dein Apartment in der Nähe der Thermen",
+      "stayText": "Kehre nach einem entspannten Tag in die Ruhe am Fuße der Tatra zurück. Wähle dein Apartment und genieße deinen Aufenthalt in Zakopane.",
+      "viewApartments": "Apartments entdecken"
+    }
   }
 }

@@ -1,0 +1,317 @@
+{
+  "common": {
+    "difficultyLabel": "Difficulty",
+    "websiteLink": "Website",
+    "newTab": "new tab"
+  },
+  "winter": {
+    "navLabel": "Winter and skiing",
+    "metaTitle": "Skiing in Zakopane - Slopes Near the Apartments | Dolina Strążyska",
+    "metaDescription": "Ski slopes near Apartamenty Dolina Strążyska in Zakopane: Polana Szymoszkowa, Nosal, Kasprowy Wierch and Białka Tatrzańska. Driving times and practical tips.",
+    "heroLine1": "Winter in the Tatras.",
+    "heroLine2": "On the slopes.",
+    "heroPhotoAlt": "A ski slope in Zakopane in winter.",
+    "intro": "First turns, easy runs or a new skiing challenge? Discover ski slopes in Zakopane and the surrounding area, and find the perfect place for your winter day.",
+    "explore": "Explore the slopes",
+    "locationIntro": "Your winter getaway starts here",
+    "featured": "Closest",
+    "heading": "Ski slopes nearby",
+    "items": [
+      {
+        "name": "Polana Szymoszkowa",
+        "difficulty": "Easy-intermediate",
+        "description": "A scenic ski slope with beautiful panoramic views of the Tatras. The gentler run is ideal for learning to ski, while the longer descent offers more excitement for those who already feel confident on skis. A great choice for a few hours of winter fun.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 5-10 min",
+        "fact2Label": "Best for",
+        "fact2": "Beginners and intermediate skiers"
+      },
+      {
+        "name": "Nosal",
+        "difficulty": "Easy",
+        "description": "The perfect place to take your first steps on skis. Short, gentle runs, ski schools and a welcoming atmosphere make Nosal a particularly good choice for children, families and anyone new to skiing.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 10-15 min",
+        "fact2Label": "Best for",
+        "fact2": "Beginners and children"
+      },
+      {
+        "name": "Kasprowy Wierch",
+        "difficulty": "Difficult",
+        "description": "Ski in the heart of the Tatras, surrounded by high mountain peaks. Challenging runs in the Gąsienicowy and Goryczkowy valleys and exceptional views make this a destination for experienced skiers. A true mountain adventure for anyone looking for more than an easy descent.",
+        "fact1Label": "Getting there",
+        "fact1": "Travel to Kuźnice, then take the cable car to Kasprowy Wierch",
+        "fact2Label": "Best for",
+        "fact2": "Advanced skiers"
+      },
+      {
+        "name": "Białka Tatrzańska",
+        "difficulty": "Easy-intermediate",
+        "description": "A large ski resort with wide runs, modern lifts and excellent facilities. You'll find gentle slopes for learning as well as longer runs to enjoy. An ideal day trip that you can round off with a relaxing visit to the nearby thermal baths.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 45-60 min",
+        "fact2Label": "Best for",
+        "fact2": "Beginners, families and intermediate skiers"
+      }
+    ],
+    "tips": [
+      {
+        "title": "Ski passes",
+        "text": "Check prices and available pass options before you go. Some resorts let you buy passes online."
+      },
+      {
+        "title": "Equipment",
+        "text": "You don't need to bring everything with you. Ski, snowboard and accessory rentals are available near the slopes."
+      },
+      {
+        "title": "Getting there",
+        "text": "Roads and car parks can get busy in winter. It's worth setting off early, especially on weekends and during school holidays."
+      },
+      {
+        "title": "Lessons",
+        "text": "If you're just starting out, consider booking a lesson with an instructor. Many slopes have ski schools for both children and adults."
+      }
+    ],
+    "timeNote": "Driving times are approximate and refer to journeys from the area around the apartments, without major traffic delays. To reach Kasprowy Wierch, take the cable car from Kuźnice; private cars cannot drive directly to the cable car station.",
+    "conditionsNote": "Before setting off, check current snow and weather conditions and whether the slopes and lifts are open.",
+    "stayHeading": "Your apartment near the slopes",
+    "stayText": "After a day on the slopes, return to peace and quiet at the foot of the Tatras. Find your perfect apartment and enjoy winter in Zakopane.",
+    "mapLink": "View on map",
+    "tipsHeading": "Practical tips",
+    "moreGuides": "More in our guide",
+    "viewApartments": "Explore apartments"
+  },
+  "attractions": {
+    "navLabel": "Attractions",
+    "metaTitle": "Zakopane Attractions Near the Apartments | Dolina Strążyska",
+    "metaDescription": "Top Zakopane attractions near Apartamenty Dolina Strążyska: Krupówki, Gubałówka, Wielka Krokiew and Willa Atma. Walking times and practical tips.",
+    "heroLine1": "Zakopane.",
+    "heroLine2": "Beyond the mountains.",
+    "heroPhotoAlt": "Krupówki Street in Zakopane.",
+    "intro": "A stroll along Krupówki, views from Gubałówka, or a glimpse into Zakopane’s history? Explore attractions near our apartments and find something that suits you.",
+    "explore": "Explore attractions",
+    "locationIntro": "Discover Zakopane at your own pace",
+    "featured": "The heart of Zakopane",
+    "heading": "What to see nearby",
+    "mapLink": "View on map",
+    "items": [
+      {
+        "name": "Krupówki",
+        "description": "Zakopane’s most famous pedestrian street is lined with regional restaurants, cafés and little shops. Perfect for a leisurely stroll, tasting local highland specialties and soaking up the town’s distinctive atmosphere.",
+        "fact1Label": "Walk",
+        "fact1": "approx. 15 min on foot",
+        "fact2Label": "Highlights",
+        "fact2": "Strolling, dining and shopping"
+      },
+      {
+        "name": "Gubałówka",
+        "description": "One of Zakopane’s best-known viewpoints. The funicular takes you up the hill for beautiful panoramic views of the Tatra Mountains and the town below. At the top, you’ll also find restaurants, viewing terraces and pleasant places to walk.",
+        "fact1Label": "Walk",
+        "fact1": "approx. 20-30 min on foot to the lower funicular station",
+        "fact2Label": "Highlights",
+        "fact2": "Views of the Tatras and Zakopane"
+      },
+      {
+        "name": "Wielka Krokiew",
+        "description": "The famous ski-jumping hill hosts World Cup events. See the venue where Polish ski jumpers have celebrated major victories. If the chairlift is operating, take a ride up and enjoy the view from the athletes’ perspective.",
+        "fact1Label": "Walk",
+        "fact1": "approx. 25-35 min on foot",
+        "fact2Label": "Highlights",
+        "fact2": "Ski jump and viewpoint"
+      },
+      {
+        "name": "Willa Atma",
+        "description": "A historic wooden villa once home to the renowned Polish composer Karol Szymanowski. Today, its intimate museum displays memorabilia and introduces visitors to Zakopane’s musical heritage. A lovely choice for a quiet afternoon of culture.",
+        "fact1Label": "Walk",
+        "fact1": "approx. 10-15 min on foot",
+        "fact2Label": "Highlights",
+        "fact2": "Museum and local history"
+      }
+    ],
+    "tipsHeading": "Practical tips",
+    "tips": [
+      {
+        "title": "Opening hours",
+        "text": "Check the museum’s current visiting hours and whether the funicular and lifts are operating before you head out."
+      },
+      {
+        "title": "Tickets",
+        "text": "You can buy tickets for the Gubałówka funicular online. During busy periods, planning ahead can help you avoid queues."
+      },
+      {
+        "title": "Best time to visit",
+        "text": "Choose a clear day for Gubałówka, and consider visiting Krupówki in the evening when the town takes on a special atmosphere."
+      },
+      {
+        "title": "Exploring on foot",
+        "text": "Many of Zakopane’s attractions are walkable, so you can combine several stops into one outing without a car."
+      }
+    ],
+    "timeNote": "Walking times are approximate, one-way estimates from the apartments at 4A Strążyska Street, excluding stops. The time listed for Gubałówka covers the walk to the lower funicular station only, not the ride to the top.",
+    "conditionsNote": "Check current opening hours and attraction availability before setting out.",
+    "moreGuides": "More in our guide",
+    "stayHeading": "Your apartment close to the attractions",
+    "stayText": "Explore Zakopane at your own pace, then return to peace and quiet at the foot of the Tatras after a day out. Choose your apartment and plan your stay.",
+    "viewApartments": "View apartments"
+  },
+  "morskieOko": {
+    "navLabel": "Morskie Oko",
+    "metaTitle": "How to Get to Morskie Oko from Zakopane | Dolina Strążyska",
+    "metaDescription": "How to reach Morskie Oko from Apartamenty Dolina Strążyska: minibus, car and parking at Palenica Białczańska, TPN electric shuttle and the walking trail. Travel times and practical tips.",
+    "heroLine1": "Morskie Oko.",
+    "heroLine2": "Step by step.",
+    "heroPhotoAlt": "Morskie Oko lake surrounded by Tatra peaks.",
+    "intro": "One of the most beautiful places in the Tatra Mountains, surrounded by majestic peaks. Find out how to reach Morskie Oko, choose the most convenient way to get there and plan your mountain adventure.",
+    "explore": "See how to get there",
+    "locationIntro": "Your adventure starts here",
+    "featured": "Recommended",
+    "heading": "How to get there",
+    "mapLink": "View on map",
+    "items": [
+      {
+        "name": "Minibus",
+        "description": "An easy way to reach the trailhead without worrying about parking. Regular minibuses depart from the bus station in Zakopane and take visitors to Palenica Białczańska. From there, you can start your walk to Morskie Oko.",
+        "fact1Label": "Travel time",
+        "fact1": "approx. 40-60 min from Zakopane bus station",
+        "fact2Label": "Good to know",
+        "fact2": "Buy your ticket from the driver"
+      },
+      {
+        "name": "Car and parking",
+        "description": "If you prefer to drive, you can park at the Tatra National Park (TPN) car park in Palenica Białczańska. It is worth booking a space online in advance, especially during peak season and at weekends. The walking route to the lake begins at the car park.",
+        "fact1Label": "Travel time",
+        "fact1": "approx. 40-60 min by car",
+        "fact2Label": "Good to know",
+        "fact2": "Buy your parking ticket in advance"
+      },
+      {
+        "name": "TPN electric shuttle",
+        "description": "The electric shuttles operated by Tatra National Park offer an alternative to the long walk. On selected services, they take visitors from Zakopane or Palenica Białczańska to Włosienica, leaving only a short walk to Morskie Oko.",
+        "fact1Label": "Walk",
+        "fact1": "approx. 30-40 min from Włosienica",
+        "fact2Label": "Good to know",
+        "fact2": "Services follow the current TPN timetable",
+        "linkLabel": "Check shuttle services"
+      },
+      {
+        "name": "On foot from Palenica",
+        "description": "The most popular route to Morskie Oko follows the red-marked trail through the scenic Białka Valley. Along the way, you will pass Wodogrzmoty Mickiewicza waterfalls and Włosienica meadow before reaching the spectacular lake surrounded by Tatra peaks.",
+        "fact1Label": "Time",
+        "fact1": "approx. 2 hr 30 min one way",
+        "fact2Label": "Route",
+        "fact2": "approx. 8 km, mostly on a paved road"
+      }
+    ],
+    "tipsHeading": "Practical tips",
+    "tips": [
+      {
+        "title": "Parking",
+        "text": "Buy your parking ticket in advance on the TPN website. Spaces are limited, and arriving early improves your chances of parking close to the trail entrance."
+      },
+      {
+        "title": "Park admission",
+        "text": "Entry to Tatra National Park requires a ticket. You can buy one online to avoid queuing."
+      },
+      {
+        "title": "When to set off",
+        "text": "Start early in the morning. Allow at least 7 hours for the full walk from Palenica and back, excluding travel time."
+      },
+      {
+        "title": "Trail conditions",
+        "text": "The route is technically easy in good conditions, but long and uphill. It can be icy in winter, and some sections may be closed due to avalanche danger."
+      },
+      {
+        "title": "Horse-drawn transport",
+        "text": "Horse-drawn carriages operate on a shortened route as far as Wodogrzmoty Mickiewicza. You must walk the rest of the way to the lake."
+      },
+      {
+        "title": "Nature",
+        "text": "Dogs are not permitted on the trail to Morskie Oko. Take all your rubbish back with you."
+      }
+    ],
+    "timeNote": "All times are approximate and depend on traffic, weather and your walking pace. Electric shuttle services depend on the timetable and conditions and may be suspended in winter.",
+    "conditionsNote": "Before setting out, check current trail conditions and the rules of Tatra National Park.",
+    "infoLink": "TPN information",
+    "moreGuides": "More in our guide",
+    "stayHeading": "Explore Morskie Oko from your apartment",
+    "stayText": "Plan a day filled with Tatra views, then return to the peace and quiet at the foot of the mountains. Choose your apartment and explore the Tatras at your own pace.",
+    "viewApartments": "View apartments"
+  },
+  "thermalPools": {
+    "navLabel": "Thermal baths and pools",
+    "metaTitle": "Thermal Baths and Pools Near Zakopane | Dolina Strążyska",
+    "metaDescription": "Thermal baths and pools near Apartamenty Dolina Strążyska: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA and Terma Bania. Driving times and practical tips.",
+    "heroLine1": "Thermal baths and pools.",
+    "heroLine2": "Time to unwind.",
+    "heroPhotoAlt": "A thermal pool with a view of the Tatra Mountains.",
+    "intro": "Warm pools, water attractions, or peaceful relaxation with mountain views? Discover thermal baths in and around Zakopane and find your perfect way to unwind after a day full of adventures.",
+    "explore": "Explore nearby thermal baths",
+    "locationIntro": "Relax your way",
+    "featured": "Closest",
+    "heading": "Thermal baths and pools nearby",
+    "mapLink": "View on map",
+    "items": [
+      {
+        "name": "Termy Zakopiańskie",
+        "description": "A pool complex right in the heart of Zakopane. You'll find leisure pools, water slides, saunas, and an outdoor pool overlooking the Tatra Mountains. A great choice for a few hours of water fun or relaxation without leaving town.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 10-15 min by car",
+        "fact2Label": "Best for",
+        "fact2": "Families, children, and swimming enthusiasts"
+      },
+      {
+        "name": "Chochołowskie Termy",
+        "description": "A spacious complex with indoor and outdoor thermal pools. Enjoy water attractions, slides, hydromassage features, and an extensive sauna area. Perfect for a fun family day out or a peaceful soak in warm water.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 30-40 min by car",
+        "fact2Label": "Best for",
+        "fact2": "Families, couples, and relaxation seekers"
+      },
+      {
+        "name": "Termy BUKOVINA",
+        "description": "Modern thermal baths surrounded by the natural beauty of the Tatras. Indoor and outdoor pools, hot tubs, saunas, and water slides offer the perfect mix of relaxation and fun. An excellent choice for a quiet afternoon or a longer break after a mountain hike.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 35-50 min by car",
+        "fact2Label": "Best for",
+        "fact2": "Couples, families, and wellness lovers"
+      },
+      {
+        "name": "Terma Bania",
+        "description": "A popular thermal complex in Białka Tatrzańska, combining water fun with peaceful relaxation. Slides and children's pools, a warm-water relaxation area, and a sauna zone mean there's something for everyone. A great idea for a full-day family outing.",
+        "fact1Label": "Drive",
+        "fact1": "approx. 40-60 min by car",
+        "fact2Label": "Best for",
+        "fact2": "Families, children, and water-fun enthusiasts"
+      }
+    ],
+    "tipsHeading": "Practical tips",
+    "tips": [
+      {
+        "title": "Tickets",
+        "text": "Check current prices and ticket options before you go. Many complexes let you buy tickets online and choose how long to stay."
+      },
+      {
+        "title": "What to bring",
+        "text": "Pack swimwear, a towel, and flip-flops. Some thermal baths offer extra accessories for a fee."
+      },
+      {
+        "title": "Relaxation areas",
+        "text": "Check what your ticket includes. Access to the sauna or wellness areas may cost extra."
+      },
+      {
+        "title": "Getting there",
+        "text": "Thermal baths can be very busy on weekends and during school holidays. Plan ahead to avoid peak traffic."
+      },
+      {
+        "title": "Winter relaxation",
+        "text": "Swimming in a warm outdoor pool is a special experience. Check which outdoor attractions are available before visiting."
+      }
+    ],
+    "timeNote": "Driving times are approximate and refer to journeys by car from the apartments at Strążyska 4A, excluding major traffic delays.",
+    "conditionsNote": "Before setting off, check opening hours, ticket prices, and the availability of pools and attractions.",
+    "moreGuides": "More in our guide",
+    "stayHeading": "Your apartment near the thermal baths",
+    "stayText": "After a relaxing day, return to peace and quiet at the foot of the Tatra Mountains. Choose your apartment and enjoy your stay in Zakopane.",
+    "viewApartments": "Explore apartments"
+  }
+}

@@ -5,7 +5,7 @@ import { Apartment } from '../../elements';
 import { useI18n } from '../../i18n';
 import './apartments.css';
 
-const MountainIcon = () => <img src='/img/icon-mountain.png' alt='' draggable={false} />;
+const MountainIcon = () => <img src='/img/icon-mountain.png' alt='' draggable={false} loading='lazy' decoding='async' />;
 
 const maxCapacity = Math.max(...apartmentList.map(apartment => Number(apartment.capacity)));
 
@@ -21,7 +21,7 @@ const Apartments = () => {
     <section className='apartments-section' id='apartments'>
       <div className='apartments-section__inner'>
         <header className='apartments-section__header'>
-          <img className='apartments-section__mountains' src='/img/mountains.webp' alt='' aria-hidden='true' />
+          <img className='apartments-section__mountains' src='/img/mountains.webp' alt='' aria-hidden='true' loading='lazy' decoding='async' />
           <h2>{t('apartmentsSection.title')}</h2>
           <p>
             {t('apartmentsSection.intro')}

@@ -15,7 +15,7 @@ const Feature = (props: ListProps) => {
   return (
     <div className={containerClassName}>
       <div className='feature-container_photo'>
-        <img src={props.photo} alt={props.title}/>
+        <img src={props.photo} alt={props.title} loading='lazy' decoding='async' />
       </div>
       <div className='feature-container_info'>
         <h3>{props.title}</h3>

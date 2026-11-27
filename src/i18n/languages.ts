@@ -1,63 +1,86 @@
 import type { DayPickerProps } from 'react-day-picker';
 import { pl as plDateLocale } from 'date-fns/locale/pl';
-import { enGB } from 'date-fns/locale/en-GB';
-import { sk as skDateLocale } from 'date-fns/locale/sk';
-import { hu as huDateLocale } from 'date-fns/locale/hu';
-import { cs as csDateLocale } from 'date-fns/locale/cs';
-import { de as deDateLocale } from 'date-fns/locale/de';
-import { uk as ukDateLocale } from 'date-fns/locale/uk';
-import { lt as ltDateLocale } from 'date-fns/locale/lt';
-import { lv as lvDateLocale } from 'date-fns/locale/lv';
-import { ar as arDateLocale } from 'date-fns/locale/ar';
 import pl from './locales/pl';
-import en from './locales/en';
-import sk from './locales/sk.json';
-import hu from './locales/hu.json';
-import cs from './locales/cs.json';
-import de from './locales/de.json';
-import uk from './locales/uk.json';
-import lt from './locales/lt.json';
-import lv from './locales/lv.json';
-import ar from './locales/ar.json';
 import languageConfig from './languageConfig.json';
 import type { Messages } from './types';
+
+export type Lang = keyof typeof languageConfig;
 
 type LanguageDefinition = {
   name: string;          // shown in the switcher's tooltip
   short: string;         // shown on the switcher button
+  flag: string;
   intl: string;          // BCP 47 tag for dates, numbers and plural rules
   direction: string;
   dateLocale: DayPickerProps['locale'];    // react-day-picker calendar locale
   messages: Messages;
 };
 
-// The supplied JSON files omit legal document bodies. Keep the existing English
-// documents until approved translations are provided; all other keys are required.
-type Translation = Omit<Messages, 'documents'> & {
+// The supplied JSON files omit legal document bodies and untranslated guide pages. Keep the English
+// versions until approved translations are provided; all other keys are required.
+type Guides = Messages['guides'];
+type Translation = Omit<Messages, 'documents' | 'guides'> & {
   documents: Omit<Messages['documents'], 'terms' | 'privacy'> & Partial<Pick<Messages['documents'], 'terms' | 'privacy'>>;
+  guides?: { [K in keyof Guides]?: Partial<Guides[K]> };
 };
-const withDocuments = (messages: Translation): Messages => ({
+const withDocuments = (messages: Translation, en: Messages): Messages => ({
   ...messages,
   documents: { ...en.documents, ...messages.documents },
+  guides: {
+    common: { ...en.guides.common, ...messages.guides?.common },
+    winter: { ...en.guides.winter, ...messages.guides?.winter },
+    attractions: { ...en.guides.attractions, ...messages.guides?.attractions },
+    morskieOko: { ...en.guides.morskieOko, ...messages.guides?.morskieOko },
+    thermalPools: { ...en.guides.thermalPools, ...messages.guides?.thermalPools },
+  },
 });
 
-// Shared metadata also drives static routes and sitemap generation in postbuild.
-export const languages = {
-  pl: { ...languageConfig.pl, dateLocale: plDateLocale, messages: pl },
-  en: { ...languageConfig.en, dateLocale: enGB, messages: en },
-  sk: { ...languageConfig.sk, dateLocale: skDateLocale, messages: withDocuments(sk) },
-  hu: { ...languageConfig.hu, dateLocale: huDateLocale, messages: withDocuments(hu) },
-  cs: { ...languageConfig.cs, dateLocale: csDateLocale, messages: withDocuments(cs) },
-  de: { ...languageConfig.de, dateLocale: deDateLocale, messages: withDocuments(de) },
-  uk: { ...languageConfig.uk, dateLocale: ukDateLocale, messages: withDocuments(uk) },
-  lt: { ...languageConfig.lt, dateLocale: ltDateLocale, messages: withDocuments(lt) },
-  lv: { ...languageConfig.lv, dateLocale: lvDateLocale, messages: withDocuments(lv) },
-  ar: { ...languageConfig.ar, dateLocale: arDateLocale, messages: withDocuments(ar) },
-} satisfies Record<string, LanguageDefinition>;
+type LanguageData = { messages: Messages; dateLocale: DayPickerProps['locale'] };
 
-export type Lang = keyof typeof languages;
+// Polish is the fallback for missing keys, so it ships with the page; every other language is its own chunk
+const translated = (
+  json: () => Promise<{ default: Translation }>,
+  dateLocale: () => Promise<DayPickerProps['locale']>,
+) => async (): Promise<LanguageData> => {
+  const [{ default: translation }, { default: en }, locale] = await Promise.all([json(), import('./locales/en'), dateLocale()]);
+  return { messages: withDocuments(translation, en), dateLocale: locale };
+};
+
+const loaders: Record<Exclude<Lang, 'pl'>, () => Promise<LanguageData>> = {
+  en: async () => {
+    const [{ default: messages }, { enGB }] = await Promise.all([import('./locales/en'), import('date-fns/locale/en-GB')]);
+    return { messages, dateLocale: enGB };
+  },
+  sk: translated(() => import('./locales/sk.json'), () => import('date-fns/locale/sk').then(m => m.sk)),
+  hu: translated(() => import('./locales/hu.json'), () => import('date-fns/locale/hu').then(m => m.hu)),
+  cs: translated(() => import('./locales/cs.json'), () => import('date-fns/locale/cs').then(m => m.cs)),
+  de: translated(() => import('./locales/de.json'), () => import('date-fns/locale/de').then(m => m.de)),
+  uk: translated(() => import('./locales/uk.json'), () => import('date-fns/locale/uk').then(m => m.uk)),
+  lt: translated(() => import('./locales/lt.json'), () => import('date-fns/locale/lt').then(m => m.lt)),
+  lv: translated(() => import('./locales/lv.json'), () => import('date-fns/locale/lv').then(m => m.lv)),
+  ar: translated(() => import('./locales/ar.json'), () => import('date-fns/locale/ar').then(m => m.ar)),
+};
 
 export const DEFAULT_LANG: Lang = 'pl';
 
+const loaded: Partial<Record<Lang, LanguageData>> = { pl: { messages: pl, dateLocale: plDateLocale } };
+
+export const isLanguageLoaded = (lang: Lang) => Boolean(loaded[lang]);
+
+// must finish before the language is rendered (index.tsx waits for it, the switcher waits for it)
+export const loadLanguage = async (lang: Lang) => {
+  if (!loaded[lang] && lang !== 'pl') loaded[lang] = await loaders[lang]();
+};
+
+export const loadAllLanguages = () => Promise.all((Object.keys(languageConfig) as Lang[]).map(loadLanguage));
+
+// Shared metadata also drives static routes and sitemap generation in postbuild.
+// messages and dateLocale are read lazily, a language that is not loaded yet shows the default one.
+export const languages = Object.fromEntries((Object.keys(languageConfig) as Lang[]).map(lang => [lang, {
+  ...languageConfig[lang],
+  get messages() { return (loaded[lang] ?? loaded[DEFAULT_LANG]!).messages; },
+  get dateLocale() { return (loaded[lang] ?? loaded[DEFAULT_LANG]!).dateLocale; },
+}])) as unknown as Record<Lang, LanguageDefinition>;
+
 export const isLang = (value: unknown): value is Lang =>
-  typeof value === 'string' && Object.prototype.hasOwnProperty.call(languages, value);
+  typeof value === 'string' && Object.prototype.hasOwnProperty.call(languageConfig, value);

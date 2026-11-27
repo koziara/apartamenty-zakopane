@@ -13,7 +13,7 @@ export const languages = Object.keys(languageConfig);
 if (JSON.stringify(languages.slice().sort()) !== JSON.stringify(Object.keys(routeSlugs).sort())) {
   throw new Error('Every website language must have localized route slugs.');
 }
-export const pages = ['/', '/Rezerwacje', '/Kontakt', '/Szlaki', ...apartments.map(a => `/Apartament/${a.apartmentId}`)];
+export const pages = ['/', '/Rezerwacje', '/Kontakt', '/Szlaki', '/Zima', '/Atrakcje', '/Morskie-Oko', '/Termy', ...apartments.map(a => `/Apartament/${a.apartmentId}`)];
 export const routes = languages.flatMap(lang => pages.map(page => localizePath(page, lang)));
 export const fileForRoute = route => route.endsWith('/') ? `${route}index.html` : `${route}.html`;
 

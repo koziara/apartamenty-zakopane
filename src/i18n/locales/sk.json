@@ -50,7 +50,8 @@
     "reservations": "Rezervácie",
     "contact": "Kontakt",
     "openMenu": "Otvoriť menu",
-    "closeMenu": "Zavrieť menu"
+    "closeMenu": "Zavrieť menu",
+    "guide": "Sprievodca"
   },
   "language": {
     "label": "Jazyk"
@@ -601,5 +602,322 @@
     "informationHeading": "Informácie o turistických chodníkoch",
     "metaTitle": "Turistické chodníky pri doline Strążyska | Zakopané a Tatry",
     "metaDescription": "Objavte turistické chodníky v okolí doliny Strążyska v Zakopanom. Vodopád Siklawica, Sarnia Skała, Dolina Białego a ďalšie malebné trasy. Naplánujte si výlet!"
+  },
+  "guides": {
+    "common": {
+      "difficultyLabel": "Náročnosť",
+      "websiteLink": "Webová stránka",
+      "newTab": "nová karta"
+    },
+    "winter": {
+      "navLabel": "Zima a lyžovanie",
+      "metaTitle": "Lyžovanie v Zakopanom - zjazdovky blízko apartmánov | Dolina Strążyska",
+      "metaDescription": "Zjazdovky v okolí apartmánov Dolina Strążyska v Zakopanom: Polana Szymoszkowa, Nosal, Kasprowy Wierch a Białka Tatrzańska. Časy jazdy a praktické tipy.",
+      "heroLine1": "Zima v Tatrách.",
+      "heroLine2": "Na lyžiach.",
+      "heroPhotoAlt": "Zjazdovka v Zakopanom v zime.",
+      "intro": "Prvé oblúky, pohodové zjazdy alebo lyžiarske výzvy? Objav zjazdovky v Zakopanom a okolí a vyber si miesto na svoj zimný deň.",
+      "explore": "Pozri si zjazdovky",
+      "locationIntro": "Tvoja zimná dovolenka sa začína tu",
+      "featured": "Najbližšie",
+      "heading": "Zjazdovky v okolí",
+      "items": [
+        {
+          "name": "Polana Szymoszkowa",
+          "difficulty": "Ľahká-stredná",
+          "description": "Malebná zjazdovka s nádherným panoramatickým výhľadom na Tatry. Miernejšia trať je ideálna na učenie sa lyžovať, zatiaľ čo dlhší zjazd ponúkne viac zážitkov tým, ktorí sa už na lyžiach cítia istejšie. Skvelá voľba na niekoľko hodín zimných radovánok.",
+          "fact1Label": "Cesta autom",
+          "fact1": "približne 5-10 min",
+          "fact2Label": "Pre koho",
+          "fact2": "Začiatočníci a stredne pokročilí"
+        },
+        {
+          "name": "Nosal",
+          "difficulty": "Ľahká",
+          "description": "Ideálne miesto na prvé kroky na lyžiach. Krátke, mierne zjazdovky, lyžiarske školy a príjemná atmosféra robia z Nosalu výbornú voľbu pre deti, rodiny a všetkých, ktorí s lyžovaním len začínajú.",
+          "fact1Label": "Cesta autom",
+          "fact1": "približne 10-15 min",
+          "fact2Label": "Pre koho",
+          "fact2": "Začiatočníci a deti"
+        },
+        {
+          "name": "Kasprowy Wierch",
+          "difficulty": "Vysoká",
+          "description": "Lyžovanie v srdci Tatier, uprostred vysokohorských štítov. Náročné zjazdovky v Gąsienicowom a Goryczkowom kotli a výnimočné výhľady z neho robia miesto pre skúsených lyžiarov. Skutočné horské dobrodružstvo pre tých, ktorí hľadajú viac než len pokojný zjazd.",
+          "fact1Label": "Doprava",
+          "fact1": "Do Kuźníc, potom lanovkou na Kasprowy Wierch",
+          "fact2Label": "Pre koho",
+          "fact2": "Pokročilí lyžiari"
+        },
+        {
+          "name": "Białka Tatrzańska",
+          "difficulty": "Ľahká-stredná",
+          "description": "Rozľahlý lyžiarsky areál so širokými zjazdovkami, modernými vlekmi a kvalitným zázemím. Nájdeš tu mierne svahy na učenie aj dlhšie trate na poriadne zjazdy. Ideálne miesto na celodenný výlet, ktorý môžeš zakončiť oddychom v neďalekých termálnych kúpeľoch.",
+          "fact1Label": "Cesta autom",
+          "fact1": "približne 45-60 min",
+          "fact2Label": "Pre koho",
+          "fact2": "Začiatočníci, rodiny a stredne pokročilí"
+        }
+      ],
+      "tips": [
+        {
+          "title": "Skipasy",
+          "text": "Pred odchodom si over ceny a dostupné typy skipasov. V niektorých strediskách sa dajú kúpiť online."
+        },
+        {
+          "title": "Výstroj",
+          "text": "Nemusíš si všetko priniesť so sebou. Pri zjazdovkách nájdeš požičovne lyží, snowboardov a doplnkov."
+        },
+        {
+          "title": "Doprava",
+          "text": "V zime bývajú cesty a parkoviská preplnené. Oplatí sa vyraziť skôr, najmä cez víkendy a prázdniny."
+        },
+        {
+          "title": "Výučba lyžovania",
+          "text": "Ak ešte len začínaš, využi pomoc inštruktora. Pri mnohých zjazdovkách fungujú lyžiarske školy pre deti aj dospelých."
+        }
+      ],
+      "timeNote": "Uvedené časy jazdy sú orientačné a vzťahujú sa na cestu autom z okolia apartmánov bez väčších dopravných zápch. Na Kasprowy Wierch sa ide lanovkou z Kuźníc, kam sa súkromným autom nedá dostať priamo k stanici lanovky.",
+      "conditionsNote": "Pred odchodom si over aktuálne snehové a poveternostné podmienky a prevádzku zjazdoviek a vlekov.",
+      "stayHeading": "Tvoj apartmán blízko zjazdoviek",
+      "stayText": "Po dni na svahu sa vráť do ticha a oddychu na úpätí Tatier. Vyber si apartmán podľa seba a uži si zimu v Zakopanom.",
+      "mapLink": "Zobraziť na mape",
+      "tipsHeading": "Praktické tipy",
+      "moreGuides": "Viac v sprievodcovi",
+      "viewApartments": "Pozri si apartmány"
+    },
+    "attractions": {
+      "navLabel": "Atrakcie",
+      "metaTitle": "Atrakcie Zakopaného blízko apartmánov | Dolina Strążyska",
+      "metaDescription": "Najzaujímavejšie atrakcie Zakopaného v blízkosti apartmánov Dolina Strążyska: Krupówki, Gubałówka, Wielka Krokiew a Willa Atma. Časy chôdze a praktické tipy.",
+      "heroLine1": "Zakopané.",
+      "heroLine2": "Nielen hory.",
+      "heroPhotoAlt": "Ulica Krupówki v Zakopanom.",
+      "intro": "Prechádzka po Krupówkách, výhľady z Gubałówky alebo objavovanie histórie Zakopaného? Spoznajte atrakcie v blízkosti našich apartmánov a vyberte si podľa seba.",
+      "explore": "Pozrite si atrakcie",
+      "locationIntro": "Objavujte Zakopané vlastným tempom",
+      "featured": "Srdce Zakopaného",
+      "heading": "Čo vidieť v okolí",
+      "mapLink": "Zobraziť na mape",
+      "items": [
+        {
+          "name": "Krupówki",
+          "description": "Najznámejšia pešia zóna v Zakopanom je plná regionálnych reštaurácií, kaviarní a obchodíkov. Ideálne miesto na pokojnú prechádzku, ochutnávku goralských špecialít a nasávanie jedinečnej atmosféry mesta.",
+          "fact1Label": "Pešo",
+          "fact1": "pribl. 15 min pešo",
+          "fact2Label": "Na mieste",
+          "fact2": "Prechádzka, reštaurácie a nákupy"
+        },
+        {
+          "name": "Gubałówka",
+          "description": "Jedna z najznámejších vyhliadok v Zakopanom. Pozemná lanovka vás vyvezie na vrchol, odkiaľ sa otvára nádherná panoráma Tatier a celého mesta. Hore nájdete aj reštaurácie, vyhliadkové terasy a miesta na príjemnú prechádzku.",
+          "fact1Label": "Pešo",
+          "fact1": "pribl. 20-30 min pešo k dolnej stanici lanovky",
+          "fact2Label": "Na mieste",
+          "fact2": "Panoráma Tatier a Zakopaného"
+        },
+        {
+          "name": "Wielka Krokiew",
+          "description": "Slávny skokanský mostík, na ktorom sa konajú preteky Svetového pohára. Pozrite si zblízka miesto veľkých úspechov poľských skokanov. Ak je sedačková lanovka v prevádzke, vyvezte sa nahor a vychutnajte si výhľad z pohľadu športovcov.",
+          "fact1Label": "Pešo",
+          "fact1": "pribl. 25-35 min pešo",
+          "fact2Label": "Na mieste",
+          "fact2": "Skokanský mostík a vyhliadka"
+        },
+        {
+          "name": "Willa Atma",
+          "description": "Historická drevená vila, v ktorej žil významný poľský skladateľ Karol Szymanowski. Dnes tu sídli komorné múzeum s pamiatkami na umelca, ktoré približuje hudobnú históriu Zakopaného. Skvelé miesto na pokojné popoludnie s kultúrou.",
+          "fact1Label": "Pešo",
+          "fact1": "pribl. 10-15 min pešo",
+          "fact2Label": "Na mieste",
+          "fact2": "Múzeum a história Zakopaného"
+        }
+      ],
+      "tipsHeading": "Praktické tipy",
+      "tips": [
+        {
+          "title": "Otváracie hodiny",
+          "text": "Pred odchodom si overte aktuálne otváracie hodiny múzea a prevádzku lanoviek a vlekov."
+        },
+        {
+          "title": "Lístky",
+          "text": "Lístky na lanovku na Gubałówku si môžete kúpiť online. Počas sezóny sa oplatí návštevu naplánovať vopred, aby ste sa vyhli radom."
+        },
+        {
+          "title": "Najlepší čas",
+          "text": "Na Gubałówku sa vyberte za dobrej viditeľnosti a Krupówki navštívte aj večer, keď má mesto osobitú atmosféru."
+        },
+        {
+          "title": "Pešia prehliadka",
+          "text": "Mnohé atrakcie Zakopaného môžete spoznať bez auta a spojiť niekoľko miest do jednej prechádzky."
+        }
+      ],
+      "timeNote": "Uvedené časy chôdze sú orientačné a platia pre cestu jedným smerom od apartmánov na adrese Strążyska 4A, bez prestávok. Čas pre Gubałówku zahŕňa iba cestu k dolnej stanici lanovky, nie výjazd na vrchol.",
+      "conditionsNote": "Pred odchodom si overte aktuálne otváracie hodiny a dostupnosť atrakcií.",
+      "moreGuides": "Viac v sprievodcovi",
+      "stayHeading": "Váš apartmán blízko atrakcií",
+      "stayText": "Objavujte Zakopané vlastným tempom a po dni plnom zážitkov sa vráťte do pokoja na úpätí Tatier. Vyberte si apartmán a naplánujte svoj pobyt.",
+      "viewApartments": "Pozrieť apartmány"
+    },
+    "morskieOko": {
+      "navLabel": "Morskie Oko",
+      "metaTitle": "Ako sa dostať k Morskému oku zo Zakopaného | Dolina Strążyska",
+      "metaDescription": "Ako sa dostať k Morskému oku z apartmánov Dolina Strążyska: minibus, auto a parkovanie na Palenici Białczańskej, elektrický minibus TPN a pešia trasa. Časy cesty a praktické rady.",
+      "heroLine1": "Morské oko.",
+      "heroLine2": "Krok za krokom.",
+      "heroPhotoAlt": "Jazero Morské oko obklopené tatranskými štítmi.",
+      "intro": "Jedno z najkrajších miest v Tatrách, obklopené majestátnymi štítmi. Zistite, ako sa dostať k Morskému oku, vyberte si najpohodlnejší spôsob dopravy a naplánujte si horský výlet.",
+      "explore": "Pozrite sa, ako sa tam dostať",
+      "locationIntro": "Vaše dobrodružstvo sa začína tu",
+      "featured": "Odporúčame",
+      "heading": "Ako sa tam dostať",
+      "mapLink": "Zobraziť na mape",
+      "items": [
+        {
+          "name": "Minibus",
+          "description": "Pohodlný spôsob, ako sa dostať na začiatok chodníka bez starostí s parkovaním. Pravidelné minibusy odchádzajú z autobusovej stanice v Zakopanom a vozia turistov do Palenice Białczańskej. Odtiaľ sa môžete vydať pešo k Morskému oku.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 40-60 min z autobusovej stanice v Zakopanom",
+          "fact2Label": "Informácia",
+          "fact2": "Lístok si kúpite u vodiča"
+        },
+        {
+          "name": "Auto a parkovanie",
+          "description": "Ak uprednostňujete vlastné auto, môžete zaparkovať na parkovisku Tatranského národného parku (TPN) pri Palenici Białczańskej. Miesto si radšej rezervujte online vopred, najmä počas sezóny a víkendov. Z parkoviska sa začína pešia trasa k jazeru.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 40-60 min autom",
+          "fact2Label": "Informácia",
+          "fact2": "Parkovací lístok si zakúpte vopred"
+        },
+        {
+          "name": "Elektrický minibus TPN",
+          "description": "Elektrické minibusy Tatranského národného parku sú alternatívou k dlhej pešej túre. Na vybraných spojoch vozia návštevníkov zo Zakopaného alebo z Palenice Białczańskej na poľanu Włosienica, odkiaľ zostáva k Morskému oku už len krátka prechádzka.",
+          "fact1Label": "Pešo",
+          "fact1": "približne 30-40 min z Włosienice",
+          "fact2Label": "Informácia",
+          "fact2": "Spoje premávajú podľa aktuálneho cestovného poriadku TPN",
+          "linkLabel": "Overiť spoje"
+        },
+        {
+          "name": "Pešo z Palenice",
+          "description": "Najobľúbenejšia cesta k Morskému oku vedie po červeno značenom chodníku malebnou dolinou Białka. Cestou miniete vodopády Wodogrzmoty Mickiewicza a poľanu Włosienica. Na konci vás čaká nádherný pohľad na jazero obklopené tatranskými štítmi.",
+          "fact1Label": "Čas",
+          "fact1": "približne 2 hod. 30 min jedným smerom",
+          "fact2Label": "Trasa",
+          "fact2": "približne 8 km, prevažne po asfaltovej ceste"
+        }
+      ],
+      "tipsHeading": "Praktické rady",
+      "tips": [
+        {
+          "title": "Parkovanie",
+          "text": "Parkovací lístok si vopred zakúpte na stránke TPN. Počet miest je obmedzený a skorší príchod zvyšuje šancu zaparkovať blízko začiatku chodníka."
+        },
+        {
+          "title": "Vstupné",
+          "text": "Vstup do Tatranského národného parku je spoplatnený. Lístok si môžete kúpiť online a vyhnúť sa radu."
+        },
+        {
+          "title": "Čas odchodu",
+          "text": "Najlepšie je vyraziť skoro ráno. Na celú pešiu túru z Palenice a späť si vyhraďte aspoň 7 hodín bez započítania dopravy."
+        },
+        {
+          "title": "Podmienky na chodníku",
+          "text": "Za dobrých podmienok je trasa technicky nenáročná, ale dlhá a vedie do kopca. V zime môže byť zľadovatená a niektoré úseky môžu byť uzavreté pre lavínové nebezpečenstvo."
+        },
+        {
+          "title": "Konské povozy",
+          "text": "Konské povozy premávajú po skrátenej trase po Wodogrzmoty Mickiewicza. Zvyšok cesty k jazeru musíte prejsť pešo."
+        },
+        {
+          "title": "Príroda",
+          "text": "Na chodník k Morskému oku nie je povolený vstup so psami. Všetky odpadky si odneste so sebou."
+        }
+      ],
+      "timeNote": "Uvedené časy sú orientačné a závisia od premávky, počasia a tempa chôdze. Elektrické minibusy jazdia podľa cestovného poriadku a podmienok; v zime môže byť prevádzka prerušená.",
+      "conditionsNote": "Pred výletom si overte aktuálne podmienky a pravidlá Tatranského národného parku.",
+      "infoLink": "Informácie TPN",
+      "moreGuides": "Viac v našom sprievodcovi",
+      "stayHeading": "Vydajte sa k Morskému oku z apartmánu",
+      "stayText": "Naplánujte si deň plný tatranských výhľadov a po návrate si oddýchnite v pokojnom prostredí na úpätí hôr. Vyberte si apartmán a objavujte Tatry vlastným tempom.",
+      "viewApartments": "Pozrieť apartmány"
+    },
+    "thermalPools": {
+      "navLabel": "Termálne kúpaliská a bazény",
+      "metaTitle": "Termálne kúpaliská a bazény pri Zakopanom | Dolina Strążyska",
+      "metaDescription": "Termálne kúpaliská a bazény v blízkosti apartmánov Dolina Strążyska: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA a Terma Bania. Časy jazdy a praktické tipy.",
+      "heroLine1": "Termálne kúpaliská a bazény.",
+      "heroLine2": "Čas na oddych.",
+      "heroPhotoAlt": "Termálny bazén s výhľadom na Tatry.",
+      "intro": "Teplé bazény, vodné atrakcie alebo pokojný oddych s výhľadom na hory? Objavte termálne kúpaliská v Zakopanom a okolí a nájdite si ideálne miesto na relax po dni plnom zážitkov.",
+      "explore": "Objavte termálne kúpaliská v okolí",
+      "locationIntro": "Oddychujte podľa seba",
+      "featured": "Najbližšie",
+      "heading": "Termálne kúpaliská a bazény v okolí",
+      "mapLink": "Zobraziť na mape",
+      "items": [
+        {
+          "name": "Termy Zakopiańskie",
+          "description": "Bazénový komplex priamo v srdci Zakopaného. Nájdete tu rekreačné bazény, tobogany, sauny aj vonkajší bazén s výhľadom na Tatry. Skvelá voľba na niekoľko hodín vodnej zábavy či oddychu bez toho, aby ste museli opustiť mesto.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 10-15 min autom",
+          "fact2Label": "Pre koho",
+          "fact2": "Rodiny, deti a milovníci plávania"
+        },
+        {
+          "name": "Chochołowskie Termy",
+          "description": "Rozľahlý komplex s vnútornými aj vonkajšími termálnymi bazénmi. Čakajú vás vodné atrakcie, tobogany, hydromasáže a rozsiahly saunový svet. Ideálne miesto na zábavný rodinný deň aj na pokojný relax v teplej vode.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 30-40 min autom",
+          "fact2Label": "Pre koho",
+          "fact2": "Rodiny, páry a milovníci relaxu"
+        },
+        {
+          "name": "Termy BUKOVINA",
+          "description": "Moderné termálne kúpalisko obklopené tatranskou prírodou. Vnútorné aj vonkajšie bazény, vírivky, sauny a tobogany spájajú oddych s vodnou zábavou. Výborná voľba na pokojné popoludnie alebo dlhší relax po horskej túre.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 35-50 min autom",
+          "fact2Label": "Pre koho",
+          "fact2": "Páry, rodiny a milovníci wellness"
+        },
+        {
+          "name": "Terma Bania",
+          "description": "Obľúbený termálny komplex v obci Białka Tatrzańska ponúka vodnú zábavu aj pokojný oddych. Tobogany a detské bazény, relaxačná zóna s teplou vodou a saunový svet zaručujú zážitok pre každého. Skvelý tip na celodenný rodinný výlet.",
+          "fact1Label": "Cesta",
+          "fact1": "približne 40-60 min autom",
+          "fact2Label": "Pre koho",
+          "fact2": "Rodiny, deti a milovníci vodných atrakcií"
+        }
+      ],
+      "tipsHeading": "Praktické tipy",
+      "tips": [
+        {
+          "title": "Vstupenky",
+          "text": "Pred cestou si overte ceny a dostupné balíky. V mnohých komplexoch si môžete kúpiť vstupenky online a vybrať dĺžku pobytu."
+        },
+        {
+          "title": "Čo si vziať",
+          "text": "Nezabudnite na plavky, uterák a šľapky. Niektoré termálne kúpaliská ponúkajú ďalšie vybavenie za poplatok."
+        },
+        {
+          "title": "Relaxačné zóny",
+          "text": "Zistite si, čo zahŕňa vaša vstupenka. Vstup do saunového sveta alebo wellness zóny môže byť spoplatnený zvlášť."
+        },
+        {
+          "title": "Doprava",
+          "text": "Cez víkendy a počas školských prázdnin býva v termálnych kúpaliskách rušno. Naplánujte si cestu vopred, aby ste sa vyhli najväčšej premávke."
+        },
+        {
+          "title": "Zimný oddych",
+          "text": "Kúpanie v teplom vonkajšom bazéne je výnimočný zážitok. Pred návštevou si overte dostupnosť vonkajších atrakcií."
+        }
+      ],
+      "timeNote": "Uvedené časy jazdy sú orientačné a platia pre cestu autom od apartmánov na adrese Strążyska 4A, bez zohľadnenia väčších dopravných zápch.",
+      "conditionsNote": "Pred odchodom si overte aktuálne otváracie hodiny, ceny vstupeniek a dostupnosť bazénov a atrakcií.",
+      "moreGuides": "Viac v našom sprievodcovi",
+      "stayHeading": "Váš apartmán neďaleko termálnych kúpalísk",
+      "stayText": "Po dni plnom oddychu sa vráťte do pokoja na úpätí Tatier. Vyberte si apartmán a užite si pobyt v Zakopanom.",
+      "viewApartments": "Pozrieť apartmány"
+    }
   }
 }

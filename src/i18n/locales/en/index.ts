@@ -5,6 +5,7 @@ import terms from './terms';
 import privacy from './privacy';
 import photoAlts from './photoAlts';
 import nearbyTrails from './nearbyTrails.json';
+import guides from './guides.json';
 
 const en: Messages = {
   meta: {
@@ -59,6 +60,7 @@ const en: Messages = {
     contact: 'Contact',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
+    guide: 'Guide',
   },
   language: {
     label: 'Language',
@@ -232,6 +234,7 @@ const en: Messages = {
   apartments,
   photoAlts,
   nearbyTrails,
+  guides,
 };
 
 export default en;
