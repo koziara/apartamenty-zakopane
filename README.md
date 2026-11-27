@@ -19,3 +19,9 @@ URL names are localized and lowercase, for example `/kontakt`, `/en/contact`, `/
 The eight supplied JSON translations omit the full terms and privacy policy. `withDocuments` uses the existing English document bodies until translated versions are provided, while preserving the supplied translated document labels.
 
 SEO titles and descriptions live in each locale's `meta` section. `meta.apartments` maps apartment IDs to dedicated titles and descriptions, independently of the visible apartment copy. The nine supplied page metadata sets per language are preserved in full and used for search, Open Graph and Twitter tags. `npm run build` pre-renders these tags along with canonical and hreflang links into the static HTML.
+
+## Hidden apartments
+
+An apartment with `"visible": false` in `src/lists/apartmentList.json` is left out of the home page, its page returns 404, and it is not pre-rendered or listed in the sitemap. Its photos are kept in `.private/hidden-apartments/` (not committed, not part of the build), so they are not served either.
+
+To publish a hidden apartment: move its photo folder from `.private/hidden-apartments/` into `public/img/`, set `"visible": true`, and run `npm run build`. Apartments 7 (Fuksjowy, `apartament-fuksjowy`) and 8 (Żółty, `apartament-zolty`) are currently hidden. Their texts are already in every language.

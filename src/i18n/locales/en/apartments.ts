@@ -54,7 +54,7 @@ const apartments: Record<number, ApartmentText> = {
   },
   5: {
     title: 'Grey Apartment',
-    size: 'approx. 16 m²',
+    size: '16 m²',
     description: 'The Grey Apartment is an intimate, cosy space created for a rest for two. A subdued colour palette, subtle shades of grey and a calm atmosphere create ideal conditions for a romantic weekend or a longer stay in Zakopane.\n\nThe elegant, harmonious interior is conducive to relaxation and lets you escape the daily rush. It is a place where you can enjoy quiet mornings over a shared coffee, rest after mountain hikes and spend evenings just the two of you.\n\nThe proximity of the Tatra trails and the centre of Zakopane means the apartment combines the possibility of active leisure with moments of peace and privacy.\n\nThe Grey Apartment will be an ideal choice for couples looking for a cosy place to relax together in the special atmosphere of the Podhale region.',
     highlight: 'Studio',
     equipment: {
@@ -74,6 +74,28 @@ const apartments: Record<number, ApartmentText> = {
       kitchen: ['Fridge', 'Induction hob', 'Electric kettle', 'Tableware', 'Kitchen utensils'],
       bathroom: ['Private bathroom with shower', 'Towels', 'Hairdryer'],
       misc: ['Wi-Fi', 'Handmade wooden furniture', 'Mountain view', 'Free monitored parking'],
+    },
+  },
+  7: {
+    title: 'Fuchsia Apartment',
+    size: '43 m²',
+    description: 'The Fuchsia Apartment is on the first floor and stands out with its warm, wooden interior and fuchsia accents. Hand-carved furniture in the regional style gives it a one-of-a-kind mountain character.\n\nThe living area has a comfortable sofa bed that sleeps two, and a TV for relaxing in the evening. The kitchenette has a fridge, an induction hob and a kettle.\n\nThe separate bedroom, with a double and a single bed, is the perfect place to rest after a full day of hiking. The private bathroom comes with towels and a hair dryer, and the balcony looks out onto the mountains.\n\nThe Fuchsia Apartment is a good choice for families and groups of friends who want a homely, highlander-style stay in Zakopane. Guests get free Wi-Fi and monitored parking.',
+    equipment: {
+      living: ['Sofa bed', 'Armchairs', 'Coffee table', 'Dining table', 'TV'],
+      kitchen: ['Fridge', 'Induction hob', 'Electric kettle', 'Tableware', 'Kitchen utensils'],
+      bathroom: ['Private bathroom with shower', 'Towels', 'Hairdryer'],
+      misc: ['Wi-Fi', 'Handmade wooden furniture', 'Balcony', 'Mountain view', 'Free monitored parking'],
+    },
+  },
+  8: {
+    title: 'Yellow Apartment',
+    size: '36 m²',
+    description: 'The Yellow Apartment stands out with an elegant combination of light wood, natural materials and distinctive yellow accents. Its cosy interior blends the traditional Zakopane style with modern comfort, creating an ideal place for a peaceful rest amid the Tatras.\n\nIts unique character comes from hand-carved wooden furniture, decorative ceiling beams and carefully chosen decorations inspired by the culture of the Podhale region. A yellow sofa and subtle accessories bring warmth to the interior, while the natural shades of wood make the whole space exceptionally cosy.\n\nLarge windows let in plenty of natural light. An additional asset of the apartment is the balcony, where you can start the day with a morning coffee admiring the mountain scenery, or relax after a day spent on the Tatra trails.\n\nThe well-thought-out layout ensures comfort both for time spent together and for moments of rest. The cosy lounge area and dining space invite quiet evenings and shared meals in a special atmosphere.\n\nThe Yellow Apartment is an excellent choice for couples and families looking for a combination of mountain character, comfort and closeness to the nature of the Tatras.',
+    equipment: {
+      living: ['Sofa bed', 'Armchairs', 'Coffee table', 'Dining table', 'TV'],
+      kitchen: ['Fridge', 'Induction hob', 'Electric kettle', 'Tableware', 'Kitchen utensils'],
+      bathroom: ['Private bathroom with shower', 'Towels', 'Hairdryer'],
+      misc: ['Wi-Fi', 'Handmade wooden furniture', 'Balcony', 'Mountain view', 'Free monitored parking'],
     },
   },
 };

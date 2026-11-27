@@ -40,6 +40,14 @@ const pl = {
       "6": {
         "title": "Apartament dla 4 osób z widokiem na Tatry | Dolina Strążyska",
         "description": "Komfortowy apartament dla 4 osób w Zakopanem. Widok na Tatry, wyposażona kuchnia, Wi-Fi i bezpłatny parking. Blisko Doliny Strążyskiej. Zarezerwuj pobyt!"
+      },
+      "7": {
+        "title": "Apartament dla 5 osób z balkonem i widokiem na Tatry | Dolina Strążyska - Fuksjowy",
+        "description": "Przestronny apartament dla 5 osób w Zakopanem. 43 m², balkon z widokiem na Tatry, wyposażona kuchnia i Wi-Fi. Blisko Doliny Strążyskiej. Sprawdź dostępność!"
+      },
+      "8": {
+        "title": "Apartament dla 4 osób z balkonem i widokiem na Tatry | Dolina Strążyska - Żółty",
+        "description": "Przytulny apartament dla 4 osób w Zakopanem. 36 m², balkon z widokiem na Tatry, wyposażona kuchnia i Wi-Fi. Blisko Doliny Strążyskiej. Sprawdź dostępność!"
       }
     } as Record<number, { title: string; description: string }>,
     notFoundTitle: 'Nie znaleziono strony - Apartamenty Dolina Strążyska',
@@ -184,7 +192,7 @@ const pl = {
     },
     priceFrom: 'Cena od',
     perNight: '/doba',
-    directBooking: 'Rezerwując bezpośrednio, zapłacisz mniej.',
+    directSavings: 'Rezerwując bezpośrednio, oszczędzasz {price} za dobę.',
     bookOnline: 'Zarezerwuj online',
     about: 'O apartamencie',
     expand: 'Rozwiń opis',

@@ -15,7 +15,7 @@ const sameAs = [
 ];
 
 export const lodgingJsonLd = (name: string, description: string, url: string, inLanguage: string, amenities: { parking: string; wifi: string }) => {
-  const prices = apartmentList.map(a => a.price);
+  const prices = apartmentList.filter(a => a.visible !== false).map(a => a.price);
   return {
     '@context': 'https://schema.org',
     '@type': 'LodgingBusiness',

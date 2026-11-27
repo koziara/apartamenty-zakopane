@@ -32,6 +32,14 @@
       "6": {
         "title": "Ferienwohnung für 4 Personen mit Tatrablick | Dolina Strążyska",
         "description": "Komfortable Ferienwohnung für 4 Personen in Zakopane. Tatrablick, ausgestattete Küche, WLAN und kostenlose Parkplätze. Nahe dem Strążyska-Tal. Jetzt buchen!"
+      },
+      "7": {
+        "title": "Ferienwohnung für 5 Personen mit Balkon und Tatrablick | Dolina Strążyska - Fuchsia",
+        "description": "Geräumige Ferienwohnung für 5 Personen in Zakopane. 43 m², Balkon mit Tatrablick, ausgestattete Küche und WLAN. Nahe dem Strążyska-Tal. Verfügbarkeit prüfen!"
+      },
+      "8": {
+        "title": "Ferienwohnung für 4 Personen mit Balkon und Tatrablick | Dolina Strążyska - Gelb",
+        "description": "Gemütliche Ferienwohnung für 4 Personen in Zakopane. 36 m², Balkon mit Tatrablick, ausgestattete Küche und WLAN. Nahe dem Strążyska-Tal. Verfügbarkeit prüfen!"
       }
     }
   },
@@ -205,7 +213,7 @@
     },
     "priceFrom": "Preis ab",
     "perNight": "/Nacht",
-    "directBooking": "Bei einer Direktbuchung zahlen Sie weniger.",
+    "directSavings": "Bei einer Direktbuchung sparen Sie {price} pro Nacht.",
     "bookOnline": "Jetzt online buchen",
     "about": "Über das Apartment",
     "expand": "Beschreibung anzeigen",
@@ -399,7 +407,7 @@
     },
     "5": {
       "title": "Apartment Grau",
-      "size": "ca. 16 m²",
+      "size": "16 m²",
       "description": "Das Apartment Grau ist ein kleiner, gemütlicher Rückzugsort, der für eine Auszeit zu zweit geschaffen wurde. Dezente Farben, sanfte Grautöne und eine ruhige Atmosphäre bieten den idealen Rahmen für ein romantisches Wochenende oder einen längeren Aufenthalt in Zakopane.\n\nDie stilvolle, harmonische Einrichtung lädt zum Entspannen ein und hilft dabei, den Alltagsstress hinter sich zu lassen. Hier können Sie gemeinsam den Morgenkaffee genießen, sich nach Wanderungen in den Bergen erholen und ruhige Abende zu zweit verbringen.\n\nDank der Nähe zu den Wanderwegen der Tatra und zum Zentrum von Zakopane lassen sich aktive Tage in der Natur wunderbar mit Momenten der Ruhe und Privatsphäre verbinden.\n\nDas Apartment Grau ist die ideale Wahl für Paare, die einen gemütlichen Ort für ihren gemeinsamen Urlaub in der besonderen Atmosphäre der Region Podhale suchen.",
       "highlight": "Studio",
       "equipment": {
@@ -461,6 +469,72 @@
           "Kostenloser, videoüberwachter Parkplatz"
         ]
       }
+    },
+    "7": {
+      "title": "Apartment Fuchsia",
+      "size": "43 m²",
+      "description": "Das Apartment Fuchsia befindet sich im ersten Obergeschoss und zeichnet sich durch eine warme Einrichtung mit viel Holz und fuchsiafarbenen Akzenten aus. Handgeschnitzte Möbel im regionalen Stil verleihen ihm einen unverwechselbaren Bergcharakter.\n\nIm Wohnbereich erwartet Sie ein bequemes Schlafsofa, auf dem zwei Personen übernachten können, sowie ein Fernseher für entspannte Abende. In der Kochnische stehen ein Kühlschrank, ein Induktionskochfeld und ein Wasserkocher zur Verfügung.\n\nDas separate Schlafzimmer mit einem Doppelbett und einem Einzelbett bietet nach einem langen Wandertag erholsame Ruhe. Im eigenen Badezimmer finden Sie Handtücher und einen Haartrockner. Vom Balkon genießen Sie einen schönen Blick auf die Berge.\n\nDas Apartment Fuchsia ist eine gute Wahl für Familien und Freundesgruppen, die in Zakopane in einer gemütlichen Atmosphäre im Goralenstil Urlaub machen möchten. Kostenloses WLAN und ein videoüberwachter Parkplatz stehen allen Gästen zur Verfügung.",
+      "equipment": {
+        "living": [
+          "Schlafsofa",
+          "Sessel",
+          "Couchtisch",
+          "Esstisch",
+          "Fernseher"
+        ],
+        "kitchen": [
+          "Kühlschrank",
+          "Induktionskochfeld",
+          "Elektrischer Wasserkocher",
+          "Geschirr",
+          "Küchenutensilien"
+        ],
+        "bathroom": [
+          "Eigenes Badezimmer mit Dusche",
+          "Handtücher",
+          "Haartrockner"
+        ],
+        "misc": [
+          "WLAN",
+          "Handgefertigte Holzmöbel",
+          "Balkon",
+          "Bergblick",
+          "Kostenloser, videoüberwachter Parkplatz"
+        ]
+      }
+    },
+    "8": {
+      "title": "Gelbes Apartment",
+      "size": "36 m²",
+      "description": "Das gelbe Apartment begeistert mit einer eleganten Kombination aus hellem Holz, natürlichen Materialien und charakteristischen gelben Akzenten. Die gemütliche Einrichtung vereint den traditionellen Stil von Zakopane mit modernem Komfort und schafft den idealen Rahmen für erholsame Tage in der Tatra.\n\nHandgeschnitzte Holzmöbel, dekorative Deckenbalken und sorgfältig ausgewählte Elemente, die von der Kultur der Region Podhale inspiriert sind, verleihen dem Apartment seinen besonderen Charme. Ein gelbes Sofa und dezente Accessoires bringen Wärme in den Raum, während die natürlichen Holztöne für eine behagliche Atmosphäre sorgen.\n\nDurch die großen Fenster fällt besonders viel Tageslicht. Ein weiteres Highlight ist der Balkon: Hier können Sie Ihren Tag bei einem Kaffee mit Blick auf die Berglandschaft beginnen oder nach einer Wanderung auf den Tatrawegen entspannen.\n\nDer durchdachte Grundriss bietet sowohl Raum für gemeinsame Stunden als auch ruhige Rückzugsmöglichkeiten. Der gemütliche Wohnbereich und der Essplatz laden zu entspannten Abenden und gemeinsamen Mahlzeiten ein.\n\nDas gelbe Apartment ist eine ausgezeichnete Wahl für Paare und Familien, die Goralenflair, Komfort und die Nähe zur Natur der Tatra miteinander verbinden möchten.",
+      "equipment": {
+        "living": [
+          "Schlafsofa",
+          "Sessel",
+          "Couchtisch",
+          "Esstisch",
+          "Fernseher"
+        ],
+        "kitchen": [
+          "Kühlschrank",
+          "Induktionskochfeld",
+          "Elektrischer Wasserkocher",
+          "Geschirr",
+          "Küchenutensilien"
+        ],
+        "bathroom": [
+          "Eigenes Badezimmer mit Dusche",
+          "Handtücher",
+          "Haartrockner"
+        ],
+        "misc": [
+          "WLAN",
+          "Handgefertigte Holzmöbel",
+          "Balkon",
+          "Bergblick",
+          "Kostenloser, videoüberwachter Parkplatz"
+        ]
+      }
     }
   },
   "photoAlts": {
@@ -514,6 +588,22 @@
       "Zwei Betten mit Handtüchern unter dem Fenster",
       "Kochnische unter der Dachschräge",
       "Dusche im Badezimmer"
+    ],
+    "7": [
+      "Esstisch mit geschnitzten Stühlen und fuchsiafarbenem Sofa",
+      "fuchsiafarbenes Sofa und Küchenzeile mit Holzschrank",
+      "Doppelbett mit geschnitztem Kopfteil und Handtüchern",
+      "Bett neben der Balkontür mit roten Vorhängen",
+      "gedeckter Esstisch, Fernseher und roter Sessel",
+      "Badezimmer mit Waschbecken und WC",
+      "Badezimmer mit Dusche und Waschbecken"
+    ],
+    "8": [
+      "Wohnzimmer mit gelbem Sofa, Sesseln und Esstisch",
+      "Küchenzeile und Esstisch mit geschnitzten Stühlen",
+      "Bett mit Handtüchern unter einer Dachschräge",
+      "Wohnbereich mit Fernseher und Blick ins Schlafzimmer",
+      "Badezimmer mit Waschbecken und Handtuchheizkörper"
     ]
   },
   "nearbyTrails": {

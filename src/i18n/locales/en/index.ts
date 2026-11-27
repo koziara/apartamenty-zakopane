@@ -40,6 +40,14 @@ const en: Messages = {
       "6": {
         "title": "Apartment for 4 with Tatra Mountain Views | Dolina Strążyska",
         "description": "Comfortable apartment for 4 guests in Zakopane. Tatra Mountain views, equipped kitchen, Wi-Fi and free parking. Near Strążyska Valley. Book your stay!"
+      },
+      "7": {
+        "title": "Apartment for 5 with Balcony and Tatra Mountain Views | Dolina Strążyska - Fuchsia",
+        "description": "Spacious apartment for 5 in Zakopane. 43 m², balcony with Tatra Mountain views, equipped kitchen and Wi-Fi. Near Strążyska Valley. Check availability!"
+      },
+      "8": {
+        "title": "Apartment for 4 with Balcony and Tatra Mountain Views | Dolina Strążyska - Yellow",
+        "description": "Cosy apartment for 4 in Zakopane. 36 m², balcony with Tatra Mountain views, equipped kitchen and Wi-Fi. Near Strążyska Valley. Check availability!"
       }
     },
     notFoundTitle: 'Page not found - Dolina Strążyska Apartments',
@@ -184,7 +192,7 @@ const en: Messages = {
     },
     priceFrom: 'From',
     perNight: '/night',
-    directBooking: 'Book directly and pay less.',
+    directSavings: 'Book directly and save {price} per night.',
     bookOnline: 'Book online',
     about: 'About the apartment',
     expand: 'Show more',

@@ -32,6 +32,14 @@
       "6": {
         "title": "Apartman 4 főre, kilátással a Tátrára | Dolina Strążyska",
         "description": "Kényelmes apartman 4 fő részére Zakopanéban. Kilátás a Tátrára, felszerelt konyha, Wi-Fi és ingyenes parkolás. Közel a Strążyska-völgyhöz. Foglalja le szállását!"
+      },
+      "7": {
+        "title": "Apartman 5 fő részére erkéllyel és kilátással a Tátrára | Dolina Strążyska - Fukszia",
+        "description": "Tágas, 43 m²-es apartman 5 fő részére Zakopanéban. Erkély tátrai kilátással, felszerelt konyha és Wi-Fi. A Strążyska-völgy közelében. Ellenőrizze a szabad időpontokat!"
+      },
+      "8": {
+        "title": "Apartman 4 fő részére erkéllyel és kilátással a Tátrára | Dolina Strążyska - Sárga",
+        "description": "Hangulatos, 36 m²-es apartman 4 fő részére Zakopanéban. Erkély tátrai kilátással, felszerelt konyha és Wi-Fi. A Strążyska-völgy közelében. Ellenőrizze a szabad időpontokat!"
       }
     }
   },
@@ -205,7 +213,7 @@
     },
     "priceFrom": "Kezdőár",
     "perNight": "/éj",
-    "directBooking": "Közvetlen foglalással kevesebbet fizet.",
+    "directSavings": "Közvetlen foglalással éjszakánként ennyit spórol: {price}.",
     "bookOnline": "Foglalás online",
     "about": "Az apartmanról",
     "expand": "Leírás kibontása",
@@ -399,7 +407,7 @@
     },
     "5": {
       "title": "Szürke apartman",
-      "size": "kb. 16 m²",
+      "size": "16 m²",
       "description": "A Szürke apartman meghitt, otthonos tér, amelyet kifejezetten a kettesben töltött pihenéshez alakítottunk ki. Visszafogott színei, finom szürke árnyalatai és nyugodt hangulata ideális feltételeket teremtenek egy romantikus hétvégéhez vagy egy hosszabb zakopanei tartózkodáshoz.\n\nAz elegáns, harmonikus belső tér segít kikapcsolódni és elszakadni a mindennapok rohanásától. Tökéletes hely a közös reggeli kávézáshoz, a hegyi túrák utáni pihenéshez és a kettesben töltött nyugodt estékhez.\n\nA tátrai túraútvonalak és Zakopane központjának közelsége lehetővé teszi, hogy az aktív kikapcsolódást csenddel és magánszférával ötvözzék.\n\nA Szürke apartman ideális választás azoknak a pároknak, akik meghitt szállást keresnek egy közös pihenéshez Podhale különleges hangulatában.",
       "highlight": "Stúdió",
       "equipment": {
@@ -461,6 +469,72 @@
           "Ingyenes, kamerával megfigyelt parkolás"
         ]
       }
+    },
+    "7": {
+      "title": "Fukszia apartman",
+      "size": "43 m²",
+      "description": "A Fukszia apartman az első emeleten található, és meleg hangulatú, faburkolatos belső tereivel, valamint fukszia színű részleteivel tűnik ki. A hagyományos, helyi stílusú, kézzel faragott bútorok különleges hegyvidéki karaktert adnak neki.\n\nA nappaliban kényelmes, két személy számára is alkalmas kinyitható kanapé és televízió várja a vendégeket az esti pihenéshez. A konyhasarokban hűtőszekrény, indukciós főzőlap és vízforraló található.\n\nA külön hálószobában egy franciaágy és egy egyszemélyes ágy gondoskodik a nyugodt pihenésről a hosszú túrák után. A saját fürdőszobában törölközők és hajszárító áll rendelkezésre, az erkélyről pedig gyönyörű kilátás nyílik a hegyekre.\n\nA Fukszia apartman jó választás családoknak és baráti társaságoknak, akik otthonos, hegyvidéki hangulatban szeretnének pihenni Zakopanéban. A vendégek ingyenes Wi-Fi-t és kamerával megfigyelt parkolót is használhatnak.",
+      "equipment": {
+        "living": [
+          "Kinyitható kanapé",
+          "Fotelek",
+          "Dohányzóasztal",
+          "Étkezőasztal",
+          "Televízió"
+        ],
+        "kitchen": [
+          "Hűtőszekrény",
+          "Indukciós főzőlap",
+          "Elektromos vízforraló",
+          "Nádobí",
+          "Konyhai eszközök"
+        ],
+        "bathroom": [
+          "Saját fürdőszoba zuhanyzóval",
+          "Törölközők",
+          "Hajszárító"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Kézzel készített fabútorok",
+          "Erkély",
+          "Kilátás a hegyekre",
+          "Ingyenes, kamerával megfigyelt parkolás"
+        ]
+      }
+    },
+    "8": {
+      "title": "Sárga apartman",
+      "size": "36 m²",
+      "description": "A Sárga apartman a világos fa, a természetes anyagok és a jellegzetes sárga részletek elegáns kombinációjával tűnik ki. Hangulatos belső tere a hagyományos zakopanei stílust a modern kényelemmel ötvözi, így ideális helyet kínál a Tátra közelségében eltöltött nyugodt pihenéshez.\n\nKülönleges jellegét a kézzel faragott fabútorok, a díszes mennyezeti gerendák és a Podhale kultúrája által ihletett, gondosan kiválasztott dekorációk adják. A sárga kanapé és a finom kiegészítők melegséget visznek a térbe, míg a fa természetes árnyalatai igazán otthonossá teszik az összhatást.\n\nA nagy ablakokon át rengeteg természetes fény jut be. Az apartman további előnye az erkély, ahol egy csésze reggeli kávé mellett gyönyörködhet a hegyvidéki tájban, vagy kipihenheti a tátrai túrák fáradalmait.\n\nAz átgondolt elrendezés kényelmes teret biztosít a közös időtöltéshez és a nyugodt pihenéshez egyaránt. A hangulatos pihenőrész és az étkezősarok kellemes estékre és közös étkezésekre invitál.\n\nA Sárga apartman kiváló választás pároknak és családoknak, akik a hegyvidéki hangulatot, a kényelmet és a tátrai természet közelségét keresik.",
+      "equipment": {
+        "living": [
+          "Kinyitható kanapé",
+          "Fotelek",
+          "Dohányzóasztal",
+          "Étkezőasztal",
+          "Televízió"
+        ],
+        "kitchen": [
+          "Hűtőszekrény",
+          "Indukciós főzőlap",
+          "Elektromos vízforraló",
+          "Nádobí",
+          "Konyhai eszközök"
+        ],
+        "bathroom": [
+          "Saját fürdőszoba zuhanyzóval",
+          "Törölközők",
+          "Hajszárító"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Kézzel készített fabútorok",
+          "Erkély",
+          "Kilátás a hegyekre",
+          "Ingyenes, kamerával megfigyelt parkolás"
+        ]
+      }
     }
   },
   "photoAlts": {
@@ -514,6 +588,22 @@
       "két ágy törölközőkkel az ablak alatt",
       "konyhasarok a ferde tető alatt",
       "zuhanyzó a fürdőszobában"
+    ],
+    "7": [
+      "étkezőasztal faragott székekkel és fuksziaszínű kanapéval",
+      "fuksziaszínű kanapé és konyhasarok fa szekrénnyel",
+      "franciaágy faragott fejtámlával és törölközőkkel",
+      "ágy az erkélyajtó mellett, piros függönyökkel",
+      "megterített étkezőasztal, televízió és piros fotel",
+      "fürdőszoba mosdóval és WC-vel",
+      "fürdőszoba zuhanyzóval és mosdóval"
+    ],
+    "8": [
+      "nappali sárga kanapéval, fotelekkel és étkezőasztallal",
+      "konyhasarok és étkezőasztal faragott székekkel",
+      "ágy törölközőkkel a ferde mennyezet alatt",
+      "nappali televízióval és kilátással a hálószobára",
+      "fürdőszoba mosdóval és törölközőszárító radiátorral"
     ]
   },
   "nearbyTrails": {

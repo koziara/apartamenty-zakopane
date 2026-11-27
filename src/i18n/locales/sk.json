@@ -32,6 +32,14 @@
       "6": {
         "title": "Apartmán pre 4 osoby s výhľadom na Tatry | Dolina Strążyska",
         "description": "Komfortný apartmán pre 4 osoby v Zakopanom. Výhľad na Tatry, vybavená kuchyňa, Wi-Fi a bezplatné parkovanie. Blízko doliny Strążyska. Rezervujte si pobyt!"
+      },
+      "7": {
+        "title": "Apartmán pre 5 osôb s balkónom a výhľadom na Tatry | Dolina Strążyska - Fuksiový",
+        "description": "Priestranný apartmán pre 5 osôb v Zakopanom. 43 m², balkón s výhľadom na Tatry, vybavená kuchyňa a Wi-Fi. Blízko Strążyskej doliny. Overte dostupnosť!"
+      },
+      "8": {
+        "title": "Apartmán pre 4 osoby s balkónom a výhľadom na Tatry | Dolina Strążyska - Žltý",
+        "description": "Útulný apartmán pre 4 osoby v Zakopanom. 36 m², balkón s výhľadom na Tatry, vybavená kuchyňa a Wi-Fi. Blízko Strążyskej doliny. Overte dostupnosť!"
       }
     }
   },
@@ -205,7 +213,7 @@
     },
     "priceFrom": "Cena od",
     "perNight": "/noc",
-    "directBooking": "Pri priamej rezervácii zaplatíte menej.",
+    "directSavings": "Pri priamej rezervácii ušetríte {price} za noc.",
     "bookOnline": "Rezervovať online",
     "about": "O apartmáne",
     "expand": "Rozbaliť opis",
@@ -399,7 +407,7 @@
     },
     "5": {
       "title": "Sivý apartmán",
-      "size": "približne 16 m²",
+      "size": "16 m²",
       "description": "Sivý apartmán je komorný, útulný priestor vytvorený na oddych vo dvojici. Tlmené farby, jemné odtiene sivej a pokojná atmosféra vytvárajú ideálne podmienky na romantický víkend alebo dlhší pobyt v Zakopanom.\n\nElegantný, harmonický interiér praje relaxu a umožňuje uniknúť z každodenného zhonu. Je to miesto, kde si môžete vychutnať pokojné rána pri spoločnej káve, oddýchnuť si po horských túrach a tráviť večery len vo dvojici.\n\nBlízkosť tatranských turistických chodníkov a centra Zakopaného umožňuje ideálne spojiť aktívny oddych s chvíľami pokoja a súkromia.\n\nSivý apartmán je ideálnou voľbou pre páry, ktoré hľadajú útulné miesto na spoločnú dovolenku v jedinečnej atmosfére Podhalia.",
       "highlight": "Štúdio",
       "equipment": {
@@ -461,6 +469,72 @@
           "Bezplatné monitorované parkovanie"
         ]
       }
+    },
+    "7": {
+      "title": "Fuksiový apartmán",
+      "size": "43 m²",
+      "description": "Fuksiový apartmán sa nachádza na prvom poschodí a vyniká príjemným dreveným interiérom s fuksiovými akcentmi. Ručne vyrezávaný nábytok v regionálnom štýle mu dodáva jedinečný horský charakter.\n\nV obývacej časti nájdete pohodlnú rozkladaciu pohovku, na ktorej sa vyspia dve osoby, a televízor na večerný oddych. Kuchynský kút je vybavený chladničkou, indukčnou varnou doskou a rýchlovarnou kanvicou.\n\nSamostatná spálňa s manželskou a jednolôžkovou posteľou poskytuje pokojný odpočinok po celodenných túrach. Súkromná kúpeľňa je vybavená uterákmi a sušičom vlasov a z balkóna sa otvára výhľad na hory.\n\nFuksiový apartmán je dobrou voľbou pre rodiny a skupiny priateľov, ktorí si chcú oddýchnuť v Zakopanom v domácej goralskej atmosfére. Hostia majú k dispozícii bezplatné Wi-Fi a monitorované parkovisko.",
+      "equipment": {
+        "living": [
+          "Rozkladacia pohovka",
+          "Kreslá",
+          "Konferenčný stolík",
+          "Jedálenský stôl",
+          "Televízor"
+        ],
+        "kitchen": [
+          "Chladnička",
+          "Indukčná varná doska",
+          "Rýchlovarná kanvica",
+          "Riad",
+          "Kuchynské potreby"
+        ],
+        "bathroom": [
+          "Súkromná kúpeľňa so sprchovacím kútom",
+          "Uteráky",
+          "Sušič vlasov"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Ručne vyrobený drevený nábytok",
+          "Balkón",
+          "Výhľad na hory",
+          "Bezplatné monitorované parkovanie"
+        ]
+      }
+    },
+    "8": {
+      "title": "Žltý apartmán",
+      "size": "36 m²",
+      "description": "Žltý apartmán vyniká elegantným spojením svetlého dreva, prírodných materiálov a výrazných žltých akcentov. Jeho útulný interiér spája tradičný zakopanský štýl s moderným pohodlím a vytvára ideálne miesto na pokojný oddych v prostredí Tatier.\n\nJedinečný charakter mu dodáva ručne vyrezávaný drevený nábytok, ozdobné stropné trámy a starostlivo vybrané dekorácie inšpirované kultúrou Podhalia. Žltá pohovka a jemné doplnky vnášajú do interiéru teplo, zatiaľ čo prirodzené odtiene dreva vytvárajú mimoriadne útulnú atmosféru.\n\nVeľké okná prepúšťajú množstvo prirodzeného svetla. Ďalšou prednosťou apartmánu je balkón, na ktorom môžete začať deň rannou kávou s výhľadom na horskú krajinu alebo si oddýchnuť po dni strávenom na tatranských chodníkoch.\n\nPremyslené usporiadanie interiéru poskytuje pohodlie pri spoločnom trávení času aj pri chvíľach oddychu. Útulný priestor na posedenie a jedálenská časť pozývajú na pokojné večery a spoločné jedlá v jedinečnej atmosfére.\n\nŽltý apartmán je výbornou voľbou pre páry a rodiny, ktoré hľadajú spojenie goralskej atmosféry, pohodlia a blízkosti tatranskej prírody.",
+      "equipment": {
+        "living": [
+          "Rozkladacia pohovka",
+          "Kreslá",
+          "Konferenčný stolík",
+          "Jedálenský stôl",
+          "Televízor"
+        ],
+        "kitchen": [
+          "Chladnička",
+          "Indukčná varná doska",
+          "Rýchlovarná kanvica",
+          "Riad",
+          "Kuchynské potreby"
+        ],
+        "bathroom": [
+          "Súkromná kúpeľňa so sprchovacím kútom",
+          "Uteráky",
+          "Sušič vlasov"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Ručne vyrobený drevený nábytok",
+          "Balkón",
+          "Výhľad na hory",
+          "Bezplatné monitorované parkovanie"
+        ]
+      }
     }
   },
   "photoAlts": {
@@ -514,6 +588,22 @@
       "dve postele s uterákmi pod oknom",
       "kuchynský kút pod šikmou strechou",
       "sprcha v kúpeľni"
+    ],
+    "7": [
+      "jedálenský stôl s vyrezávanými stoličkami a fuksiovou pohovkou",
+      "fuksiová pohovka a kuchynský kút s drevenou skrinkou",
+      "manželská posteľ s vyrezávaným čelom a uterákmi",
+      "posteľ pri balkónových dverách s červenými závesmi",
+      "prestretý jedálenský stôl, televízor a červené kreslo",
+      "kúpeľňa s umývadlom a toaletou",
+      "kúpeľňa so sprchou a umývadlom"
+    ],
+    "8": [
+      "obývacia izba so žltou pohovkou, kreslami a jedálenským stolom",
+      "kuchynský kút a jedálenský stôl s vyrezávanými stoličkami",
+      "posteľ s uterákmi pod šikmým stropom",
+      "obývacia časť s televízorom a výhľadom do spálne",
+      "kúpeľňa s umývadlom a rebríkovým radiátorom"
     ]
   },
   "nearbyTrails": {

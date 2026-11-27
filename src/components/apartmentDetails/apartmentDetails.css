@@ -115,13 +115,65 @@
     border-top: 1px solid rgba(85, 68, 45, 0.15);
 }
 
+.apartment-promo {
+    margin-bottom: 1.5rem;
+    text-align: end;
+    container-type: inline-size;
+}
+
+.apartment-promo__was {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.7rem;
+    margin: 0 0 0.35rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+    color: #9a8a73;
+}
+
+.apartment-promo__was s {
+    text-decoration-color: #a7773f;
+    text-decoration-thickness: 1px;
+}
+
+.apartment-promo__tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.38em 0.85em 0.38em 0.7em;
+    border-radius: 999px;
+    font-size: clamp(0.85rem, 4.6cqw, 1.2rem);
+    font-weight: 600;
+    color: #fff9ef;
+    background: #9a6d35;
+}
+
+.apartment-promo__tag svg {
+    width: 1em;
+    height: 1em;
+}
+
+.apartment-promo__saving {
+    margin: 0.6rem 0 0;
+    font-size: clamp(0.7rem, 3.6cqw, 0.92rem);
+    line-height: 1.4;
+    color: #7a6244;
+    white-space: nowrap;
+}
+
+.apartment-promo__saving strong {
+    font-weight: 700;
+    color: #5f4423;
+}
+
 .apartment-summary__price {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: flex-end;
     gap: 0.5rem;
-    margin-bottom: 1.75rem;
+    margin: 0;
     font-size: 1rem;
     line-height: 1.4;
 }
@@ -131,14 +183,6 @@
     font-size: clamp(2rem, 2.5vw, 2.5rem);
     font-weight: 700;
     letter-spacing: -0.04em;
-}
-
-.apartment-summary__direct {
-    margin: -0.75rem 0 1.25rem;
-    text-align: right;
-    font-size: 0.9rem;
-    line-height: 1.4;
-    color: #7a6244;
 }
 
 .apartment-summary__booking {

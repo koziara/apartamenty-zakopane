@@ -2,6 +2,7 @@ import React, {useEffect, useRef, useState} from 'react';
 import { useParams } from 'react-router-dom';
 import ImageGallery from 'react-image-gallery';
 import { FiArrowRight, FiCheck, FiChevronLeft, FiChevronRight, FiMaximize, FiMinimize, FiUsers } from 'react-icons/fi';
+import { LuTag } from 'react-icons/lu';
 import list from '../../lists/apartmentList.json';
 import accessoryList from '../../lists/accessoryList.json';
 import { Navbar, Room, ScrollToTop} from '../../elements';
@@ -26,11 +27,14 @@ type Item = {
   price: number;
 };
 
+// Prices in apartmentList.json are the direct-booking prices; the crossed-out price is that price plus this discount
+const DIRECT_DISCOUNT_PERCENT = 19;
+
 const ApartmentDetails = () => {
   const { t, tp, intl, messages, photoAlt, path, apartment: apartmentText } = useI18n();
   const { id } = useParams<{ id: string }>();
   const apartmentId = id ? parseInt(id, 10) : null;
-  const apartment = list.find((item: Item) => item.apartmentId === apartmentId);
+  const apartment = list.find((item: Item & { visible?: boolean }) => item.apartmentId === apartmentId && item.visible !== false);
   const [isWideScreen, setIsWideScreen] = useState(window.innerWidth);
   const galleryRef = useRef<HTMLDivElement>(null);
   const photos = apartment ? [
@@ -88,6 +92,11 @@ useEffect(() => {
       ...(apartment.balcony ? [t('details.amenities.balcony')] : []),
       tp('details.amenities.rooms', apartment.noOfRooms),
     ];
+    const originalPrice = Math.round(apartment.price / (1 - DIRECT_DISCOUNT_PERCENT / 100));
+    const formatPrice = (price: number) => t('common.price', { price: price.toLocaleString(intl) });
+    const savingAmount = formatPrice(originalPrice - apartment.price);
+    const savingText = t('details.directSavings', { price: savingAmount });
+    const savingParts = savingText.split(savingAmount);
     const mountainView = accessoryList.find(accessory => accessory.accessoryId === 10);
     const images = photos.map((photo, index) => ({
         original: photo,
@@ -144,10 +153,18 @@ useEffect(() => {
                 {amenities.map(amenity => <li key={amenity}><FiCheck aria-hidden='true' /><span>{amenity}</span></li>)}
               </ul>
               <div className='apartment-summary__reservation'>
-                <p className='apartment-summary__price'>
-                  <span>{t('details.priceFrom')}</span><strong>{t('common.price', { price: apartment.price.toLocaleString(intl) })}</strong><span>{t('details.perNight')}</span>
-                </p>
-                <p className='apartment-summary__direct'>{t('details.directBooking')}</p>
+                <div className='apartment-promo'>
+                  <p className='apartment-promo__was'>
+                    <span className='apartment-promo__tag'><LuTag aria-hidden='true' />{`−${DIRECT_DISCOUNT_PERCENT}%`}</span>
+                    <s>{formatPrice(originalPrice)}</s>
+                  </p>
+                  <p className='apartment-summary__price'>
+                    <span>{t('details.priceFrom')}</span><strong>{formatPrice(apartment.price)}</strong><span>{t('details.perNight')}</span>
+                  </p>
+                  <p className='apartment-promo__saving'>{savingParts.length === 2
+                    ? <>{savingParts[0]}<strong>{savingAmount}</strong>{savingParts[1]}</>
+                    : savingText}</p>
+                </div>
                 <LangLink to={sohisRoomId ? `/Rezerwacje?id_room=${sohisRoomId}` : '/Rezerwacje'} className='apartment-summary__booking'>{t('details.bookOnline')} <FiArrowRight aria-hidden='true' /></LangLink>
               </div>
             </section>

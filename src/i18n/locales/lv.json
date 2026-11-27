@@ -32,6 +32,14 @@
       "6": {
         "title": "Apartamenti 4 viesiem ar skatu uz Tatriem | Dolina Strążyska",
         "description": "Ērti apartamenti 4 viesiem Zakopanē. Skats uz Tatriem, aprīkota virtuve, Wi-Fi un bezmaksas autostāvvieta. Netālu no Strążyska ielejas. Rezervējiet uzturēšanos!"
+      },
+      "7": {
+        "title": "Apartaments 5 personām ar balkonu un skatu uz Tatriem | Dolina Strążyska - Fuksijas krāsas",
+        "description": "Plašs 43 m² apartaments 5 personām Zakopanē. Balkons ar skatu uz Tatriem, aprīkota virtuve un Wi-Fi. Netālu no Strążyska ielejas. Pārbaudiet pieejamību!"
+      },
+      "8": {
+        "title": "Apartaments 4 personām ar balkonu un skatu uz Tatriem | Dolina Strążyska - Dzeltenais",
+        "description": "Mājīgs 36 m² apartaments 4 personām Zakopanē. Balkons ar skatu uz Tatriem, aprīkota virtuve un Wi-Fi. Netālu no Strążyska ielejas. Pārbaudiet pieejamību!"
       }
     }
   },
@@ -205,7 +213,7 @@
     },
     "priceFrom": "Cena no",
     "perNight": "/nakts",
-    "directBooking": "Rezervējot tieši, maksāsiet mazāk.",
+    "directSavings": "Rezervējot tieši, jūs ietaupāt {price} par nakti.",
     "bookOnline": "Rezervēt tiešsaistē",
     "about": "Par apartamentiem",
     "expand": "Lasīt vairāk",
@@ -399,7 +407,7 @@
     },
     "5": {
       "title": "Pelēkie apartamenti",
-      "size": "aptuveni 16 m²",
+      "size": "16 m²",
       "description": "Pelēkie apartamenti ir neliela, mājīga vieta, kas radīta atpūtai divatā. Atturīgās krāsas, smalkie pelēkie toņi un mierīgā noskaņa rada lieliskus apstākļus romantiskai nedēļas nogalei vai ilgākai uzturēšanās reizei Zakopanē.\n\nElegants, harmonisks interjers palīdz atslābināties un aizmirst ikdienas steigu. Šeit var baudīt nesteidzīgus rītus pie kafijas tases, atpūsties pēc pārgājieniem kalnos un pavadīt vakarus tikai divatā.\n\nTatru taku un Zakopanes centra tuvums ļauj lieliski apvienot aktīvu atpūtu ar mieru un privātumu.\n\nPelēkie apartamenti būs ideāla izvēle pāriem, kuri meklē mājīgu vietu kopīgai atpūtai īpašajā Podhales gaisotnē.",
       "highlight": "Studija",
       "equipment": {
@@ -461,6 +469,72 @@
           "Bezmaksas autostāvvieta ar videonovērošanu"
         ]
       }
+    },
+    "7": {
+      "title": "Fuksijas krāsas apartaments",
+      "size": "43 m²",
+      "description": "Fuksijas krāsas apartaments atrodas otrajā stāvā, un tam raksturīgs silts koka interjers ar fuksiju krāsas akcentiem. Ar rokām grebtas reģionālā stila mēbeles piešķir telpām neatkārtojamu kalnu mājokļa noskaņu.\n\nDzīvojamajā zonā ir ērts izvelkamais dīvāns, kurā var gulēt divi cilvēki, un televizors vakara atpūtai. Virtuves zonā atradīsiet ledusskapi, indukcijas plīts virsmu un tējkannu.\n\nAtsevišķā guļamistabā ar divguļamo un vienvietīgo gultu var mierīgi atpūsties pēc dienas pārgājieniem. Privātajā vannas istabā ir dvieļi un fēns, bet no balkona paveras skats uz kalniem.\n\nFuksijas krāsas apartaments būs piemērots ģimenēm un draugu grupām, kuras vēlas atpūsties Zakopanē mājīgā, tradicionālā kalniešu gaisotnē. Viesiem pieejams arī bezmaksas Wi-Fi un autostāvvieta ar videonovērošanu.",
+      "equipment": {
+        "living": [
+          "Izvelkamais dīvāns",
+          "Atzveltnes krēsli",
+          "Kafijas galdiņš",
+          "Ēdamgalds",
+          "Televizors"
+        ],
+        "kitchen": [
+          "Ledusskapis",
+          "Indukcijas plīts virsma",
+          "Elektriskā tējkanna",
+          "Trauki",
+          "Virtuves piederumi"
+        ],
+        "bathroom": [
+          "Privāta vannas istaba ar dušu",
+          "Dvieļi",
+          "Fēns"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Ar rokām darinātas koka mēbeles",
+          "Balkons",
+          "Skats uz kalniem",
+          "Bezmaksas autostāvvieta ar videonovērošanu"
+        ]
+      }
+    },
+    "8": {
+      "title": "Dzeltenais apartaments",
+      "size": "36 m²",
+      "description": "Dzeltenais apartaments izceļas ar elegantu gaiša koka, dabisku materiālu un raksturīgu dzeltenu akcentu savienojumu. Mājīgais interjers apvieno tradicionālo Zakopanes stilu ar mūsdienu ērtībām, radot lielisku vietu mierīgai atpūtai Tatru tuvumā.\n\nĪpašu raksturu piešķir ar rokām grebtas koka mēbeles, dekoratīvas griestu sijas un rūpīgi izvēlēti Podhales kultūras iedvesmoti elementi. Dzeltenais dīvāns un smalki aksesuāri ienes siltumu, savukārt dabiskie koka toņi rada omulību.\n\nLielie logi ielaiž daudz dabiskās gaismas. Papildu priekšrocība ir balkons, kur var sākt dienu ar rīta kafiju un kalnu ainavām vai atpūsties pēc pārgājiena Tatru takās.\n\nPārdomātais plānojums nodrošina ērtības gan kopā pavadītam laikam, gan atpūtas brīžiem. Mājīgā atpūtas zona un ēdamzona aicina izbaudīt mierīgus vakarus un kopīgas maltītes īpašā gaisotnē.\n\nDzeltenais apartaments ir lieliska izvēle pāriem un ģimenēm, kas vēlas apvienot kalniešu noskaņu, ērtības un Tatru dabas tuvumu.",
+      "equipment": {
+        "living": [
+          "Izvelkamais dīvāns",
+          "Atzveltnes krēsli",
+          "Kafijas galdiņš",
+          "Ēdamgalds",
+          "Televizors"
+        ],
+        "kitchen": [
+          "Ledusskapis",
+          "Indukcijas plīts virsma",
+          "Elektriskā tējkanna",
+          "Trauki",
+          "Virtuves piederumi"
+        ],
+        "bathroom": [
+          "Privāta vannas istaba ar dušu",
+          "Dvieļi",
+          "Fēns"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Ar rokām darinātas koka mēbeles",
+          "Balkons",
+          "Skats uz kalniem",
+          "Bezmaksas autostāvvieta ar videonovērošanu"
+        ]
+      }
     }
   },
   "photoAlts": {
@@ -514,6 +588,22 @@
       "divas gultas ar dvieļiem zem loga",
       "virtuves zona zem slīpā jumta",
       "duša vannas istabā"
+    ],
+    "7": [
+      "ēdamgalds ar kokgriezumiem rotātiem krēsliem un fuksijas krāsas dīvānu",
+      "fuksijas krāsas dīvāns un virtuves stūrītis ar koka skapīti",
+      "divguļamā gulta ar kokgriezumiem rotātu galvgali un dvieļiem",
+      "gulta pie balkona durvīm ar sarkaniem aizkariem",
+      "klāts ēdamgalds, televizors un sarkans atpūtas krēsls",
+      "vannasistaba ar izlietni un tualeti",
+      "vannasistaba ar dušu un izlietni"
+    ],
+    "8": [
+      "viesistaba ar dzeltenu dīvānu, atpūtas krēsliem un ēdamgaldu",
+      "virtuves stūrītis un ēdamgalds ar kokgriezumiem rotātiem krēsliem",
+      "gulta ar dvieļiem zem slīpiem griestiem",
+      "dzīvojamā zona ar televizoru un skatu uz guļamistabu",
+      "vannasistaba ar izlietni un dvieļu žāvētāju"
     ]
   },
   "nearbyTrails": {

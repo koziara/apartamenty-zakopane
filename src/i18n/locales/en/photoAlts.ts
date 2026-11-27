@@ -51,6 +51,22 @@ const photoAlts: Record<number, string[]> = {
     'kitchenette under the sloping roof',
     'bathroom shower',
   ],
+  7: [
+    'dining table with carved chairs and a fuchsia sofa',
+    'fuchsia sofa and kitchenette with a wooden cabinet',
+    'double bed with a carved headboard and towels',
+    'bed beside balcony doors with red curtains',
+    'set dining table, TV and red armchair',
+    'bathroom with a washbasin and toilet',
+    'bathroom with a shower and washbasin',
+  ],
+  8: [
+    'living room with a yellow sofa, armchairs and dining table',
+    'kitchenette and dining table with carved chairs',
+    'bed with towels beneath a sloping ceiling',
+    'living area with a TV and view into the bedroom',
+    'bathroom with a washbasin and heated towel rail',
+  ],
 };
 
 export default photoAlts;

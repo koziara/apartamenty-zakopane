@@ -221,5 +221,83 @@
       }
     ],
     "highlightIcon": "/img/apartment-highlights/kanapa.svg"
+  },
+  {
+    "apartmentId": 7,
+    "visible": false,
+    "photo": "/img/apartament-fuksjowy/01.webp",
+    "photo2": "/img/apartament-fuksjowy/02.webp",
+    "photo3": "/img/apartament-fuksjowy/03.webp",
+    "photo4": "/img/apartament-fuksjowy/04.webp",
+    "photo5": "/img/apartament-fuksjowy/05.webp",
+    "photo6": "/img/apartament-fuksjowy/06.webp",
+    "photo7": "/img/apartament-fuksjowy/07.webp",
+    "capacity": "5",
+    "price": 379,
+    "noOfRooms": 2,
+    "balcony": true,
+    "sleepingArrangements": [
+      {
+        "room": "livingRoom",
+        "capacity": 2,
+        "beds": [
+          {
+            "type": "sofa",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "room": "bedroom",
+        "capacity": 3,
+        "beds": [
+          {
+            "type": "double",
+            "count": 1
+          },
+          {
+            "type": "single",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "apartmentId": 8,
+    "visible": false,
+    "photo": "/img/apartament-zolty/01.webp",
+    "photo2": "/img/apartament-zolty/02.webp",
+    "photo3": "/img/apartament-zolty/03.webp",
+    "photo4": "/img/apartament-zolty/04.webp",
+    "photo5": "/img/apartament-zolty/05.webp",
+    "photo6": null,
+    "photo7": null,
+    "capacity": "4",
+    "price": 329,
+    "noOfRooms": 2,
+    "balcony": true,
+    "sleepingArrangements": [
+      {
+        "room": "livingRoom",
+        "capacity": 2,
+        "beds": [
+          {
+            "type": "sofa",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "room": "bedroom",
+        "capacity": 2,
+        "beds": [
+          {
+            "type": "double",
+            "count": 1
+          }
+        ]
+      }
+    ]
   }
 ]

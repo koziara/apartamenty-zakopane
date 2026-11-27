@@ -32,6 +32,14 @@
       "6": {
         "title": "Apartamentai 4 asmenims su vaizdu į Tatrus | Dolina Strążyska",
         "description": "Patogūs apartamentai 4 asmenims Zakopanėje. Vaizdas į Tatrus, įrengta virtuvė, Wi-Fi ir nemokama automobilių stovėjimo aikštelė. Netoli Strążyska slėnio. Rezervuokite viešnagę!"
+      },
+      "7": {
+        "title": "Apartamentai 5 asmenims su balkonu ir vaizdu į Tatrus | Dolina Strążyska - Fuksijų spalvos",
+        "description": "Erdvūs 43 m² apartamentai 5 asmenims Zakopanėje. Balkonas su vaizdu į Tatrus, įrengta virtuvė ir Wi-Fi. Netoli Strążyska slėnio. Patikrinkite laisvas datas!"
+      },
+      "8": {
+        "title": "Apartamentai 4 asmenims su balkonu ir vaizdu į Tatrus | Dolina Strążyska - Geltonieji",
+        "description": "Jaukūs 36 m² apartamentai 4 asmenims Zakopanėje. Balkonas su vaizdu į Tatrus, įrengta virtuvė ir Wi-Fi. Netoli Strążyska slėnio. Patikrinkite laisvas datas!"
       }
     }
   },
@@ -205,7 +213,7 @@
     },
     "priceFrom": "Kaina nuo",
     "perNight": "/parą",
-    "directBooking": "Rezervuodami tiesiogiai mokėsite mažiau.",
+    "directSavings": "Rezervuodami tiesiogiai, sutaupysite {price} per parą.",
     "bookOnline": "Rezervuoti internetu",
     "about": "Apie apartamentus",
     "expand": "Skaityti daugiau",
@@ -399,7 +407,7 @@
     },
     "5": {
       "title": "Pilki apartamentai",
-      "size": "apie 16 m²",
+      "size": "16 m²",
       "description": "Pilki apartamentai - nedidelė, jauki erdvė, sukurta poilsiui dviese. Santūrios spalvos, švelnūs pilki atspalviai ir rami atmosfera sukuria puikias sąlygas romantiškam savaitgaliui ar ilgesnei viešnagei Zakopanėje.\n\nElegantiškas, harmoningas interjeras padeda atsipalaiduoti ir pamiršti kasdienį skubėjimą. Čia galima mėgautis ramiais rytais prie kavos puodelio, pailsėti po žygių kalnuose ir leisti vakarus tik dviese.\n\nNetoliese esantys Tatrų pėsčiųjų takai ir Zakopanės centras leidžia puikiai suderinti aktyvų poilsį su ramybe bei privatumu.\n\nPilki apartamentai idealiai tiks poroms, ieškančioms jaukios vietos bendram poilsiui ypatingoje Podhalės atmosferoje.",
       "highlight": "Studija",
       "equipment": {
@@ -461,6 +469,72 @@
           "Nemokama stebima automobilių stovėjimo aikštelė"
         ]
       }
+    },
+    "7": {
+      "title": "Fuksijų spalvos apartamentai",
+      "size": "43 m²",
+      "description": "Fuksijų spalvos apartamentai įrengti antrame aukšte. Juose vyrauja šiltas medinis interjeras su fuksijos spalvos akcentais. Rankomis drožinėti vietinio stiliaus baldai suteikia erdvei išskirtinį kalnų namų charakterį.\n\nSvetainėje yra patogi išskleidžiama sofa, ant kurios gali miegoti du žmonės, ir televizorius vakariniam poilsiui. Virtuvėlėje rasite šaldytuvą, indukcinę kaitlentę ir virdulį.\n\nAtskiras miegamasis su dvigule ir viengule lovomis leidžia gerai pailsėti po visos dienos žygių. Privačiame vonios kambaryje yra rankšluosčiai ir plaukų džiovintuvas, o iš balkono atsiveria vaizdas į kalnus.\n\nFuksijų spalvos apartamentai tiks šeimoms ir draugų grupėms, norinčioms pailsėti Zakopanėje jaukioje, tradicinėje kalniečių aplinkoje. Svečiai taip pat gali naudotis nemokamu Wi-Fi ir vaizdo kameromis stebima automobilių stovėjimo aikštele.",
+      "equipment": {
+        "living": [
+          "Išskleidžiama sofa",
+          "Foteliai",
+          "Kavos staliukas",
+          "Valgomasis stalas",
+          "Televizorius"
+        ],
+        "kitchen": [
+          "Šaldytuvas",
+          "Indukcinė kaitlentė",
+          "Elektrinis virdulys",
+          "Indai",
+          "Virtuvės reikmenys"
+        ],
+        "bathroom": [
+          "Privatus vonios kambarys su dušu",
+          "Rankšluosčiai",
+          "Plaukų džiovintuvas"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Rankomis pagaminti mediniai baldai",
+          "Balkonas",
+          "Vaizdas į kalnus",
+          "Nemokama stebima automobilių stovėjimo aikštelė"
+        ]
+      }
+    },
+    "8": {
+      "title": "Geltonieji apartamentai",
+      "size": "36 m²",
+      "description": "Geltonieji apartamentai išsiskiria elegantišku šviesaus medžio, natūralių medžiagų ir ryškių geltonų akcentų deriniu. Jaukiame interjere tradicinis Zakopanės stilius dera su šiuolaikiniu komfortu, todėl tai puiki vieta ramiam poilsiui Tatrų apsuptyje.\n\nSavito žavesio suteikia rankomis drožinėti mediniai baldai, dekoratyvinės lubų sijos ir kruopščiai parinktos Podhalės kultūros įkvėptos detalės. Geltona sofa ir subtilūs priedai suteikia interjerui šilumos, o natūralūs medžio atspalviai kuria jaukumą.\n\nDideli langai įleidžia daug natūralios šviesos. Papildomas privalumas - balkonas, kuriame galima mėgautis rytine kava ir kalnų vaizdais arba atsipūsti po dienos Tatrų takuose.\n\nGerai apgalvotas išplanavimas užtikrina patogumą tiek leidžiant laiką kartu, tiek ilsintis atskirai. Jauki svetainės zona ir valgomasis kviečia ramiems vakarams bei bendroms vakarienėms išskirtinėje aplinkoje.\n\nGeltonieji apartamentai - puikus pasirinkimas poroms ir šeimoms, ieškančioms kalniečių atmosferos, patogumo ir artumo Tatrų gamtai.",
+      "equipment": {
+        "living": [
+          "Išskleidžiama sofa",
+          "Foteliai",
+          "Kavos staliukas",
+          "Valgomasis stalas",
+          "Televizorius"
+        ],
+        "kitchen": [
+          "Šaldytuvas",
+          "Indukcinė kaitlentė",
+          "Elektrinis virdulys",
+          "Indai",
+          "Virtuvės reikmenys"
+        ],
+        "bathroom": [
+          "Privatus vonios kambarys su dušu",
+          "Rankšluosčiai",
+          "Plaukų džiovintuvas"
+        ],
+        "misc": [
+          "Wi-Fi",
+          "Rankomis pagaminti mediniai baldai",
+          "Balkonas",
+          "Vaizdas į kalnus",
+          "Nemokama stebima automobilių stovėjimo aikštelė"
+        ]
+      }
     }
   },
   "photoAlts": {
@@ -514,6 +588,22 @@
       "dvi lovos su rankšluosčiais po langu",
       "virtuvėlė po nuožulniomis lubomis",
       "dušas vonios kambaryje"
+    ],
+    "7": [
+      "valgomojo stalas su drožinėtomis kėdėmis ir fuksijų spalvos sofa",
+      "fuksijų spalvos sofa ir virtuvėlė su medine spintele",
+      "dvigulė lova su drožinėtu galvūgaliu ir rankšluosčiais",
+      "lova prie balkono durų su raudonomis užuolaidomis",
+      "serviruotas valgomojo stalas, televizorius ir raudonas fotelis",
+      "vonios kambarys su praustuvu ir tualetu",
+      "vonios kambarys su dušu ir praustuvu"
+    ],
+    "8": [
+      "svetainė su geltona sofa, foteliais ir valgomojo stalu",
+      "virtuvėlė ir valgomojo stalas su drožinėtomis kėdėmis",
+      "lova su rankšluosčiais po nuožulniomis lubomis",
+      "svetainės zona su televizoriumi ir vaizdu į miegamąjį",
+      "vonios kambarys su praustuvu ir rankšluosčių džiovintuvu"
     ]
   },
   "nearbyTrails": {

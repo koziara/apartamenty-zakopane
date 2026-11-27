@@ -7,7 +7,10 @@ import './apartments.css';
 
 const MountainIcon = () => <img src='/img/icon-mountain.png' alt='' draggable={false} loading='lazy' decoding='async' />;
 
-const maxCapacity = Math.max(...apartmentList.map(apartment => Number(apartment.capacity)));
+// Apartments with "visible": false in apartmentList.json stay hidden from the public site
+const visibleApartments = apartmentList.filter(apartment => apartment.visible !== false);
+
+const maxCapacity = Math.max(...visibleApartments.map(apartment => Number(apartment.capacity)));
 
 const Apartments = () => {
   const { t, apartment: apartmentText } = useI18n();
@@ -34,7 +37,7 @@ const Apartments = () => {
         </header>
 
         <div className='apartments-grid'>
-          {apartmentList.map((apartment, index) => {
+          {visibleApartments.map((apartment, index) => {
             const text = apartmentText(apartment.apartmentId);
             return (
             <Apartment

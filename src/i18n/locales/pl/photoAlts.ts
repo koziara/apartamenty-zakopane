@@ -51,6 +51,22 @@ const photoAlts: Record<number, string[]> = {
     'aneks kuchenny pod skosem dachu',
     'prysznic w łazience',
   ],
+  7: [
+    'stół jadalniany z rzeźbionymi krzesłami i fuksjową sofą',
+    'fuksjowa sofa i aneks kuchenny z drewnianą szafką',
+    'łóżko małżeńskie z rzeźbionym zagłówkiem i ręcznikami',
+    'łóżko przy drzwiach balkonowych z czerwonymi zasłonami',
+    'nakryty stół jadalniany, telewizor i czerwony fotel',
+    'łazienka z umywalką i toaletą',
+    'łazienka z prysznicem i umywalką',
+  ],
+  8: [
+    'salon z żółtą sofą, fotelami i stołem jadalnianym',
+    'aneks kuchenny i stół jadalniany z rzeźbionymi krzesłami',
+    'łóżko z ręcznikami pod skosem dachu',
+    'część dzienna z telewizorem i widokiem na sypialnię',
+    'łazienka z umywalką i grzejnikiem drabinkowym',
+  ],
 };
 
 export default photoAlts;
