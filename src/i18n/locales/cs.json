@@ -179,10 +179,44 @@
   "reservation": {
     "back": "Zpět na apartmány",
     "title": "Rezervujte si pobyt",
-    "intro": "Vyberte si termín a apartmán. Těšíme se na vás v Zakopaném.",
     "bookingLabel": "Rezervace apartmánu",
     "help": "Potřebujete pomoc s rezervací?",
-    "writeToUs": "Napište nám"
+    "helpText": "Zavolejte nebo napište - rádi pomůžeme.",
+    "loadErrorTitle": "Rezervační formulář se nepodařilo načíst",
+    "loadErrorText": "Obnovte stránku nebo nám zavolejte či napište na WhatsApp - ověříme dostupnost a pobyt vám zarezervujeme.",
+    "retry": "Obnovit stránku",
+    "available": {
+      "one": "{count} apartmán k dispozici",
+      "few": "{count} apartmány k dispozici",
+      "many": "{count} apartmánu k dispozici",
+      "other": "{count} apartmánů k dispozici"
+    },
+    "cheapest": "Nejlevnější",
+    "forGuests": "Pro {count} osob",
+    "multiBooking": "Rezervuji více apartmánů",
+    "sortPrefix": "Seřadit:",
+    "step": "Krok",
+    "stepOf": "z",
+    "commentsHint": "Např. plánovaný čas příjezdu, dětská postýlka…",
+    "thanks": "Děkujeme, že jste si pro pobyt v Zakopaném vybrali naše apartmány. Jsme si jisti, že si u nás pohodlně odpočinete. Podrobnosti rezervace jsme odeslali na vaši e-mailovou adresu.",
+    "thanksQuestions": "Máte dotazy?",
+    "backHome": "Zpět na hlavní stránku",
+    "checkInTime": "od 15:00",
+    "checkOutTime": "do 11:00",
+    "writeToUs": "Napište nám",
+    "onlySelected": "Zobrazuje se pouze vybraný apartmán.",
+    "showAll": "Zobrazit všechny apartmány",
+    "stayFor": "Za {nights}",
+    "perNight": "/ noc",
+    "datesLabel": "Termín pobytu",
+    "guestsLabel": "Hosté",
+    "guestsTitle": "Vyberte počet osob",
+    "nights": {
+      "one": "{count} noc",
+      "few": "{count} noci",
+      "many": "{count} noci",
+      "other": "{count} nocí"
+    }
   },
   "documents": {
     "termsTitle": "Ubytovací řád",

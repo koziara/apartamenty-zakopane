@@ -12,7 +12,7 @@ import type { Lang } from './i18n';
 declare global {
   namespace JSX {
     interface IntrinsicElements {
-      ['sohis-booking']: React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement>;
+      ['sohis-booking']: React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement> & { sort?: 'category' | 'asc' | 'desc' }, HTMLElement>;
     }
   }
 }

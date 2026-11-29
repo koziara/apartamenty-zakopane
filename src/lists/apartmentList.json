@@ -1,6 +1,7 @@
 [
   {
     "apartmentId": 1,
+    "sohisRoomId": 8,
     "photo": "/img/apartment1/apartament_1_1.webp",
     "photo2": "/img/apartment1/apartament_1_2.webp",
     "photo3": "/img/apartment1/apartament_1_3.webp",
@@ -42,6 +43,7 @@
   },
   {
     "apartmentId": 2,
+    "sohisRoomId": 21,
     "photo": "/img/apartment2/apartament_2_1.webp",
     "photo2": "/img/apartment2/apartament_2_2.webp",
     "photo3": "/img/apartment2/apartament_2_3.webp",
@@ -79,6 +81,7 @@
   },
   {
     "apartmentId": 3,
+    "sohisRoomId": 19,
     "photo": "/img/apartment3/apartament_3_1.webp",
     "photo2": "/img/apartment3/apartament_3_2.webp",
     "photo3": "/img/apartment3/apartament_3_3.webp",
@@ -120,6 +123,7 @@
   },
   {
     "apartmentId": 4,
+    "sohisRoomId": 22,
     "photo": "/img/apartment6/apartament_6_1.webp",
     "photo2": "/img/apartment6/apartament_6_2.webp",
     "photo3": "/img/apartment6/apartament_6_3.webp",
@@ -160,6 +164,7 @@
   },
   {
     "apartmentId": 5,
+    "sohisRoomId": 25,
     "photo": "/img/apartament-szary/01-telewizor.jpg",
     "photo2": "/img/apartament-szary/02-czajnik.jpg",
     "photo3": "/img/apartament-szary/03-lozko-prosto.jpg",
@@ -187,6 +192,7 @@
   },
   {
     "apartmentId": 6,
+    "sohisRoomId": 24,
     "photo": "/img/apartament-niebieski/00-salon.jpg",
     "photo2": "/img/apartament-niebieski/01-telewizor.jpg",
     "photo3": "/img/apartament-niebieski/02-sofa.jpg",
@@ -224,6 +230,7 @@
   },
   {
     "apartmentId": 7,
+    "sohisRoomId": 23,
     "visible": false,
     "photo": "/img/apartament-fuksjowy/01.webp",
     "photo2": "/img/apartament-fuksjowy/02.webp",
@@ -265,6 +272,7 @@
   },
   {
     "apartmentId": 8,
+    "sohisRoomId": 20,
     "visible": false,
     "photo": "/img/apartament-zolty/01.webp",
     "photo2": "/img/apartament-zolty/02.webp",

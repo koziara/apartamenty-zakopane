@@ -179,10 +179,42 @@
   "reservation": {
     "back": "Atgriezties pie apartamentiem",
     "title": "Rezervējiet savu uzturēšanos",
-    "intro": "Izvēlieties datumus un apartamentus. Uz tikšanos Zakopanē!",
     "bookingLabel": "Apartamentu rezervācija",
     "help": "Nepieciešama palīdzība ar rezervāciju?",
-    "writeToUs": "Rakstiet mums"
+    "helpText": "Zvaniet vai rakstiet - labprāt palīdzēsim.",
+    "loadErrorTitle": "Neizdevās ielādēt rezervācijas formu",
+    "loadErrorText": "Atsvaidziniet lapu vai zvaniet vai rakstiet mums WhatsApp - pārbaudīsim pieejamību un rezervēsim jūsu uzturēšanos.",
+    "retry": "Atsvaidzināt lapu",
+    "available": {
+      "zero": "{count} pieejamu apartamentu",
+      "one": "{count} pieejams apartaments",
+      "other": "{count} pieejami apartamenti"
+    },
+    "cheapest": "Lētākais",
+    "forGuests": "{count} personām",
+    "multiBooking": "Rezervēju vairākus apartamentus",
+    "sortPrefix": "Kārtot:",
+    "step": "Solis",
+    "stepOf": "no",
+    "commentsHint": "Piem., plānotais ierašanās laiks, bērnu gultiņa…",
+    "thanks": "Paldies, ka uzturēšanās laikam Zakopanē izvēlējāties mūsu apartamentus. Esam pārliecināti, ka jūs šeit ērti atpūtīsieties. Rezervācijas informāciju nosūtījām uz jūsu e-pasta adresi.",
+    "thanksQuestions": "Ir jautājumi?",
+    "backHome": "Atgriezties sākumlapā",
+    "checkInTime": "no 15:00",
+    "checkOutTime": "līdz 11:00",
+    "writeToUs": "Rakstiet mums",
+    "onlySelected": "Tiek rādīts tikai izvēlētais apartaments.",
+    "showAll": "Rādīt visus apartamentus",
+    "stayFor": "Par {nights}",
+    "perNight": "/ nakts",
+    "datesLabel": "Datumi",
+    "guestsLabel": "Viesi",
+    "guestsTitle": "Izvēlieties viesu skaitu",
+    "nights": {
+      "zero": "{count} nakšu",
+      "one": "{count} nakts",
+      "other": "{count} naktis"
+    }
   },
   "documents": {
     "termsTitle": "Noteikumi",

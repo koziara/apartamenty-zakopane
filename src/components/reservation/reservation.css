@@ -16,12 +16,16 @@
     padding: 32px clamp(24px, 4.5vw, 64px) 56px;
 }
 
+/* logo home on the left, "back to apartments" on the right, in one row so the booking form doesn't move down */
+.reservation-page__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.reservation-page__logo { display: block; flex: none; }
+.reservation-page__logo img { display: block; width: auto; height: 48px; }
+
 .reservation-page__back {
     display: inline-flex;
     align-items: center;
     gap: 10px;
     min-height: 44px;
-    margin-bottom: 20px;
     color: var(--reservation-ink);
     font-size: 16px;
     font-weight: 500;
@@ -31,24 +35,22 @@
 
 .reservation-page__back svg { width: 20px; height: 20px; color: var(--reservation-gold); }
 .reservation-page__back:hover { color: var(--reservation-gold); }
-.reservation-page__intro { margin-bottom: 32px; }
+.reservation-page__intro { margin-bottom: 24px; }
 .reservation-page__intro h1 {
-    margin: 0 0 16px;
+    margin: 0;
     font-family: 'Lora', serif;
-    font-size: clamp(32px, 3.5vw, 48px);
+    font-size: clamp(28px, 2.6vw, 34px);
     font-weight: 500;
-    line-height: 1.25;
+    line-height: 44px;
 }
-.reservation-page__intro p { color: var(--reservation-muted); font-size: 15px; line-height: 1.8; }
+/* from 1200px the widget is pulled up by the title row (44px + 24px) so its steps sit right of the title */
+@media (min-width: 1200px) {
+    .reservation-page__intro { position: relative; z-index: 1; width: fit-content; }
+    .reservation-page__booking { margin-top: -68px; }
+}
 
-/* Keep overflow visible: the external form owns its menus, calendars and dialogs. */
-.reservation-page__booking {
-    min-width: 0;
-    padding: clamp(12px, 2vw, 28px);
-    border: 1px solid var(--reservation-border);
-    border-radius: 24px;
-    background: #fff;
-}
+/* Keep overflow visible: the external form owns its menus, calendars and dialogs. The widget sits straight on the page background. */
+.reservation-page__booking { min-width: 0; }
 .reservation-page__widget {
     display: block;
     width: 100%;
@@ -56,28 +58,100 @@
     min-height: 420px;
     scroll-margin-top: 116px;
 }
+/* Placeholder shown until the external widget has rendered; it mirrors the widget's search bar and room cards. */
+.reservation-page__skeleton { display: grid; gap: 24px; }
+.reservation-page__skeleton + .reservation-page__widget,
+.reservation-page__error + .reservation-page__widget { min-height: 0; }
+.reservation-page__skeleton-bar,
+.reservation-page__skeleton-card {
+    border-radius: 16px;
+    background: linear-gradient(90deg, #f3eee6 0%, #faf7f2 50%, #f3eee6 100%) 0 0 / 200% 100%;
+    animation: reservation-skeleton 1.4s ease-in-out infinite;
+}
+.reservation-page__skeleton-bar { height: 82px; margin: 36px 0 28px; border: 1px solid var(--reservation-border); border-radius: 20px; }
+@media (min-width: 992px) { .reservation-page__skeleton-bar { margin-top: 60px; } }
+@media (min-width: 1200px) { .reservation-page__skeleton-bar { margin-top: 68px; } }
+.reservation-page__skeleton-card { height: 300px; border: 1px solid var(--reservation-border); }
+@keyframes reservation-skeleton { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+/* shown instead of the placeholder when the widget hasn't loaded in time */
+.reservation-page__error {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 48px 24px;
+    background: #fff;
+    border: 1px solid var(--reservation-border);
+    border-radius: 20px;
+    text-align: center;
+}
+/* 68px cancels the booking section's pull-up next to the title, 24px is the normal gap below it */
+@media (min-width: 1200px) { .reservation-page__error { margin-top: 92px; } }
+.reservation-page__error h2 { margin: 0; font-family: 'Lora', serif; font-size: 24px; font-weight: 500; }
+.reservation-page__error p { max-width: 520px; margin: 0 0 16px; color: var(--reservation-muted); font-size: 15px; line-height: 1.7; }
+.reservation-page__error .reservation-page__help-actions { justify-content: center; }
+
 .reservation-page__help {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px 24px;
-    padding-top: 24px;
-    color: var(--reservation-muted);
-    font-size: 12px;
-    line-height: 1.7;
+    justify-content: space-between;
+    gap: 16px 32px;
+    margin-top: 16px;
+    padding: 24px 28px;
+    background: #fff;
+    border: 1px solid var(--reservation-border);
+    border-radius: 16px;
 }
-.reservation-page__help a {
+/* inside the widget (above Sohis's footer) the card inherits the widget's text styles, so they are reset here */
+.reservation-page__widget > .reservation-page__help { margin: 16px 0 8px; color: var(--reservation-ink); font-family: var(--font-family); line-height: 1.5; text-align: left; }
+.reservation-page__help h2 { margin: 0 0 4px; font-family: 'Lora', serif; font-size: 20px; font-weight: 500; }
+.reservation-page__help p { margin: 0; color: var(--reservation-muted); font-size: 15px; }
+.reservation-page__help-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.reservation-page__help-actions :is(a, button) {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid var(--reservation-border);
+    border-radius: 999px;
+    background: #fff;
     color: var(--reservation-ink);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 500;
     text-decoration: none;
+    cursor: pointer;
 }
-.reservation-page__help a:last-child { text-decoration: underline; text-underline-offset: 4px; }
-.reservation-page__help a:hover { color: var(--reservation-gold); }
-.reservation-page__help svg { width: 16px; height: 16px; color: var(--reservation-gold); }
+.reservation-page__help-actions :is(a, button):hover { border-color: var(--reservation-gold); color: var(--reservation-gold); }
+.reservation-page__help-actions svg { width: 18px; height: 18px; color: var(--reservation-gold); }
 .reservation-page :is(a, button):focus-visible { outline: 2px solid var(--reservation-gold); outline-offset: 5px; }
+
+/* terms / privacy popup opened from the booking consent links */
+.reservation-page__document {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(30, 25, 20, 0.55);
+}
+.reservation-page__document-panel {
+    width: min(100%, 860px);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(30, 25, 20, 0.25);
+    outline: none;
+}
+.reservation-page__document .documentations-container { padding: 24px 32px 40px; }
+.reservation-page__document .documentations-container h1 { margin: 0 0 24px; font-family: 'Lora', serif; font-size: 28px; font-weight: 500; }
+.reservation-page__document .documentations-actions { justify-content: flex-end; }
 
 @media (max-width: 800px) {
     .reservation-page__main { padding-top: 24px; padding-bottom: 40px; }
@@ -86,19 +160,12 @@
 }
 
 @media (max-width: 600px) {
+    .reservation-page__document { padding: 12px; }
+    .reservation-page__document .documentations-container { padding: 16px 20px 32px; }
     .reservation-page__main { padding-right: 20px; padding-left: 20px; }
-    .reservation-page__intro h1 { font-size: 32px; }
-    .reservation-page__intro p { font-size: 14px; }
-    .reservation-page__booking {
-        margin-right: -20px;
-        margin-left: -20px;
-        padding: 12px 0;
-        border-right: 0;
-        border-left: 0;
-        border-radius: 0;
-    }
-    .reservation-page__help { column-gap: 20px; }
-    .reservation-page__help p { flex-basis: 100%; }
+    .reservation-page__intro h1 { font-size: 28px; }
+    .reservation-page__help { padding: 20px; }
+    .reservation-page__help-actions :is(a, button) { flex: 1 1 100%; justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {

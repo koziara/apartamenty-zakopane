@@ -179,10 +179,40 @@
   "reservation": {
     "back": "Zurück zu den Apartments",
     "title": "Buchen Sie Ihren Aufenthalt",
-    "intro": "Wählen Sie Ihre Reisedaten und Ihr Apartment. Wir freuen uns auf Sie in Zakopane.",
     "bookingLabel": "Apartmentbuchung",
     "help": "Benötigen Sie Hilfe bei der Buchung?",
-    "writeToUs": "Schreiben Sie uns"
+    "helpText": "Rufen Sie an oder schreiben Sie uns - wir helfen gern.",
+    "loadErrorTitle": "Das Buchungsformular konnte nicht geladen werden",
+    "loadErrorText": "Laden Sie die Seite neu oder rufen Sie uns an bzw. schreiben Sie uns auf WhatsApp - wir prüfen die Verfügbarkeit und buchen Ihren Aufenthalt für Sie.",
+    "retry": "Seite neu laden",
+    "available": {
+      "one": "{count} Apartment verfügbar",
+      "other": "{count} Apartments verfügbar"
+    },
+    "cheapest": "Günstigstes",
+    "forGuests": "Für {count} Personen",
+    "multiBooking": "Mehrere Apartments buchen",
+    "sortPrefix": "Sortieren:",
+    "step": "Schritt",
+    "stepOf": "von",
+    "commentsHint": "Z. B. geplante Ankunftszeit, Babybett…",
+    "thanks": "Vielen Dank, dass Sie sich für unsere Apartments in Zakopane entschieden haben. Wir sind sicher, dass Sie einen erholsamen Aufenthalt genießen werden. Die Buchungsdetails haben wir an Ihre E-Mail-Adresse gesendet.",
+    "thanksQuestions": "Haben Sie Fragen?",
+    "backHome": "Zurück zur Startseite",
+    "checkInTime": "ab 15:00",
+    "checkOutTime": "bis 11:00",
+    "writeToUs": "Schreiben Sie uns",
+    "onlySelected": "Es wird nur die gewählte Ferienwohnung angezeigt.",
+    "showAll": "Alle Ferienwohnungen anzeigen",
+    "stayFor": "Für {nights}",
+    "perNight": "/ Nacht",
+    "datesLabel": "Reisedaten",
+    "guestsLabel": "Gäste",
+    "guestsTitle": "Anzahl der Gäste wählen",
+    "nights": {
+      "one": "{count} Nacht",
+      "other": "{count} Nächte"
+    }
   },
   "documents": {
     "termsTitle": "Hausordnung",

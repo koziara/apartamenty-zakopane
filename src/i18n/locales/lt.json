@@ -179,10 +179,44 @@
   "reservation": {
     "back": "Grįžti į apartamentų sąrašą",
     "title": "Rezervuokite viešnagę",
-    "intro": "Pasirinkite datas ir apartamentus. Iki pasimatymo Zakopanėje!",
     "bookingLabel": "Apartamentų rezervacija",
     "help": "Reikia pagalbos rezervuojant?",
-    "writeToUs": "Parašykite mums"
+    "helpText": "Paskambinkite arba parašykite - mielai padėsime.",
+    "loadErrorTitle": "Nepavyko įkelti rezervacijos formos",
+    "loadErrorText": "Atnaujinkite puslapį arba paskambinkite ar parašykite mums per WhatsApp - patikrinsime užimtumą ir rezervuosime jūsų viešnagę.",
+    "retry": "Atnaujinti puslapį",
+    "available": {
+      "one": "{count} laisvas apartamentas",
+      "few": "{count} laisvi apartamentai",
+      "many": "{count} laisvo apartamento",
+      "other": "{count} laisvų apartamentų"
+    },
+    "cheapest": "Pigiausias",
+    "forGuests": "{count} asmenims",
+    "multiBooking": "Užsakau kelis apartamentus",
+    "sortPrefix": "Rikiuoti:",
+    "step": "Žingsnis",
+    "stepOf": "iš",
+    "commentsHint": "Pvz., planuojamas atvykimo laikas, kūdikio lovytė…",
+    "thanks": "Dėkojame, kad viešnagei Zakopanėje pasirinkote mūsų apartamentus. Esame tikri, kad patogiai pailsėsite. Rezervacijos informaciją išsiuntėme jūsų el. pašto adresu.",
+    "thanksQuestions": "Turite klausimų?",
+    "backHome": "Grįžti į pagrindinį puslapį",
+    "checkInTime": "nuo 15:00",
+    "checkOutTime": "iki 11:00",
+    "writeToUs": "Parašykite mums",
+    "onlySelected": "Rodomas tik pasirinktas apartamentas.",
+    "showAll": "Rodyti visus apartamentus",
+    "stayFor": "Už {nights}",
+    "perNight": "/ naktis",
+    "datesLabel": "Datos",
+    "guestsLabel": "Svečiai",
+    "guestsTitle": "Pasirinkite svečių skaičių",
+    "nights": {
+      "one": "{count} naktis",
+      "few": "{count} naktys",
+      "many": "{count} nakties",
+      "other": "{count} naktų"
+    }
   },
   "documents": {
     "termsTitle": "Taisyklės",

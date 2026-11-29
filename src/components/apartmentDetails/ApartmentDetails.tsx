@@ -14,6 +14,8 @@ import PageMeta, { SITE_URL } from '../../seo/PageMeta';
 import { apartmentJsonLd } from '../../seo/structuredData';
 import ApartmentDescription from './ApartmentDescription';
 import ApartmentEquipment from './ApartmentEquipment';
+import whenIdle from '../../elements/whenIdle';
+import { preloadBookingWidget } from '../reservation/bookingWidget';
 import 'react-image-gallery/styles/css/image-gallery.css';
 import './apartmentDetails.css';
 import './apartmentOverview.css';
@@ -41,6 +43,8 @@ const ApartmentDetails = () => {
     apartment.photo, apartment.photo2, apartment.photo3, apartment.photo4,
     apartment.photo5, apartment.photo6, apartment.photo7,
   ].filter((photo): photo is string => typeof photo === 'string' && photo.length > 0) : [];
+
+  useEffect(() => whenIdle(preloadBookingWidget), []);
 
   useEffect(() => {
     const gallery = galleryRef.current;

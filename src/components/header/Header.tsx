@@ -11,7 +11,7 @@ import "./header.css"
 const loadModal = () => import('./DateRangeModal');
 const DateRangeModal = lazy(loadModal);
 
-const toIso = (d: Date) => {
+export const toIso = (d: Date) => {
   const pad = (n: number) => String(n).padStart(2, '0');
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 }

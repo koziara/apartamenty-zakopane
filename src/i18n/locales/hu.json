@@ -179,10 +179,39 @@
   "reservation": {
     "back": "Vissza az apartmanokhoz",
     "title": "Foglalja le szállását",
-    "intro": "Válasszon időpontot és apartmant. Várjuk Zakopanéban!",
     "bookingLabel": "Apartmanfoglalás",
     "help": "Segítségre van szüksége a foglaláshoz?",
-    "writeToUs": "Írjon nekünk"
+    "helpText": "Hívjon vagy írjon nekünk - szívesen segítünk.",
+    "loadErrorTitle": "Nem sikerült betölteni a foglalási űrlapot",
+    "loadErrorText": "Frissítse az oldalt, vagy hívjon minket, illetve írjon WhatsAppon - ellenőrizzük a szabad helyeket, és lefoglaljuk Önnek a szállást.",
+    "retry": "Oldal frissítése",
+    "available": {
+      "other": "{count} elérhető apartman"
+    },
+    "cheapest": "Legolcsóbb",
+    "forGuests": "{count} fő részére",
+    "multiBooking": "Több apartmant foglalok",
+    "sortPrefix": "Rendezés:",
+    "step": "Lépés",
+    "stepOf": "/",
+    "commentsHint": "Pl. tervezett érkezési idő, babaágy…",
+    "thanks": "Köszönjük, hogy zakopanei tartózkodásához apartmanjainkat választotta. Biztosak vagyunk benne, hogy kényelmesen kipihenheti magát. A foglalás részleteit elküldtük e-mail-címére.",
+    "thanksQuestions": "Kérdése van?",
+    "backHome": "Vissza a főoldalra",
+    "checkInTime": "15:00-tól",
+    "checkOutTime": "11:00-ig",
+    "writeToUs": "Írjon nekünk",
+    "onlySelected": "Csak a kiválasztott apartman látható.",
+    "showAll": "Összes apartman megjelenítése",
+    "stayFor": "{nights} összesen",
+    "perNight": "/ éj",
+    "datesLabel": "Időpont",
+    "guestsLabel": "Vendégek",
+    "guestsTitle": "Válassza ki a vendégek számát",
+    "nights": {
+      "one": "{count} éjszaka",
+      "other": "{count} éjszaka"
+    }
   },
   "documents": {
     "termsTitle": "Házirend",
