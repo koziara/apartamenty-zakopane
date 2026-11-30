@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { FiArrowLeft, FiMail, FiPhone, FiRefreshCw } from 'react-icons/fi';
-import { FaWhatsapp } from 'react-icons/fa';
-import { ScrollToTop } from '../../elements';
+import { FiArrowLeft, FiCheck, FiMail, FiPhone, FiRefreshCw } from 'react-icons/fi';
+import { FaStar, FaWhatsapp } from 'react-icons/fa';
+import reviewsData from '../../lists/reviews.json';import { ScrollToTop } from '../../elements';
 import PageMeta from '../../seo/PageMeta';
 import { useI18n, LangLink } from '../../i18n';
 import Footer from '../footer/Footer';
@@ -36,12 +36,44 @@ const setVar = (el: HTMLElement | null | undefined, name: string, value: string 
   if (value === null) el.style.removeProperty(name); else el.style.setProperty(name, css);
 };
 
+// "540,50 zł" / "1 081 zł", the price format used across the booking
+const formatMoney = ({ t, intl }: I18n, value: number) => t('common.price', {
+  price: value.toLocaleString(intl, { ...ALWAYS_GROUP, minimumFractionDigits: Number.isInteger(value) ? 0 : 2, maximumFractionDigits: 2 }),
+});
+
+// stops "e-mailem" breaking at its hyphen and "+48 607 601 471" breaking between its groups
+const keepTogether = (text: string) => text.replace(/e-mail/gi, m => m.replace('-', '‑')).replace(/\+\d+(?: \d+)+/g, m => m.replace(/ /g, ' '));
+
+// Sohis's room name without its internal number and rate name: "Apartament Niebieski (8) - Nocleg" -> "Apartament Niebieski"
+const roomName = (title: string) => title.replace(/\s*\(\d+\).*$/s, '').trim();
+
+// changes an element's own text by editing Sohis's text node in place, so Sohis can still update it later
+const setText = (el: Element | null | undefined, text: string) => {
+  const nodes = Array.from(el?.childNodes ?? []).filter((node): node is Text => node.nodeType === Node.TEXT_NODE && !!node.nodeValue?.trim());
+  if (!nodes.length || (nodes.length === 1 && nodes[0].nodeValue === text)) return;
+  nodes[0].nodeValue = text;
+  nodes.slice(1).forEach(node => { node.nodeValue = ''; });
+};
+
+// redraws a step 2 amount ("650.00 PLN") in the site's format and returns it; the raw value is kept in data-amount
+const amountIn = (el: HTMLElement | null | undefined, i18n: I18n) => {
+  if (!el) return 0;
+  if (el.textContent !== el.dataset.shown) el.dataset.amount = String(Number(el.textContent?.replace(/[^\d.]/g, '')) || 0);
+  const amount = Number(el.dataset.amount);
+  const shown = formatMoney(i18n, amount);
+  setText(el, shown);
+  el.dataset.shown = el.textContent ?? '';
+  return amount;
+};
+
+// step 1 prices by room name, so step 2 can say how much the discount saved
+const stepOnePrices = new Map<string, { total: number; original: number }>();
+
 // redraws each room card's price as "badge + old price / price / Za 2 noce · 540,50 zł / noc";
 // the values go into CSS variables because the widget theme shows them with pseudo-elements
-const decoratePrices = (root: ShadowRoot, { t, tp, intl }: I18n) => {
-  const money = (value: number) => t('common.price', {
-    price: value.toLocaleString(intl, { ...ALWAYS_GROUP, minimumFractionDigits: Number.isInteger(value) ? 0 : 2, maximumFractionDigits: 2 }),
-  });
+const decoratePrices = (root: ShadowRoot, i18n: I18n) => {
+  const { t, tp } = i18n;
+  const money = (value: number) => formatMoney(i18n, value);
   root.querySelectorAll<HTMLElement>('.card-room .card-price').forEach(price => {
     const nights = Number(price.closest('.card-room')?.querySelector('.card-nights')?.textContent?.match(/\d+/g)?.pop());
     const total = numberIn(Array.from(price.childNodes).filter(n => n.nodeType === Node.TEXT_NODE).map(n => n.textContent).join(''));
@@ -63,6 +95,8 @@ const decoratePrices = (root: ShadowRoot, { t, tp, intl }: I18n) => {
     Object.entries(vars).forEach(([name, value]) => setVar(price, name, value));
     price.dataset.total = String(total);
     price.dataset.redrawn = 'true';
+    const name = roomName(price.closest('.card-room')?.querySelector('.card-title')?.textContent ?? '');
+    if (name) stepOnePrices.set(name, { total, original: Math.max(original, total) });
   });
 };
 
@@ -75,6 +109,15 @@ const decorateCards = (root: ShadowRoot, { t, tp }: I18n) => {
   cards.forEach((card, i) => {
     const onlyCheapest = Number.isFinite(cheapest) && totals.filter(total => total === cheapest).length === 1;
     setVar(card, '--cheapest', cards.length > 1 && onlyCheapest && totals[i] === cheapest ? t('reservation.cheapest') : null);
+    const title = card.querySelector('span.card-title');
+    setText(title, roomName(title?.textContent ?? ''));
+  });
+  // Sohis writes the area as "36m2", in the cards and in the room popup
+  root.querySelectorAll('.card-room, .modal').forEach(el => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (/\dm2\b/.test(node.textContent ?? '')) node.textContent = node.textContent!.replace(/(\d)m2\b/g, '$1 m²');
+    }
   });
 };
 
@@ -89,15 +132,29 @@ const decorateDates = (root: ShadowRoot, { intl }: I18n) => {
   if (text) span.dataset.shortDates = 'true'; else delete span.dataset.shortDates;
 };
 
-// step 2: the summary names what is booked ("Apartament Turkusowy · 4 gru - 6 gru · 2 noce"), hides breakdown rows that only repeat the total or are 0.00, and hints what to write in the notes
-const decorateCart = (root: ShadowRoot, { t, tp, intl }: I18n) => {
+// step 2: the summary names what is booked ("Apartament Turkusowy · 4 gru - 6 gru · 2 noce"), hides breakdown rows that only repeat the total or are 0.00, and hints what to write in the notes;
+// it also swaps Sohis's shop and hotel wording for the site's, shows amounts as "650 zł" and repeats the step 1 discount under the total
+const decorateCart = (root: ShadowRoot, i18n: I18n) => {
+  const { t, tp, intl } = i18n;
   const toDate = (text?: string | null) => {
     const [, day, month, year] = text?.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/) ?? [];
     return day ? new Date(Number(year), Number(month) - 1, Number(day)) : null;
   };
   const short = (date: Date) => date.toLocaleDateString(intl, { day: 'numeric', month: 'short' });
-  const lines = Array.from(root.querySelectorAll('.card-cart .col-12 > .card')).map(item => {
-    const name = item.querySelector('.card-title')?.textContent?.trim() ?? '';
+  const items = Array.from(root.querySelectorAll('.card-cart .col-12 > .card'));
+  setText(root.querySelector('.card-cart:has(.col-12 > .card) > .card-header h6'), tp('reservation.cartTitle', items.length || 1));
+  setText(root.querySelector('.parking-item p.small'), t('reservation.infoParking'));
+  setText(root.querySelector('.animals-item p.small'), t('reservation.infoPets'));
+  items.forEach(item => amountIn(item.querySelector<HTMLElement>('.card-body p.fw-bold'), i18n));
+  root.querySelectorAll<HTMLElement>('.cart-sidebar td.text-end').forEach(cell => amountIn(cell, i18n));
+  const names = items.map(item => {
+    const title = item.querySelector('.card-title');
+    const name = roomName(title?.textContent ?? '');
+    setText(title, name);
+    return name;
+  });
+  const lines = items.map((item, i) => {
+    const name = names[i];
     const from = toDate(item.querySelector('p:has(> ion-icon[name="enter-outline"])')?.textContent);
     const to = toDate(item.querySelector('p:has(> ion-icon[name="exit-outline"])')?.textContent);
     if (!from || !to) return name;
@@ -111,12 +168,41 @@ const decorateCart = (root: ShadowRoot, { t, tp, intl }: I18n) => {
   }
   // the theme hides Sohis's item table only while this line replaces it
   if (summary) { if (booked) summary.dataset.booked = 'true'; else delete summary.dataset.booked; }
-  const total = numberIn(root.querySelector('.cart-sidebar p.h5.fw-bold')?.textContent);
+  const totalEl = root.querySelector<HTMLElement>('.cart-sidebar p.h5.fw-bold');
+  const total = amountIn(totalEl, i18n);
   root.querySelectorAll<HTMLTableRowElement>('.cart-sidebar table.small tr').forEach(row => {
-    const value = numberIn(row.lastElementChild?.textContent);
+    const value = Number((row.lastElementChild as HTMLElement | null)?.dataset.amount ?? 0);
     const hide = total > 0 && (value === 0 || value === total);
     if (hide !== (row.dataset.hide === 'true')) row.dataset.hide = String(hide);
   });
+  // only when step 1 priced every booked room and its prices add up to this total, so the saving shown is exact
+  const before = names.map(name => stepOnePrices.get(name));
+  const known = before.length > 0 && before.every(Boolean) && Math.abs(before.reduce((sum, p) => sum + p!.total, 0) - total) < 0.01;
+  const saved = known ? before.reduce((sum, p) => sum + p!.original - p!.total, 0) : 0;
+  setVar(totalEl?.parentElement, '--saved', saved > 0 ? t('reservation.discountIncluded', { amount: formatMoney(i18n, saved) }) : null);
+  // payment methods: Sohis shows the panel's Polish texts in every language, so the page writes its own (matched by content, so a new order can't swap them)
+  root.querySelectorAll<HTMLElement>('.payment-method-card').forEach(card => {
+    if (!card.dataset.method) card.dataset.method = /miejsc/i.test(card.textContent ?? '') ? 'spot' : /przelew|blik/i.test(card.textContent ?? '') ? 'transfer' : 'other';
+    const texts = { transfer: ['payTransferTitle', 'payTransferText'], spot: ['paySpotTitle', 'paySpotText'] } as const;
+    const keys = texts[card.dataset.method as keyof typeof texts];
+    if (!keys) return;
+    setText(card.querySelector('.d-flex.flex-column > div:first-child > b'), t(`reservation.${keys[0]}`));
+    setText(card.querySelector('.d-flex.flex-column > div:nth-child(2)'), keepTogether(t(`reservation.${keys[1]}`)));
+  });
+  // the book button says what it does, and a box under "Dodaj kolejną rezerwację" that nothing is charged yet
+  const book = root.querySelector<HTMLElement>('.cart-sidebar .btn-action');
+  setText(book?.querySelector('.btn-text'), t('reservation.confirmBooking'));
+  const anchor = book?.parentElement?.querySelector<HTMLElement>('.btn-action ~ .btn-secondary') ?? book;
+  if (anchor && !anchor.nextElementSibling?.classList.contains('site-pay-note')) {
+    root.querySelector('.site-pay-note')?.remove();
+    const box = document.createElement('div');
+    box.className = 'site-pay-note';
+    box.append(document.createElement('strong'), document.createElement('span'));
+    anchor.after(box);
+  }
+  const [title, text] = Array.from(anchor?.nextElementSibling?.children ?? []);
+  if (title && title.textContent !== t('reservation.payLaterTitle')) title.textContent = t('reservation.payLaterTitle');
+  if (text && text.textContent !== keepTogether(t('reservation.payLaterNote'))) text.textContent = keepTogether(t('reservation.payLaterNote'));
   const notes = root.querySelector<HTMLTextAreaElement>('#inputComments');
   const hint = t('reservation.commentsHint');
   if (notes && notes.placeholder !== hint) notes.placeholder = hint;
@@ -228,13 +314,14 @@ const WIDGET_TIMEOUT_MS = 12000;
 
 const Reservation = () => {
   const i18n = useI18n();
-  const { t, lang } = i18n;
+  const { t, tp, lang } = i18n;
   const text = useRef(i18n);
   text.current = i18n;
   const widgetRef = useRef<HTMLElement>(null);
   const [widgetReady, setWidgetReady] = useState(false);
   const [widgetFailed, setWidgetFailed] = useState(false);
   const [step, setStep] = useState(1);
+  const steps = [t('reservation.stepDates'), t('reservation.stepStay'), t('reservation.stepConfirm')];
   const [openDocument, setOpenDocument] = useState<'terms' | 'privacy' | 'none'>('none');
   const documentPanel = useRef<HTMLDivElement>(null);
   const [searchParams, setSearchParams] = useSearchParams();
@@ -380,6 +467,16 @@ const Reservation = () => {
         <LangLink className="reservation-page__logo" to="/">
           <img src="/img/logo-dark.svg" alt={t('brand.name')} width={2139} height={973} />
         </LangLink>
+        {/* follows the widget's own (hidden) steps; on phones only the current one shows, as "Krok 1 z 3 · …" */}
+        <ol className="reservation-page__steps">
+          {steps.map((label, i) => (
+            <li key={label} className={i + 1 < step ? 'is-done' : i + 1 === step ? 'is-current' : undefined} aria-current={i + 1 === step ? 'step' : undefined}>
+              <span className="reservation-page__step-dot" aria-hidden="true">{i + 1 < step ? <FiCheck /> : i + 1}</span>
+              <span className="reservation-page__step-count">{t('reservation.step')} {i + 1} {t('reservation.stepOf')} {steps.length} · </span>
+              {label}
+            </li>
+          ))}
+        </ol>
         {step === 1 && (
           <LangLink className="reservation-page__back" to="/" state={{ scrollTo: 'apartments' }}>
             <FiArrowLeft aria-hidden="true" /> {t('reservation.back')}
@@ -388,6 +485,15 @@ const Reservation = () => {
       </div>
       <header className="reservation-page__intro">
         <h1>{t('reservation.title')}</h1>
+        <div className="reservation-page__rating">
+          {reviewsData.scores.map(({ source, logo, value, max, count, url }) => (
+            <a key={source} href={url} target="_blank" rel="noopener noreferrer">
+              <img src={logo} alt={source} height={16} />
+              <FaStar aria-hidden="true" />
+              <span><strong>{value.toLocaleString(i18n.intl, { minimumFractionDigits: 1 })}</strong>/{max} · {tp('reviews.count', count)}</span>
+            </a>
+          ))}
+        </div>
       </header>
       <section className="reservation-page__booking" aria-label={t('reservation.bookingLabel')} aria-busy={!widgetReady}>
         {!widgetReady && widgetFailed && (
@@ -415,8 +521,6 @@ const Reservation = () => {
             '--guests-label': JSON.stringify(t('reservation.guestsLabel')),
             '--multi-label': JSON.stringify(t('reservation.multiBooking')),
             '--sort-prefix': JSON.stringify(t('reservation.sortPrefix')),
-            '--step-label': JSON.stringify(t('reservation.step')),
-            '--step-of': JSON.stringify(t('reservation.stepOf')),
             '--checkin-time': JSON.stringify(` · ${t('reservation.checkInTime')}`),
             '--checkout-time': JSON.stringify(` · ${t('reservation.checkOutTime')}`),
           } as CSSProperties}>{helpInWidget && help}</sohis-booking>}

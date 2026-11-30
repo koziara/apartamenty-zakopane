@@ -92,56 +92,25 @@ a.btn-secondary { white-space: nowrap; }
 .rdrDayDisabled .rdrDayNumber span, .rdrDayPassive .rdrDayNumber span { color: #d3cabd; }
 .rdrDayToday .rdrDayNumber span:after { background: #9a6d35 !important; }
 
-/* steps: lifted above the search bar; from 1200px they sit right of the page title (the page pulls the widget up by the title's height) */
+/* steps: the page draws its own in the header bar and only reads these to know the current step */
 .container.py-5 { padding-top: 28px !important; }
 div:has(> #sohis-booking-header) .container { max-width: none; }
-div:has(> #sohis-booking-header):has(.form-stepper) { position: relative; padding-top: 36px; }
-div:has(> #sohis-booking-header) > .container.py-5 { position: static !important; }
-.container.py-5 > div:has(> .form-stepper) { position: absolute; top: 0; left: 0; right: 0; }
-ul.form-stepper { max-width: 820px; margin: 0 auto !important; padding-top: 0 !important; }
-@media (min-width: 992px) { div:has(> #sohis-booking-header):has(.form-stepper) { padding-top: 60px; } }
-@media (min-width: 1200px) {
-  div:has(> #sohis-booking-header) { position: relative; padding-top: 68px !important; }
-  .container.py-5 > div:has(> .form-stepper) { left: auto; display: flex !important; align-items: center; justify-content: flex-end; width: calc(100% - 480px); height: 44px; }
-  ul.form-stepper { width: 100%; max-width: 760px; margin: 0 !important; }
-}
-/* phones: Sohis hides the steps, so show the current one as "Krok 1 z 3 · Wybierz termin i pokój" */
-@media (max-width: 991px) {
-  .container.py-5 > div:has(> .form-stepper) { display: block !important; }
-  ul.form-stepper { display: block; }
-  .form-stepper:has(.form-stepper-active) li { display: none !important; }
-  .form-stepper li.form-stepper-active:not(:has(+ li.form-stepper-active)) { display: block !important; text-align: left !important; }
-  .form-stepper li:after, .form-stepper .form-stepper-circle { display: none !important; }
-  .form-stepper .label { font-size: 13px !important; color: #332d25 !important; }
-  .form-stepper li .label::before { color: #9b9184; font-weight: 500; }
-  .form-stepper li:nth-child(1) .label::before { content: var(--step-label) " 1 " var(--step-of) " 3 · "; }
-  .form-stepper li:nth-child(2) .label::before { content: var(--step-label) " 2 " var(--step-of) " 3 · "; }
-  .form-stepper li:nth-child(3) .label::before { content: var(--step-label) " 3 " var(--step-of) " 3 · "; }
-}
-.form-stepper-horizontal li { align-items: center !important; }
-.form-stepper-horizontal li a { display: flex; align-items: center; gap: 10px; margin: 0 !important; }
-.form-stepper-horizontal li:after { background-color: #e4dace; }
-.form-stepper-horizontal li.form-stepper-completed:after { background-color: #9a6d35; }
-.form-stepper-horizontal li:not(:last-child):after { top: 0; height: 2px; margin: 0 16px; border-radius: 2px; }
-ul.form-stepper li a .form-stepper-circle { flex: none; width: 28px; height: 28px; font-size: 13px; font-weight: 600; }
-.form-stepper .form-stepper-active .form-stepper-circle { background-color: #332d25 !important; box-shadow: 0 0 0 4px #efe7dc; }
-.form-stepper .form-stepper-unfinished .form-stepper-circle { border-color: #d9cfc2; background-color: #fff; color: #9b9184 !important; }
-.form-stepper .form-stepper-completed .form-stepper-circle, .form-stepper .form-stepper-completed .form-stepper-circle:hover { background-color: #9a6d35 !important; }
-.form-stepper .label { margin: 0 !important; font-size: 14px; font-weight: 500; white-space: nowrap; color: #9b9184 !important; }
-.form-stepper .form-stepper-active .label { color: #332d25 !important; font-weight: 600; }
-.form-stepper .form-stepper-completed .label { color: #9a6d35 !important; }
+.container.py-5 > div:has(> .form-stepper) { display: none !important; }
 
 /* sort and multi-reservation toolbar */
-#sorting-options-dropdown-component, .btn:has(.form-switch) { min-height: 46px; padding: 0 20px !important; font-size: 15px; background-color: #fff !important; border: 1px solid #cfc3b3 !important; border-radius: 999px; box-shadow: 0 2px 10px rgba(51, 45, 37, 0.08); color: #332d25 !important; font-weight: 600; }
-#sorting-options-dropdown-component:hover, #sorting-options-dropdown-component.show, .btn:has(.form-switch):hover { background-color: #faf6f0 !important; border-color: #9a6d35 !important; }
+#sorting-options-dropdown-component { min-height: 46px; padding: 0 20px !important; font-size: 15px; background-color: #fff !important; border: 1px solid #cfc3b3 !important; border-radius: 999px; box-shadow: 0 2px 10px rgba(51, 45, 37, 0.08); color: #332d25 !important; font-weight: 600; }
+#sorting-options-dropdown-component:hover, #sorting-options-dropdown-component.show { background-color: #faf6f0 !important; border-color: #9a6d35 !important; }
 #sorting-options-dropdown-component ion-icon { margin-left: 0 !important; font-size: 18px; color: #9a6d35; }
-.btn:has(.form-switch) .form-check-label, .btn:has(.form-switch) .btn-text { color: #332d25; }
+/* few guests book several apartments, so this is a quiet text switch rather than a pill like the sort */
+.btn:has(.form-switch) { min-height: 46px; padding: 0 4px !important; background-color: transparent !important; border: 0 !important; box-shadow: none; }
+.btn:has(.form-switch):hover .btn-text::before { color: #332d25; }
+.btn:has(.form-switch) .form-check-label, .btn:has(.form-switch) .btn-text { color: #756c60; }
 .btn:has(.form-switch) .form-switch { display: flex; align-items: center; gap: 8px; padding-left: 0; }
-.btn:has(.form-switch) .form-check-input { flex: none; float: none; width: 40px; height: 22px; margin: 0; cursor: pointer; }
+.btn:has(.form-switch) .form-check-input { flex: none; float: none; width: 34px; height: 19px; margin: 0; cursor: pointer; }
 .btn:has(.form-switch) .form-check-input:not(:checked) { background-color: #d9cfc2; border-color: #d9cfc2; background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e"); }
 .btn:has(.form-switch) .form-check-label { line-height: 1.2; text-align: left; }
 .btn:has(.form-switch) .form-check-label .btn-text { font-size: 0; }
-.btn:has(.form-switch) .form-check-label .btn-text::before { content: var(--multi-label, none); font-size: 15px; }
+.btn:has(.form-switch) .form-check-label .btn-text::before { content: var(--multi-label, none); font-size: 14px; font-weight: 500; }
 #sorting-options-dropdown-component .btn-text { font-size: 15px; }
 #sorting-options-dropdown-component .btn-text::before { content: var(--sort-prefix, "") " "; color: #5f574d; font-weight: 400; }
 .form-check-input { border-color: #cfc3b3; }
@@ -161,7 +130,6 @@ ul.form-stepper li a .form-stepper-circle { flex: none; width: 28px; height: 28p
 .text-center.mt-5:has(.card-room) { margin-top: 24px !important; }
 .text-center.mt-5:has(.card-room)::before { content: var(--results, none); display: block; margin: 0 0 16px; text-align: left; font-size: 15px; font-weight: 500; color: #5f574d; }
 .card-room > .row > .position-relative::before { content: var(--cheapest, none); position: absolute; top: 14px; left: 14px; z-index: 2; padding: 5px 12px; border-radius: 999px; background: #332d25; color: #fff9ef; font-size: 13px; font-weight: 600; }
-
 .card-room .card-body { padding: 28px 28px 0; }
 .card-room .card-footer { margin: 20px 28px 0; padding: 20px 0 24px !important; border-top: 1px solid #efe7dc !important; }
 
@@ -254,14 +222,12 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 
 @media (max-width: 767px) {
   .container.py-5 { padding-top: 20px !important; }
-  .form-stepper .label { font-size: 12px; }
   .row:has(> .col-md-6 #sorting-options-dropdown-component) { display: grid; grid-template-columns: auto 1fr; gap: 8px; margin: 0; }
   .row:has(> .col-md-6 #sorting-options-dropdown-component) > [class*="col"] { width: auto; padding: 0; }
   .row:has(> .col-md-6 #sorting-options-dropdown-component) :is(.dropdown, .float-md-end) { width: 100%; }
-  .btn:has(.form-switch) .form-check-label .btn-text::before { font-size: 14px; }
   #sorting-options-dropdown-component .btn-text { font-size: 14px; }
   #sorting-options-dropdown-component, .btn:has(.form-switch) { width: 100%; min-width: 0 !important; min-height: 46px; padding: 0 12px !important; font-size: 14px; }
-  .btn:has(.form-switch) .form-switch { justify-content: center; }
+  .btn:has(.form-switch) .form-switch { justify-content: flex-end; }
   .card-room .card-body { padding: 20px 20px 0; }
   .card-room .card-footer { margin: 16px 20px 0; padding: 16px 0 20px !important; }
   .card-title { font-size: 21px; }
@@ -269,13 +235,6 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
   .card-footer .d-lg-flex { display: flex; flex-direction: column-reverse; align-items: stretch; }
   .card-footer .d-lg-flex .btn { width: 100%; }
 }
-
-/* steps 2-3: finished steps turn gold with a tick */
-.form-stepper li.form-stepper-active:has(+ li.form-stepper-active) .form-stepper-circle { background-color: #9a6d35 !important; box-shadow: none; }
-.form-stepper li.form-stepper-active:has(+ li.form-stepper-active) .form-stepper-circle span { display: none; }
-.form-stepper li.form-stepper-active:has(+ li.form-stepper-active) .form-stepper-circle::before { content: "✓"; color: #fff; font-size: 14px; }
-.form-stepper li.form-stepper-active:has(+ li.form-stepper-active) .label { color: #9a6d35 !important; font-weight: 500; }
-.form-stepper li.form-stepper-active:has(+ li.form-stepper-active):after { background-color: #9a6d35 !important; }
 
 /* steps 2-3: Sohis's "Powrót do oferty" button becomes the page's arrow link (the page hides its own) */
 #sohis-booking-header > .container:not(:has(.dropdown)) .col-md-8 > .btn-secondary { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin: 0; padding: 0 !important; background: transparent !important; border: 0 !important; color: #332d25 !important; font-size: 16px; font-weight: 500; }
@@ -319,11 +278,18 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 .cart-sidebar p.small:has(+ p.h5) { margin: 0; font-size: 15px; font-weight: 600; color: #332d25; }
 .cart-sidebar p.h5.fw-bold { margin: 0; font-size: 26px; color: #332d25; }
 .cart-sidebar .d-flex:has(> p.h5) { align-items: baseline !important; }
+/* "w tym rabat 64 zł" under the total, when the step 1 price had a discount */
+.cart-sidebar .d-flex:has(> p.h5)::after { content: var(--saved, none); flex-basis: 100%; margin-top: 4px; text-align: end; font-size: 13px; font-weight: 600; color: #3f7a4a; }
 .cart-sidebar small[style*="0.75em"] { color: #9b9184 !important; }
 .btn-action { min-height: 52px; font-size: 17px; }
 .btn-action ion-icon[name="cash"] { display: none; }
 .btn-action .btn-text { display: inline-block; margin: 0 !important; text-transform: lowercase; }
 .btn-action .btn-text::first-letter { text-transform: uppercase; }
+/* the page writes this label already cased ("Potwierdzam rezerwację"), with "Teraz nic nie płacisz…" under it */
+.cart-sidebar .btn-action .btn-text { text-transform: none; }
+.site-pay-note { display: grid; grid-template-columns: 24px 1fr; column-gap: 10px; margin-top: 14px; padding: 12px 14px; border: 1px solid #dde7d8; border-radius: 12px; background: #f3f7f0; font-size: 13px; line-height: 1.5; color: #5f574d; }
+.site-pay-note::before { content: "✓"; grid-row: span 2; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #3f7a4a; color: #fff; font-size: 13px; font-weight: 700; }
+.site-pay-note strong { font-size: 14px; font-weight: 600; color: #2f5d38; }
 
 /* step 2: the map and Sohis's own help box are hidden (the page has a help card) */
 .row:has(> .col-lg-6 > iframe) > .col-lg-6:has(> iframe) { display: none; }
