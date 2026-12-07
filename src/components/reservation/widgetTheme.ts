@@ -260,12 +260,22 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 .form-check:has(> [id^="consent-"]) { display: flex; align-items: flex-start; gap: 12px; margin: 0; padding-left: 0; }
 .form-check > [id^="consent-"] { flex: none; float: none; width: 22px; height: 22px; margin: 0; border-width: 2px; cursor: pointer; }
 .form-check:has(> [id^="consent-"]) .form-check-label { line-height: 1.5; cursor: pointer; }
+/* step 2 validation: only mistakes are marked (no green on filled or optional fields), and the consent message sits under its text */
+.was-validated .form-control:valid { border-color: #e4dace !important; background-image: none !important; padding-right: 12px; }
+.was-validated .form-control:valid:focus { border-color: #9a6d35 !important; box-shadow: 0 0 0 3px rgba(154, 109, 53, 0.15) !important; }
+.was-validated .form-check-input:valid:not(:checked) { border-color: #cfc3b3 !important; }
+.was-validated .form-check-input:valid ~ .form-check-label { color: inherit !important; }
+.invalid-feedback { font-size: 13px; }
+.form-check:has(> [id^="consent-"]) { flex-wrap: wrap; }
+.form-check:has(> [id^="consent-"]) > .invalid-feedback { flex-basis: 100%; margin: -4px 0 0 34px; }
+.was-validated .form-check:has(> [id^="consent-"]) .form-check-input:invalid ~ .form-check-label { color: #332d25 !important; }
 .input-group > div.rounded-start:has(.fi) { background-color: #faf6f0 !important; border: 1px solid #e4dace !important; border-right: 0 !important; }
 .input-group > input[name="phonePrefix"] { flex: 0 0 72px; background-color: #faf6f0; border-color: #e4dace; color: #332d25; }
 .input-group > input[name="phone"] { text-align: left !important; }
 
 /* step 2: payment methods as full-width choice rows with a radio circle */
 .row:has(> .col-md-4 > .payment-method-card) > .col-md-4 { flex: 0 0 100%; width: 100%; max-width: 100%; }
+.row:has(> .col-md-4 > .payment-method-card) > .col-md-4[hidden] { display: none; }
 .payment-method-card { position: relative; text-align: left !important; }
 .payment-method-card::before { content: ""; position: absolute; top: 50%; left: 20px; width: 22px; height: 22px; margin-top: -11px; border: 2px solid #cfc3b3; border-radius: 50%; background: #fff; }
 .payment-method-card.selected::before { border: 7px solid #9a6d35; }
@@ -333,6 +343,8 @@ form .float-md-end:has(> .btn-outline-secondary) > .btn { min-width: 72px; margi
 form .float-md-end:has(> .btn-outline-secondary) > .btn-secondary { background-color: #fff !important; color: #332d25 !important; box-shadow: 0 2px 6px rgba(51, 45, 37, 0.12); }
 form .float-md-end:has(> .btn-outline-secondary) > .btn-outline-secondary { background-color: transparent !important; color: #756c60 !important; }
 .form-control::placeholder { color: #a99d8f; }
+/* step 2: the "* Pole obowiązkowe" footer is dropped, the red asterisks speak for themselves */
+.card-footer:has(> small:only-child > span[style*="red"] + span.text-muted:last-child) { display: none; }
 
 /* phones: the booked apartment is one flat block instead of a card inside a card */
 @media (max-width: 767px) {

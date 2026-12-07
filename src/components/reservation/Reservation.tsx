@@ -189,6 +189,17 @@ const decorateCart = (root: ShadowRoot, i18n: I18n) => {
     setText(card.querySelector('.d-flex.flex-column > div:first-child > b'), t(`reservation.${keys[0]}`));
     setText(card.querySelector('.d-flex.flex-column > div:nth-child(2)'), keepTogether(t(`reservation.${keys[1]}`)));
   });
+  // with an invoice ("Tak") the only method is transfer, without one it is payment on arrival; the other card is hidden and the shown one selected
+  const invoice = !!root.querySelector('form .float-md-end:has(> .btn-outline-secondary) > .btn-secondary:last-child');
+  const spotCard = root.querySelector<HTMLElement>('.payment-method-card[data-method="spot"]');
+  const transferCard = root.querySelector<HTMLElement>('.payment-method-card[data-method="transfer"]');
+  if (spotCard && transferCard) {
+    const [shown, other] = invoice ? [transferCard, spotCard] : [spotCard, transferCard];
+    const [shownCol, otherCol] = [shown, other].map(card => card.closest<HTMLElement>('.col-md-4'));
+    if (shownCol?.hidden) shownCol.hidden = false;
+    if (otherCol && !otherCol.hidden) otherCol.hidden = true;
+    if (!shown.classList.contains('selected')) shown.click();
+  }
   // the book button says what it does, and a box under "Dodaj kolejną rezerwację" that nothing is charged yet
   const book = root.querySelector<HTMLElement>('.cart-sidebar .btn-action');
   setText(book?.querySelector('.btn-text'), t('reservation.confirmBooking'));
@@ -203,6 +214,14 @@ const decorateCart = (root: ShadowRoot, i18n: I18n) => {
   const [title, text] = Array.from(anchor?.nextElementSibling?.children ?? []);
   if (title && title.textContent !== t('reservation.payLaterTitle')) title.textContent = t('reservation.payLaterTitle');
   if (text && text.textContent !== keepTogether(t('reservation.payLaterNote'))) text.textContent = keepTogether(t('reservation.payLaterNote'));
+  // one clear message per field instead of Sohis's generic "Wartość wymagana"
+  const errors = [
+    ['name', 'errName'], ['surname', 'errSurname'], ['phone', 'errPhone'], ['email', 'errEmail'],
+    ['nip', 'errNip'], ['companyName', 'errCompanyName'], ['companyStreet', 'errStreet'], ['companyPropertyNumber', 'errBuilding'], ['companyZIPCode', 'errZip'], ['companyCity', 'errCity'],
+    ['subject', 'errSubject'], ['content', 'errContent'],
+  ] as const;
+  errors.forEach(([field, key]) => root.querySelectorAll(`form [name="${field}"] ~ .invalid-feedback`).forEach(el => setText(el, t(`reservation.${key}`))));
+  root.querySelectorAll('.form-check:has(> [id^="consent-"]) > .invalid-feedback').forEach(el => setText(el, t('reservation.errConsent')));
   const notes = root.querySelector<HTMLTextAreaElement>('#inputComments');
   const hint = t('reservation.commentsHint');
   if (notes && notes.placeholder !== hint) notes.placeholder = hint;
