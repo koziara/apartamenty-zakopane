@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter, useLocation } from 'react-router-dom';
 import { I18nProvider, useI18n } from './I18nProvider';
 import { languages, Lang } from './languages';
@@ -32,11 +32,11 @@ test.each(Object.keys(languages) as Lang[])('%s URLs load translated messages, p
   expect(screen.getByRole('button', { expanded: false })).toHaveAccessibleName(`${language.messages.language.label}: ${language.name}`);
   openSwitcher();
   expect(screen.getByRole('group')).toHaveAccessibleName(language.messages.language.label);
-  expect(screen.getByRole('button', { name: language.name })).toHaveAttribute('aria-pressed', 'true');
-  expect(screen.getAllByRole('button')).toHaveLength(11);
+  expect(screen.getByRole('link', { name: language.name })).toHaveAttribute('aria-current', 'true');
+  expect(within(screen.getByRole('group')).getAllByRole('link')).toHaveLength(10);
   expect(document.documentElement.lang).toBe(lang);
   expect(document.documentElement.dir).toBe(language.direction);
-  expect(screen.getByRole('link')).toHaveAttribute('href', `${lang === 'pl' ? '' : `/${lang}`}/${routeSlugs[lang].reservations}`);
+  expect(screen.getByRole('link', { name: 'Book' })).toHaveAttribute('href', `${lang === 'pl' ? '' : `/${lang}`}/${routeSlugs[lang].reservations}`);
   expect(screen.getByTestId('calendar')).toHaveTextContent('localized');
   const forms: PluralMessage = language.messages.rooms.guests;
   const category = new Intl.PluralRules(language.intl).select(5);
@@ -46,19 +46,25 @@ test.each(Object.keys(languages) as Lang[])('%s URLs load translated messages, p
 test('switching languages preserves apartment, booking dates and anchor, and resets RTL', () => {
   renderAt('/de/ferienwohnung/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   openSwitcher();
-  fireEvent.click(screen.getByRole('button', { name: 'العربية' }));
+  fireEvent.click(screen.getByRole('link', { name: 'العربية' }));
   expect(screen.getByTestId('url')).toHaveTextContent('/ar/شقة/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   expect(document.documentElement.dir).toBe('rtl');
   openSwitcher();
-  fireEvent.click(screen.getByRole('button', { name: 'Polski' }));
+  fireEvent.click(screen.getByRole('link', { name: 'Polski' }));
   expect(screen.getByTestId('url')).toHaveTextContent('/apartament/3?dateFrom=2026-12-10&dateTo=2026-12-14#details');
   expect(document.documentElement.dir).toBe('ltr');
+});
+
+test('the closed switcher still holds a link to the same page in every language', () => {
+  renderAt('/de/ferienwohnung/3');
+  const links = Array.from(document.querySelectorAll('.language-switcher__panel a'), link => decodeURI(link.getAttribute('href')!));
+  expect(links).toEqual(Object.entries(routeSlugs).map(([lang, slugs]) => `${lang === 'pl' ? '' : `/${lang}`}/${slugs.apartment}/3`));
 });
 
 test('the flag dropdown closes on Escape and outside clicks', () => {
   renderAt('/');
   openSwitcher();
-  screen.getByRole('button', { name: 'Deutsch' }).focus();
+  screen.getByRole('link', { name: 'Deutsch' }).focus();
   fireEvent.keyDown(document, { key: 'Escape' });
   expect(screen.queryByRole('group')).not.toBeInTheDocument();
   expect(screen.getByRole('button', { expanded: false })).toHaveFocus();

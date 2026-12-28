@@ -37,10 +37,9 @@ Treść regulaminu dostępna jest na stronie www.apartamentydolinastrazyska.pl.
 5)	adres zamieszkania;
 6)	numer telefonu;
 7)	adres e-mail.
-3.	Po dokonaniu zgłoszenia na wskazany adres mailowy Gościa zostanie wysłane "Potwierdzenie wstępnej rezerwacji" wybranego apartamentu wraz z kosztem całego pobytu oraz wysokością zadatku który należy wpłacić na wskazany numer kont w przeciągu 1 dnia roboczego od otrzymania potwierdzenia wstępnej rezerwacji. Po zaksięgowaniu zadatku w wysokości 30% rezerwacja zmienia status na "Rezerwację Gwarantowaną", w związku z czym Goście otrzymują na swój adres mailowy "Potwierdzenie rezerwacji". Brak wpłaty zadatku w wyznaczonym terminie oznacza odstąpienie od umowy oraz automatyczne anulowanie wstępnej rezerwacji.
-4.	Pozostałą do uregulowania należność w wysokości 70% wartości pobytu Goście zobowiązani są wpłacić najpóźniej w dniu meldunku.
-5.	W przypadku anulowania lub odstąpienia z rezerwacji wpłacony zadatek przepada. Możliwość zmiany terminu rezerwacji możliwe jest wyłącznie za zgodą Właściciela. W przypadku skrócenia pobytu klient zobowiązany jest do pokrycia 100% kosztów noclegów. Ewentualne zmiany powinny być zgłoszone telefonicznie lub mailowo do Apartamenty Dolina Strążyska.
-6.	Właściciel oświadcza, że udostępnienie przedmiotowego Apartamentu może nastąpić tylko i wyłącznie po uprzednim pobraniu całej należnej opłaty za pobyt.
+3.	Po dokonaniu rezerwacji Gość otrzymuje na podany adres e-mail potwierdzenie rezerwacji wraz z kosztem całego pobytu. Rezerwacja nie wymaga przedpłaty ani wpłaty zadatku.
+4.	Opłatę za pobyt Gość uiszcza na miejscu, po zameldowaniu. Jeżeli Gość chce otrzymać fakturę, płatność następuje przelewem, na podstawie danych przesłanych w wiadomości e-mail po dokonaniu rezerwacji.
+5.	Gość może bezpłatnie anulować rezerwację do 7 dni przed dniem przyjazdu. Zmiana terminu rezerwacji możliwa jest wyłącznie za zgodą Właściciela. W przypadku skrócenia pobytu klient zobowiązany jest do pokrycia 100% kosztów noclegów. Ewentualne zmiany powinny być zgłoszone telefonicznie lub mailowo do Apartamenty Dolina Strążyska.
 
 §4. Odpowiedzialność za apartament - mienie powierzone
 1.	Goście odpowiadają za wszelkie wyrządzone w wyposażeniu Apartamentu oraz jego instalacjach szkody, nie wynikające z normalnego użytkowania.

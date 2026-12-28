@@ -38,10 +38,9 @@ The full text of the terms and conditions is available at www.apartamentydolinas
 5)	home address;
 6)	telephone number;
 7)	e-mail address.
-3.	After the request is submitted, a "Preliminary booking confirmation" for the chosen apartment will be sent to the Guest's e-mail address, together with the cost of the entire stay and the amount of the deposit, which must be paid to the indicated account within 1 business day of receiving the preliminary booking confirmation. After the 30% deposit has been credited, the booking changes its status to a "Guaranteed Booking", and the Guests receive a "Booking confirmation" at their e-mail address. Failure to pay the deposit by the deadline means withdrawal from the agreement and automatic cancellation of the preliminary booking.
-4.	The remaining amount due, equal to 70% of the value of the stay, must be paid by the Guests no later than on the day of check-in.
-5.	In the event of cancellation of, or withdrawal from, the booking, the deposit paid is forfeited. A change of the booking date is possible only with the Owner's consent. In the event of a shortened stay, the customer is obliged to cover 100% of the accommodation costs. Any changes should be reported by phone or e-mail to Apartamenty Dolina Strążyska.
-6.	The Owner declares that the Apartment may be made available only after the full fee for the stay has been collected.
+3.	After making a booking, the Guest receives a booking confirmation at the e-mail address provided, together with the cost of the entire stay. The booking does not require any prepayment or deposit.
+4.	The Guest pays for the stay on site, after check-in. If the Guest wishes to receive an invoice, payment is made by bank transfer, using the details sent by e-mail after the booking is made.
+5.	The Guest may cancel the booking free of charge up to 7 days before the day of arrival. A change of the booking date is possible only with the Owner's consent. In the event of a shortened stay, the customer is obliged to cover 100% of the accommodation costs. Any changes should be reported by phone or e-mail to Apartamenty Dolina Strążyska.
 
 §4. Responsibility for the apartment - entrusted property
 

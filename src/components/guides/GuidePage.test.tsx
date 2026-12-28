@@ -56,6 +56,13 @@ test('links to the other guides and the trails page, but not to itself', () => {
   expect(within(more).queryByRole('link', { name: 'Termy i baseny' })).not.toBeInTheDocument();
 });
 
+test('a guide links to every visible apartment in its own language', () => {
+  renderAt('/en/thermal-pools', 'thermalPools');
+  const section = screen.getByRole('region', { name: 'Our apartments in Zakopane' });
+  expect(within(section).getAllByRole('link').map(link => link.getAttribute('href')))
+    .toEqual([1, 2, 3, 4, 5, 6].map(id => `/en/apartment/${id}`));
+});
+
 test('the navbar guide dropdown opens, lists every guide and closes on Escape', () => {
   renderAt('/en/attractions', 'attractions');
   const trigger = screen.getAllByRole('button', { name: 'Guide' })[0];

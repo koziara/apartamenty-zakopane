@@ -4,17 +4,20 @@
     color: inherit;
 }
 
-.language-switcher button {
+.language-switcher button,
+.language-switcher__panel a {
     display: grid;
     place-items: center;
     border: 1px solid transparent;
     border-radius: 50%;
     background: transparent;
     cursor: pointer;
+    text-decoration: none;
     transition: background-color 180ms ease, border-color 180ms ease;
 }
 
-.language-switcher button span {
+.language-switcher button span,
+.language-switcher__panel a span {
     font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
     font-size: 1.55rem;
     line-height: 1;
@@ -53,21 +56,26 @@
     animation: flags-appear 160ms ease-out;
 }
 
-.language-switcher__panel button {
+.language-switcher__panel[hidden] {
+    display: none;
+}
+
+.language-switcher__panel a {
     width: 2.75rem;
     min-height: 2.75rem;
 }
 
-.language-switcher__panel button:hover {
+.language-switcher__panel a:hover {
     background: rgba(193, 148, 97, 0.18);
 }
 
-.language-switcher__panel button[aria-pressed='true'] {
+.language-switcher__panel a[aria-current='true'] {
     border-color: var(--color-gold);
     background: rgba(193, 148, 97, 0.25);
 }
 
-.language-switcher button:focus-visible {
+.language-switcher button:focus-visible,
+.language-switcher__panel a:focus-visible {
     outline: 2px solid var(--color-gold);
     outline-offset: 3px;
 }

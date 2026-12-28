@@ -26,13 +26,13 @@ test('renders all six apartments and switches the home page to English', () => {
     </MemoryRouter>
   );
 
-  expect(screen.getByRole('heading', { level: 1, name: 'Twoje miejsce w Zakopanem' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1, name: 'Apartamenty w Zakopanem' })).toBeInTheDocument();
   expect(document.querySelectorAll('.apartment-container')).toHaveLength(6);
 
   fireEvent.click(screen.getByRole('button', { name: 'Język: Polski' }));
-  fireEvent.click(screen.getByRole('button', { name: 'English' }));
+  fireEvent.click(screen.getByRole('link', { name: 'English' }));
 
-  expect(screen.getByRole('heading', { level: 1, name: 'Your place in Zakopane' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1, name: 'Apartments in Zakopane' })).toBeInTheDocument();
   expect(document.documentElement.lang).toBe('en');
   expect(document.querySelector('.apartment-container[href="/en/apartment/6"]')).toBeInTheDocument();
 });

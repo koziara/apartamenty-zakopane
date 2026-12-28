@@ -65,7 +65,7 @@
     "label": "Sprache"
   },
   "hero": {
-    "titleLine1": "Ihr Zuhause in Zakopane",
+    "titleLine1": "Apartments in Zakopane",
     "subtitle": "Traditionelles Goralen-Flair, Blick auf die Tatra und erholsame Ruhe. Entdecken Sie komfortable Apartments in der Nähe der Wanderwege und des Zentrums von Zakopane.",
     "arrival": "Anreisedatum",
     "departure": "Abreisedatum"
@@ -205,6 +205,8 @@
     "confirmBooking": "Buchung bestätigen",
     "payLaterTitle": "Sie zahlen jetzt nichts.",
     "payLaterNote": "Buchungsbestätigung und Zugangscode erhalten Sie sofort per E-Mail.",
+    "freeCancellation": "Kostenlose Stornierung bis {date}.",
+    "lateCancellation": "Eine kostenlose Stornierung ist bis 7 Tage vor der Anreise möglich.",
     "payTransferTitle": "Überweisung",
     "payTransferText": "Die Überweisungsdaten erhalten Sie nach der Buchung per E-Mail. Die Rechnung senden wir Ihnen zu einem späteren Zeitpunkt.",
     "paySpotTitle": "Zahlung vor Ort",
@@ -239,7 +241,36 @@
     "nights": {
       "one": "{count} Nacht",
       "other": "{count} Nächte"
-    }
+    },
+    "guests": {"one": "{count} Person", "other": "{count} Personen"},
+    "apartments": {"one": "{count} Apartment", "other": "{count} Apartments"},
+    "groupSearching": "Wir suchen freie Apartments…",
+    "groupCheapest": "Die günstigste Kombination, in der alle Platz haben",
+    "groupOnly": "Die einzige freie Kombination in diesem Zeitraum",
+    "groupChange": "Ändern",
+    "groupSamePrice": "Gleicher Preis",
+    "groupDetails": "Fotos und Details",
+    "groupInCart": "Im Warenkorb",
+    "groupBook": "Alle zusammen buchen",
+    "groupAdding": "Apartments werden hinzugefügt…",
+    "groupRetry": "Eines der Apartments konnte nicht hinzugefügt werden. Wir haben die Verfügbarkeit erneut geprüft.",
+    "groupPerPerson": "ca. {price} pro Person",
+    "groupReset": "Andere Apartments wählen",
+    "groupDone": "Alle Gäste sind untergebracht. Sie können zur Buchung weitergehen.",
+    "groupContinue": "Weiter zur Buchung",
+    "groupFull": "Maximale Gästezahl für diesen Zeitraum: {count}",
+    "groupFullText": "Ändern Sie den Zeitraum oder die Gästezahl oder schreiben Sie uns - wir helfen gern.",
+    "adults": "Erwachsene",
+    "children": "Kinder",
+    "minStay": "Mindestaufenthalt in diesem Zeitraum: {nights}",
+    "minStayText": "Verlängern Sie Ihren Aufenthalt oder wählen Sie einen anderen Zeitraum.",
+    "consent": "Ich habe die [Datenschutzerklärung] und die [Hausordnung] gelesen und akzeptiere sie.",
+    "offerName": "Übernachtung",
+    "offerText": "Das Angebot umfasst die Übernachtung ohne Verpflegung.",
+    "captchaTitle": "Bestätigen Sie, dass Sie kein Roboter sind",
+    "captchaText": "Geben Sie den Code aus dem Bild ein.",
+    "captchaNew": "Neuer Code",
+    "captchaConfirm": "Bestätigen"
   },
   "documents": {
     "termsTitle": "Hausordnung",
@@ -277,6 +308,7 @@
     "collapse": "Beschreibung einklappen",
     "sleeping": "Wo können Sie schlafen?",
     "whatYouFind": "Was ist vorhanden?",
+    "otherApartments": "Weitere Apartments ansehen",
     "photoNavigation": "Fotonavigation"
   },
   "rooms": {

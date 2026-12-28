@@ -65,7 +65,7 @@
     "label": "Jazyk"
   },
   "hero": {
-    "titleLine1": "Vaše místo v Zakopaném",
+    "titleLine1": "Apartmány v Zakopaném",
     "subtitle": "Goralská atmosféra, výhledy na Tatry a klidný odpočinek. Objevte pohodlné apartmány v blízkosti horských stezek a centra Zakopaného.",
     "arrival": "Datum příjezdu",
     "departure": "Datum odjezdu"
@@ -207,6 +207,8 @@
     "confirmBooking": "Potvrdit rezervaci",
     "payLaterTitle": "Teď nic neplatíte.",
     "payLaterNote": "Potvrzení rezervace a přístupový kód vám hned přijdou e-mailem.",
+    "freeCancellation": "Bezplatné zrušení do {date}.",
+    "lateCancellation": "Bezplatné zrušení je možné do 7 dnů před příjezdem.",
     "payTransferTitle": "Platba převodem",
     "payTransferText": "Údaje k převodu obdržíte e-mailem po provedení rezervace. Fakturu vám zašleme později.",
     "paySpotTitle": "Platba na místě",
@@ -243,7 +245,36 @@
       "few": "{count} noci",
       "many": "{count} noci",
       "other": "{count} nocí"
-    }
+    },
+    "guests": {"one": "{count} osoba", "few": "{count} osoby", "many": "{count} osoby", "other": "{count} osob"},
+    "apartments": {"one": "{count} apartmán", "few": "{count} apartmány", "many": "{count} apartmánu", "other": "{count} apartmánů"},
+    "groupSearching": "Hledáme volné apartmány…",
+    "groupCheapest": "Nejlevnější kombinace, do které se vejdou všichni",
+    "groupOnly": "Jediná volná kombinace v tomto termínu",
+    "groupChange": "Změnit",
+    "groupSamePrice": "Stejná cena",
+    "groupDetails": "Fotografie a podrobnosti",
+    "groupInCart": "V košíku",
+    "groupBook": "Rezervovat celou kombinaci",
+    "groupAdding": "Přidáváme apartmány…",
+    "groupRetry": "Jeden z apartmánů se nepodařilo přidat. Dostupnost jsme znovu ověřili.",
+    "groupPerPerson": "cca {price} na osobu",
+    "groupReset": "Vybrat jiné apartmány",
+    "groupDone": "Všichni už mají místo. Můžete přejít k rezervaci.",
+    "groupContinue": "Přejít k rezervaci",
+    "groupFull": "Maximální počet hostů v tomto termínu: {count}",
+    "groupFullText": "Změňte termín nebo počet hostů, případně nám napište - rádi pomůžeme.",
+    "adults": "Dospělí",
+    "children": "Děti",
+    "minStay": "Minimální délka pobytu v tomto termínu: {nights}",
+    "minStayText": "Prodlužte pobyt nebo vyberte jiný termín.",
+    "consent": "Prohlašuji, že jsem se seznámil/a s dokumenty [Zásady ochrany osobních údajů] a [Ubytovací řád] a souhlasím s nimi.",
+    "offerName": "Ubytování",
+    "offerText": "Nabídka zahrnuje ubytování bez stravy.",
+    "captchaTitle": "Potvrďte, že nejste robot",
+    "captchaText": "Opište kód z obrázku.",
+    "captchaNew": "Nový kód",
+    "captchaConfirm": "Potvrdit"
   },
   "documents": {
     "termsTitle": "Ubytovací řád",
@@ -281,6 +312,7 @@
     "collapse": "Sbalit popis",
     "sleeping": "Kde můžete spát?",
     "whatYouFind": "Co zde najdete?",
+    "otherApartments": "Podívejte se na další apartmány",
     "photoNavigation": "Navigace mezi fotografiemi"
   },
   "rooms": {

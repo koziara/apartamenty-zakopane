@@ -52,14 +52,14 @@ test('switching to Arabic and back updates the trails, page controls and directi
   renderAt('/en/hiking-trails');
   expect(screen.getByRole('heading', { name: 'Strążyska Valley' })).toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Language: English' }));
-  fireEvent.click(screen.getByRole('button', { name: 'العربية' }));
+  fireEvent.click(screen.getByRole('link', { name: 'العربية' }));
   expect(screen.getByRole('heading', { name: 'وادي سترونجيسكا (Dolina Strążyska)' })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'Strążyska Valley' })).not.toBeInTheDocument();
   expect(document.documentElement.dir).toBe('rtl');
   expect(screen.getAllByRole('link', { name: 'مسارات قريبة' })[0]).toHaveAttribute('href', '/ar/مسارات-المشي');
   expect(screen.getByRole('link', { name: 'استعرض الشقق' })).toHaveAttribute('href', '/ar/');
   fireEvent.click(screen.getByRole('button', { name: `${languages.ar.messages.language.label}: العربية` }));
-  fireEvent.click(screen.getByRole('button', { name: 'Polski' }));
+  fireEvent.click(screen.getByRole('link', { name: 'Polski' }));
   expect(screen.getByRole('heading', { name: 'Dolina Strążyska' })).toBeInTheDocument();
   expect(document.documentElement.dir).toBe('ltr');
 });

@@ -65,7 +65,7 @@
     "label": "Nyelv"
   },
   "hero": {
-    "titleLine1": "Az Ön helye Zakopanéban",
+    "titleLine1": "Apartmanok Zakopanéban",
     "subtitle": "Hagyományos gorál hangulat, kilátás a Tátrára és nyugodt pihenés. Fedezze fel kényelmes apartmanjainkat a hegyi túraútvonalak és Zakopane központja közelében.",
     "arrival": "Érkezés dátuma",
     "departure": "Távozás dátuma"
@@ -204,6 +204,8 @@
     "confirmBooking": "Foglalás megerősítése",
     "payLaterTitle": "Most nem fizet semmit.",
     "payLaterNote": "A foglalás visszaigazolását és a belépési kódot azonnal megkapja e-mailben.",
+    "freeCancellation": "Ingyenes lemondás eddig: {date}.",
+    "lateCancellation": "Ingyenes lemondás az érkezés előtt legkésőbb 7 nappal lehetséges.",
     "payTransferTitle": "Banki átutalás",
     "payTransferText": "Az átutalási adatokat a foglalás után e-mailben kapja meg. A számlát később küldjük el.",
     "paySpotTitle": "Fizetés a helyszínen",
@@ -238,7 +240,36 @@
     "nights": {
       "one": "{count} éjszaka",
       "other": "{count} éjszaka"
-    }
+    },
+    "guests": {"other": "{count} fő"},
+    "apartments": {"other": "{count} apartman"},
+    "groupSearching": "Szabad apartmanokat keresünk…",
+    "groupCheapest": "A legolcsóbb összeállítás, amelyben mindenki elfér",
+    "groupOnly": "Az egyetlen szabad összeállítás ebben az időpontban",
+    "groupChange": "Módosítás",
+    "groupSamePrice": "Azonos ár",
+    "groupDetails": "Fotók és részletek",
+    "groupInCart": "A kosárban",
+    "groupBook": "A teljes összeállítás foglalása",
+    "groupAdding": "Apartmanok hozzáadása…",
+    "groupRetry": "Az egyik apartmant nem sikerült hozzáadni. Újra ellenőriztük a szabad helyeket.",
+    "groupPerPerson": "kb. {price} / fő",
+    "groupReset": "Más apartmanok választása",
+    "groupDone": "Mindenkinek van már helye. Továbbléphet a foglaláshoz.",
+    "groupContinue": "Tovább a foglaláshoz",
+    "groupFull": "A vendégek maximális száma ebben az időpontban: {count}",
+    "groupFullText": "Módosítsa az időpontot vagy a vendégek számát, vagy írjon nekünk - szívesen segítünk.",
+    "adults": "Felnőttek",
+    "children": "Gyermekek",
+    "minStay": "Minimális tartózkodás ebben az időszakban: {nights}",
+    "minStayText": "Hosszabbítsa meg a tartózkodást, vagy válasszon másik időpontot.",
+    "consent": "Elolvastam és elfogadom az [Adatvédelmi szabályzatot] és a [Házirendet].",
+    "offerName": "Szállás",
+    "offerText": "Az ajánlat étkezés nélküli szállást tartalmaz.",
+    "captchaTitle": "Erősítse meg, hogy nem robot",
+    "captchaText": "Írja be a képen látható kódot.",
+    "captchaNew": "Új kód",
+    "captchaConfirm": "Megerősítés"
   },
   "documents": {
     "termsTitle": "Házirend",
@@ -276,6 +307,7 @@
     "collapse": "Leírás összecsukása",
     "sleeping": "Hol lehet aludni?",
     "whatYouFind": "Mit talál itt?",
+    "otherApartments": "Tekintse meg többi apartmanunkat",
     "photoNavigation": "Navigáció a fényképek között"
   },
   "rooms": {

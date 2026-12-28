@@ -65,7 +65,7 @@
     "label": "Kalba"
   },
   "hero": {
-    "titleLine1": "Jūsų vieta Zakopanėje",
+    "titleLine1": "Apartamentai Zakopanėje",
     "subtitle": "Goralių atmosfera, Tatrų kalnų vaizdai ir ramus poilsis. Atraskite patogius apartamentus netoli kalnų takų ir Zakopanės centro.",
     "arrival": "Atvykimo data",
     "departure": "Išvykimo data"
@@ -207,6 +207,8 @@
     "confirmBooking": "Patvirtinti rezervaciją",
     "payLaterTitle": "Dabar nieko nemokate.",
     "payLaterNote": "Rezervacijos patvirtinimą ir prieigos kodą iškart gausite el. paštu.",
+    "freeCancellation": "Nemokamas atšaukimas iki {date}.",
+    "lateCancellation": "Nemokamai atšaukti galima iki 7 dienų prieš atvykimą.",
     "payTransferTitle": "Banko pavedimas",
     "payTransferText": "Pavedimo duomenis gausite el. paštu po rezervacijos. Sąskaitą faktūrą atsiųsime vėliau.",
     "paySpotTitle": "Mokėjimas vietoje",
@@ -243,7 +245,36 @@
       "few": "{count} naktys",
       "many": "{count} nakties",
       "other": "{count} naktų"
-    }
+    },
+    "guests": {"one": "{count} asmuo", "few": "{count} asmenys", "many": "{count} asmens", "other": "{count} asmenų"},
+    "apartments": {"one": "{count} apartamentas", "few": "{count} apartamentai", "many": "{count} apartamento", "other": "{count} apartamentų"},
+    "groupSearching": "Ieškome laisvų apartamentų…",
+    "groupCheapest": "Pigiausias derinys, kuriame tilps visi",
+    "groupOnly": "Vienintelis laisvas derinys šiomis datomis",
+    "groupChange": "Keisti",
+    "groupSamePrice": "Ta pati kaina",
+    "groupDetails": "Nuotraukos ir informacija",
+    "groupInCart": "Krepšelyje",
+    "groupBook": "Užsakyti visą derinį",
+    "groupAdding": "Pridedame apartamentus…",
+    "groupRetry": "Vieno iš apartamentų pridėti nepavyko. Dar kartą patikrinome laisvas vietas.",
+    "groupPerPerson": "apie {price} asmeniui",
+    "groupReset": "Pasirinkti kitus apartamentus",
+    "groupDone": "Visi jau turi vietą. Galite tęsti užsakymą.",
+    "groupContinue": "Tęsti užsakymą",
+    "groupFull": "Didžiausias svečių skaičius šiomis datomis: {count}",
+    "groupFullText": "Pakeiskite datas arba svečių skaičių arba parašykite mums - mielai padėsime.",
+    "adults": "Suaugusieji",
+    "children": "Vaikai",
+    "minStay": "Trumpiausia viešnagė šiomis datomis: {nights}",
+    "minStayText": "Pratęskite viešnagę arba pasirinkite kitas datas.",
+    "consent": "Patvirtinu, kad susipažinau su dokumentais [Privatumo politika] ir [Taisyklės] ir su jais sutinku.",
+    "offerName": "Nakvynė",
+    "offerText": "Į pasiūlymą įeina nakvynė be maitinimo.",
+    "captchaTitle": "Patvirtinkite, kad nesate robotas",
+    "captchaText": "Įveskite kodą iš paveikslėlio.",
+    "captchaNew": "Naujas kodas",
+    "captchaConfirm": "Patvirtinti"
   },
   "documents": {
     "termsTitle": "Taisyklės",
@@ -281,6 +312,7 @@
     "collapse": "Rodyti mažiau",
     "sleeping": "Kur miegosite?",
     "whatYouFind": "Kas įrengta?",
+    "otherApartments": "Peržiūrėkite kitus apartamentus",
     "photoNavigation": "Nuotraukų naršymas"
   },
   "rooms": {

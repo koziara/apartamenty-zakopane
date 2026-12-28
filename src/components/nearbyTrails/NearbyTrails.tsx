@@ -1,14 +1,16 @@
 import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiClock, FiMapPin, FiTrendingUp } from 'react-icons/fi';
 import { Navbar, ScrollToTop } from '../../elements';
+import { photoSizes, photoSrcSet } from '../../elements/photoSrcSet';
 import { LangLink, useI18n } from '../../i18n';
 import PageMeta from '../../seo/PageMeta';
 import Footer from '../footer/Footer';
+import ApartmentLinks from '../apartmentLinks/ApartmentLinks';
 import TrailIllustration from './TrailIllustration';
 import { trails, trailMapUrl } from './trails';
 import './nearbyTrails.css';
 
 const NearbyTrails = () => {
-  const { messages, lang } = useI18n();
+  const { messages, lang, t } = useI18n();
   const copy = messages.nearbyTrails;
   return (
     <div className='trails-page navbar-theme-home'>
@@ -27,8 +29,8 @@ const NearbyTrails = () => {
               <p className='trails-hero__intro'>{copy.intro}</p>
               <a className='trails-button' href='#szlaki'>{copy.explore} <FiArrowDown aria-hidden='true' /></a>
             </div>
-            <a className='trails-hero__map' href='/img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska.png' target='_blank' rel='noopener noreferrer' aria-label={`${copy.enlargeMap} (${copy.newTab})`}>
-              <img src='/img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska.png' alt={copy.mapAlt} width={1536} height={1024} />
+            <a className='trails-hero__map' href='/img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska.webp' target='_blank' rel='noopener noreferrer' aria-label={`${copy.enlargeMap} (${copy.newTab})`}>
+              <img src='/img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska.webp' srcSet='/img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska-800.webp 800w, /img/mapa-szlakow-w-poblizu-apartamentow-dolina-strazyska.webp 1536w' sizes={photoSizes('55vw')} alt={copy.mapAlt} width={1536} height={1024} />
               <span className='trails-hero__map-caption'><span>{copy.mapCaption}</span><span>{copy.enlargeMap} <FiArrowUpRight aria-hidden='true' /></span></span>
             </a>
           </div>
@@ -46,7 +48,7 @@ const NearbyTrails = () => {
                 return (
                   <article key={trail.id} className={`trail-card${index === 0 ? ' trail-card--featured' : ''}`}>
                     <div className='trail-card__visual'>
-                      {trail.photo ? <img className='trail-card__photo' src={trail.photo} alt={lang === 'pl' ? trail.photoAlt : text.name} loading='lazy' width={800} height={560} /> : <TrailIllustration variant={trail.illustration} />}
+                      {trail.photo ? <img className='trail-card__photo' src={trail.photo} srcSet={photoSrcSet(trail.photo)} sizes={photoSizes(index === 0 ? '50vw' : '33vw')} alt={lang === 'pl' ? trail.photoAlt : text.name} loading='lazy' width={800} height={560} /> : <TrailIllustration variant={trail.illustration} />}
                       <span className='trail-card__number'>{String(index + 1).padStart(2, '0')}</span>
                       {index === 0 && <span className='trail-card__tag'>{copy.featured}</span>}
                     </div>
@@ -84,6 +86,7 @@ const NearbyTrails = () => {
             <LangLink className='trails-button' to='/' state={{ scrollTo: 'apartments' }}>{copy.viewApartments} <FiArrowRight aria-hidden='true' /></LangLink>
           </div>
         </section>
+        <ApartmentLinks heading={t('apartmentsSection.title')} />
       </main>
       <Footer visible />
     </div>

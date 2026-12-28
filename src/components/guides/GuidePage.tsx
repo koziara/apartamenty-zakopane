@@ -1,8 +1,10 @@
 import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiCheck, FiClock, FiInfo, FiMapPin, FiTrendingUp } from 'react-icons/fi';
 import { Navbar, ScrollToTop } from '../../elements';
+import { photoSizes, photoSrcSet } from '../../elements/photoSrcSet';
 import { LangLink, useI18n } from '../../i18n';
 import PageMeta from '../../seo/PageMeta';
 import Footer from '../footer/Footer';
+import ApartmentLinks from '../apartmentLinks/ApartmentLinks';
 import TrailIllustration from '../nearbyTrails/TrailIllustration';
 import { GuideKey, guideItemUrl, guideKeys, guides } from './guides';
 import '../nearbyTrails/nearbyTrails.css';
@@ -10,7 +12,7 @@ import './guides.css';
 
 // Shared layout of the guide pages, styled like the trails page
 const GuidePage = ({ guide }: { guide: GuideKey }) => {
-  const { messages } = useI18n();
+  const { messages, t } = useI18n();
   const common = messages.guides.common;
   const copy = messages.guides[guide];
   const data = guides[guide];
@@ -29,7 +31,7 @@ const GuidePage = ({ guide }: { guide: GuideKey }) => {
               <a className='trails-button' href='#lista'>{copy.explore} <FiArrowDown aria-hidden='true' /></a>
             </div>
             <div className='guide-hero__visual'>
-              {data.heroPhoto ? <img src={data.heroPhoto} alt={copy.heroPhotoAlt} width={1536} height={1024} /> : <TrailIllustration variant={data.heroIllustration} />}
+              {data.heroPhoto ? <img src={data.heroPhoto} srcSet={photoSrcSet(data.heroPhoto)} sizes={photoSizes('55vw')} alt={copy.heroPhotoAlt} width={1536} height={1024} /> : <TrailIllustration variant={data.heroIllustration} />}
             </div>
           </div>
           <div className='trails-hero__location'><FiMapPin aria-hidden='true' /><span>{copy.locationIntro}</span><span className='trails-hero__address'>Strążyska 4A · Zakopane</span></div>
@@ -47,7 +49,7 @@ const GuidePage = ({ guide }: { guide: GuideKey }) => {
                 return (
                   <article key={item.id} className={`trail-card${index === 0 ? ' trail-card--featured' : ''}`}>
                     <div className='trail-card__visual'>
-                      {item.photo ? <img className='trail-card__photo' src={item.photo} alt={text.name} loading='lazy' width={800} height={560} /> : <TrailIllustration variant={item.illustration} />}
+                      {item.photo ? <img className='trail-card__photo' src={item.photo} srcSet={photoSrcSet(item.photo)} sizes={photoSizes(index === 0 ? '50vw' : '33vw')} alt={text.name} loading='lazy' width={800} height={560} /> : <TrailIllustration variant={item.illustration} />}
                       <span className='trail-card__number'>{String(index + 1).padStart(2, '0')}</span>
                       {index === 0 && <span className='trail-card__tag'>{copy.featured}</span>}
                     </div>
@@ -104,6 +106,7 @@ const GuidePage = ({ guide }: { guide: GuideKey }) => {
             <LangLink className='trails-button' to='/' state={{ scrollTo: 'apartments' }}>{copy.viewApartments} <FiArrowRight aria-hidden='true' /></LangLink>
           </div>
         </section>
+        <ApartmentLinks heading={t('apartmentsSection.title')} />
       </main>
       <Footer visible />
     </div>

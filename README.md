@@ -24,4 +24,4 @@ SEO titles and descriptions live in each locale's `meta` section. `meta.apartmen
 
 An apartment with `"visible": false` in `src/lists/apartmentList.json` is left out of the home page, its page returns 404, and it is not pre-rendered or listed in the sitemap. Its photos are kept in `.private/hidden-apartments/` (not committed, not part of the build), so they are not served either.
 
-To publish a hidden apartment: move its photo folder from `.private/hidden-apartments/` into `public/img/`, set `"visible": true`, and run `npm run build`. Apartments 7 (Fuksjowy, `apartament-fuksjowy`) and 8 (Żółty, `apartament-zolty`) are currently hidden. Their texts are already in every language.
+To publish a hidden apartment: move its photo folder from `.private/hidden-apartments/` into `public/img/`, add a 640 px wide `-640.webp` copy of its first photo (used by the small apartment links), set `"visible": true`, and run `npm run build`. Apartments 7 (Fuksjowy, `apartament-fuksjowy`) and 8 (Żółty, `apartament-zolty`) are currently hidden. Their texts are already in every language.

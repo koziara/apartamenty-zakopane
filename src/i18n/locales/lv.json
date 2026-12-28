@@ -65,7 +65,7 @@
     "label": "Valoda"
   },
   "hero": {
-    "titleLine1": "Jūsu vieta Zakopanē",
+    "titleLine1": "Apartamenti Zakopanē",
     "subtitle": "Goralu noskaņa, skats uz Tatriem un mierpilna atpūta. Atklājiet ērtus apartamentus netālu no kalnu takām un Zakopanes centra.",
     "arrival": "Ierašanās datums",
     "departure": "Izbraukšanas datums"
@@ -206,6 +206,8 @@
     "confirmBooking": "Apstiprināt rezervāciju",
     "payLaterTitle": "Tagad jūs neko nemaksājat.",
     "payLaterNote": "Rezervācijas apstiprinājumu un piekļuves kodu uzreiz saņemsiet e-pastā.",
+    "freeCancellation": "Bezmaksas atcelšana līdz {date}.",
+    "lateCancellation": "Bezmaksas atcelšana iespējama līdz 7 dienām pirms ierašanās.",
     "payTransferTitle": "Bankas pārskaitījums",
     "payTransferText": "Pārskaitījuma datus saņemsiet e-pastā pēc rezervācijas veikšanas. Rēķinu nosūtīsim vēlāk.",
     "paySpotTitle": "Maksājums uz vietas",
@@ -241,7 +243,36 @@
       "zero": "{count} nakšu",
       "one": "{count} nakts",
       "other": "{count} naktis"
-    }
+    },
+    "guests": {"zero": "{count} personu", "one": "{count} persona", "other": "{count} personas"},
+    "apartments": {"zero": "{count} apartamentu", "one": "{count} apartaments", "other": "{count} apartamenti"},
+    "groupSearching": "Meklējam brīvus apartamentus…",
+    "groupCheapest": "Lētākā kombinācija, kurā pietiek vietas visiem",
+    "groupOnly": "Vienīgā brīvā kombinācija šajos datumos",
+    "groupChange": "Mainīt",
+    "groupSamePrice": "Tā pati cena",
+    "groupDetails": "Fotogrāfijas un informācija",
+    "groupInCart": "Grozā",
+    "groupBook": "Rezervēt visu kombināciju",
+    "groupAdding": "Pievienojam apartamentus…",
+    "groupRetry": "Vienu no apartamentiem neizdevās pievienot. Mēs vēlreiz pārbaudījām pieejamību.",
+    "groupPerPerson": "apm. {price} personai",
+    "groupReset": "Izvēlēties citus apartamentus",
+    "groupDone": "Visiem jau ir vieta. Varat turpināt rezervāciju.",
+    "groupContinue": "Turpināt rezervāciju",
+    "groupFull": "Maksimālais viesu skaits šajos datumos: {count}",
+    "groupFullText": "Mainiet datumus vai viesu skaitu vai rakstiet mums - labprāt palīdzēsim.",
+    "adults": "Pieaugušie",
+    "children": "Bērni",
+    "minStay": "Minimālais uzturēšanās ilgums šajos datumos: {nights}",
+    "minStayText": "Pagariniet uzturēšanos vai izvēlieties citus datumus.",
+    "consent": "Apliecinu, ka esmu iepazinies/-usies ar dokumentiem [Privātuma politika] un [Noteikumi] un piekrītu tiem.",
+    "offerName": "Naktsmītne",
+    "offerText": "Piedāvājumā iekļauta naktsmītne bez ēdināšanas.",
+    "captchaTitle": "Apstipriniet, ka neesat robots",
+    "captchaText": "Ievadiet kodu no attēla.",
+    "captchaNew": "Jauns kods",
+    "captchaConfirm": "Apstiprināt"
   },
   "documents": {
     "termsTitle": "Noteikumi",
@@ -279,6 +310,7 @@
     "collapse": "Rādīt mazāk",
     "sleeping": "Kur jūs gulēsiet?",
     "whatYouFind": "Kas ir pieejams?",
+    "otherApartments": "Apskatiet citus apartamentus",
     "photoNavigation": "Fotoattēlu navigācija"
   },
   "rooms": {
@@ -993,8 +1025,8 @@
     },
     "thermalPools": {
       "navLabel": "Termālie baseini un peldbaseini",
-      "metaTitle": "Termālie baseini Zakopanes tuvumā | Dolina Strążyska",
-      "metaDescription": "Termālie baseini netālu no Dolina Strążyska apartamentiem: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA un Terma Bania. Brauciena laiki un praktiski padomi.",
+      "metaTitle": "Termālie baseini Zakopanē: attālums un darba laiks | Dolina Strążyska",
+      "metaDescription": "Termālie baseini Zakopanē un tuvumā: Termy Zakopiańskie, Chochołowskie Termy, Termy BUKOVINA un Terma Bania. Attālums, brauciena ilgums, darba laiks un padomi.",
       "heroLine1": "Termālie baseini un ūdens atpūta.",
       "heroLine2": "Laiks atpūsties.",
       "heroPhotoAlt": "Termālais baseins ar skatu uz Tatriem.",
@@ -1002,30 +1034,30 @@
       "explore": "Atklājiet tuvākos termālos baseinus",
       "locationIntro": "Atpūtieties tā, kā jums patīk",
       "featured": "Vistuvāk",
-      "heading": "Termālie baseini tuvākajā apkārtnē",
+      "heading": "Termālie baseini Zakopanē un apkārtnē",
       "mapLink": "Skatīt kartē",
       "items": [
         {
           "name": "Termy Zakopiańskie",
-          "description": "Baseinu komplekss pašā Zakopanes sirdī. Šeit atradīsiet atpūtas baseinus, ūdens slidkalniņus, saunas un āra baseinu ar skatu uz Tatriem. Lieliska izvēle dažām stundām ūdens prieku vai mierīgas atpūtas, neizbraucot no pilsētas.",
+          "description": "Baseinu komplekss pašā Zakopanes sirdī. Šeit atradīsiet atpūtas baseinus, ūdens slidkalniņus, saunas un āra baseinu ar skatu uz Tatriem. Lieliska izvēle dažām stundām ūdens prieku vai mierīgas atpūtas, neizbraucot no pilsētas. Darba laiks: katru dienu 9:00-22:00. Pieaugušo biļete uz 2,5 stundām maksā 98 zł.",
           "fact1Label": "Brauciens",
-          "fact1": "aptuveni 10-15 min ar auto",
+          "fact1": "aptuveni 5 km, 10-15 min ar auto",
           "fact2Label": "Piemērots",
           "fact2": "Ģimenēm, bērniem un peldēšanas cienītājiem"
         },
         {
           "name": "Chochołowskie Termy",
-          "description": "Plašs komplekss ar iekštelpu un āra termālajiem baseiniem. Te jūs gaida ūdens atrakcijas, slidkalniņi, hidromasāža un daudzveidīga saunu zona. Ideāla vieta gan jautrai dienai kopā ar ģimeni, gan mierīgai atpūtai siltā ūdenī.",
+          "description": "Plašs komplekss ar iekštelpu un āra termālajiem baseiniem. Te jūs gaida ūdens atrakcijas, slidkalniņi, hidromasāža un daudzveidīga saunu zona. Ideāla vieta gan jautrai dienai kopā ar ģimeni, gan mierīgai atpūtai siltā ūdenī. Darba laiks: no svētdienas līdz ceturtdienai 9:00-22:00, piektdienās un sestdienās 9:00-23:00.",
           "fact1Label": "Brauciens",
-          "fact1": "aptuveni 30-40 min ar auto",
+          "fact1": "aptuveni 16 km, 30-40 min ar auto",
           "fact2Label": "Piemērots",
           "fact2": "Ģimenēm, pāriem un atpūtas cienītājiem"
         },
         {
           "name": "Termy BUKOVINA",
-          "description": "Mūsdienīgs termālais komplekss Tatru dabas ielokā. Iekštelpu un āra baseini, burbuļvannas, saunas un ūdens slidkalniņi ļauj apvienot atpūtu ar izklaidi. Lieliska izvēle mierīgai pēcpusdienai vai ilgākai atpūtai pēc pārgājiena kalnos.",
+          "description": "Mūsdienīgs termālais komplekss Tatru dabas ielokā. Iekštelpu un āra baseini, burbuļvannas, saunas un ūdens slidkalniņi ļauj apvienot atpūtu ar izklaidi. Lieliska izvēle mierīgai pēcpusdienai vai ilgākai atpūtai pēc pārgājiena kalnos. Darba laiks: katru dienu 9:00-22:00. Pieaugušo biļete uz 3,5 stundām maksā no 129 zł.",
           "fact1Label": "Brauciens",
-          "fact1": "aptuveni 35-50 min ar auto",
+          "fact1": "aptuveni 18 km, 35-50 min ar auto",
           "fact2Label": "Piemērots",
           "fact2": "Pāriem, ģimenēm un labsajūtas procedūru cienītājiem"
         },
@@ -1033,7 +1065,7 @@
           "name": "Terma Bania",
           "description": "Populārs termālais komplekss Białka Tatrzańska, kur ūdens prieki apvienoti ar mierīgu atpūtu. Slidkalniņi un bērnu baseini, atpūtas zona ar siltu ūdeni un saunas nodrošina izklaidi ikvienam. Lieliska ideja visas dienas ģimenes izbraucienam.",
           "fact1Label": "Brauciens",
-          "fact1": "aptuveni 40-60 min ar auto",
+          "fact1": "aptuveni 26 km, 40-60 min ar auto",
           "fact2Label": "Piemērots",
           "fact2": "Ģimenēm, bērniem un ūdens atrakciju cienītājiem"
         }
@@ -1062,7 +1094,7 @@
         }
       ],
       "timeNote": "Norādītie brauciena laiki ir aptuveni un attiecas uz braucienu ar automašīnu no apartamentiem Strążyska 4A, neņemot vērā lielus satiksmes sastrēgumus.",
-      "conditionsNote": "Pirms izbraukšanas pārbaudiet aktuālo darba laiku, biļešu cenas un baseinu un atrakciju pieejamību.",
+      "conditionsNote": "Darba laiks un cenas pārbaudītas 2026. gada 28. decembrī; cenas attiecas uz ziemas sezonu līdz 2027. gada 28. februārim. Svētku dienās darba laiks var atšķirties, tāpēc pirms izbraukšanas pārbaudiet aktuālo informāciju.",
       "moreGuides": "Vairāk mūsu ceļvedī",
       "stayHeading": "Jūsu apartamenti netālu no termālajiem baseiniem",
       "stayText": "Pēc relaksējošas dienas atgriezieties klusumā un mierā Tatru pakājē. Izvēlieties sev piemērotus apartamentus un izbaudiet atpūtu Zakopanē.",

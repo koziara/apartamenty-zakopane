@@ -10,6 +10,9 @@ import Footer from '../footer/Footer';
 import Documentations from '../documentations/Documentations';
 import { toIso } from '../header/Header';
 import { loadBookingWidget } from './bookingWidget';
+import { createGroupBooking, PLACE_ID, readDates, readStay } from './groupBooking';
+import type { People, Stay } from './groupBooking';
+import { rememberOpenedRoom, roomName, translateWidget } from './widgetTexts';
 import { widgetTheme, WIDGET_THEME_ID } from './widgetTheme';
 import './reservation.css';
 
@@ -43,9 +46,6 @@ const formatMoney = ({ t, intl }: I18n, value: number) => t('common.price', {
 
 // stops "e-mailem" breaking at its hyphen and "+48 607 601 471" breaking between its groups
 const keepTogether = (text: string) => text.replace(/e-mail/gi, m => m.replace('-', '‑')).replace(/\+\d+(?: \d+)+/g, m => m.replace(/ /g, ' '));
-
-// Sohis's room name without its internal number and rate name: "Apartament Niebieski (8) - Nocleg" -> "Apartament Niebieski"
-const roomName = (title: string) => title.replace(/\s*\(\d+\).*$/s, '').trim();
 
 // changes an element's own text by editing Sohis's text node in place, so Sohis can still update it later
 const setText = (el: Element | null | undefined, text: string) => {
@@ -122,12 +122,12 @@ const decorateCards = (root: ShadowRoot, { t, tp }: I18n) => {
 };
 
 // phones: "pt., 4 gru – nd., 6 gru" instead of the cut-off "piątek, 4.12.2026 - niedziel…"; without two readable dates Sohis's text stays
-const decorateDates = (root: ShadowRoot, { intl }: I18n) => {
+const decorateDates = (root: ShadowRoot, { intl, lang }: I18n) => {
   const span = root.querySelector<HTMLElement>('#sohis-booking-header .dropdown:not(.filter-person-dropdown) > .dropdown-toggle span');
   if (!span) return;
-  const dates = Array.from(span.textContent?.matchAll(/(\d{1,2})\.(\d{1,2})\.(\d{4})/g) ?? [], ([, d, m, y]) => new Date(Number(y), Number(m) - 1, Number(d)));
-  const short = (date: Date) => date.toLocaleDateString(intl, { weekday: 'short', day: 'numeric', month: 'short' });
-  const text = dates.length === 2 ? `${short(dates[0])} – ${short(dates[1])}` : null;
+  const stay = readStay(span.textContent ?? '', lang);
+  const short = (iso: string) => new Date(`${iso}T00:00:00`).toLocaleDateString(intl, { weekday: 'short', day: 'numeric', month: 'short' });
+  const text = stay && `${short(stay.from)} – ${short(stay.to)}`;
   setVar(span, '--short-dates', text);
   if (text) span.dataset.shortDates = 'true'; else delete span.dataset.shortDates;
 };
@@ -135,10 +135,10 @@ const decorateDates = (root: ShadowRoot, { intl }: I18n) => {
 // step 2: the summary names what is booked ("Apartament Turkusowy · 4 gru - 6 gru · 2 noce"), hides breakdown rows that only repeat the total or are 0.00, and hints what to write in the notes;
 // it also swaps Sohis's shop and hotel wording for the site's, shows amounts as "650 zł" and repeats the step 1 discount under the total
 const decorateCart = (root: ShadowRoot, i18n: I18n) => {
-  const { t, tp, intl } = i18n;
+  const { t, tp, intl, lang } = i18n;
   const toDate = (text?: string | null) => {
-    const [, day, month, year] = text?.match(/(\d{1,2})\.(\d{1,2})\.(\d{4})/) ?? [];
-    return day ? new Date(Number(year), Number(month) - 1, Number(day)) : null;
+    const [iso] = readDates(text ?? '', lang);
+    return iso ? new Date(`${iso}T00:00:00`) : null;
   };
   const short = (date: Date) => date.toLocaleDateString(intl, { day: 'numeric', month: 'short' });
   const items = Array.from(root.querySelectorAll('.card-cart .col-12 > .card'));
@@ -208,12 +208,32 @@ const decorateCart = (root: ShadowRoot, i18n: I18n) => {
     root.querySelector('.site-pay-note')?.remove();
     const box = document.createElement('div');
     box.className = 'site-pay-note';
-    box.append(document.createElement('strong'), document.createElement('span'));
+    // the tick, "nothing to pay now" and under it a quiet line with the cancellation date
+    box.innerHTML = `<i>${svg('<polyline points="20 6 9 17 4 12"/>')}</i><div><strong></strong><span></span></div>`
+      + `<small class="site-pay-cancel">${svg('<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>')}<span></span></small>`;
     anchor.after(box);
   }
-  const [title, text] = Array.from(anchor?.nextElementSibling?.children ?? []);
+  const note = anchor?.nextElementSibling;
+  const title = note?.querySelector<HTMLElement>(':scope > div > strong');
+  const text = note?.querySelector<HTMLElement>(':scope > div > span');
+  const cancelRow = note?.querySelector<HTMLElement>('.site-pay-cancel');
+  const cancel = cancelRow?.querySelector('span');
   if (title && title.textContent !== t('reservation.payLaterTitle')) title.textContent = t('reservation.payLaterTitle');
   if (text && text.textContent !== keepTogether(t('reservation.payLaterNote'))) text.textContent = keepTogether(t('reservation.payLaterNote'));
+  // free cancellation ends 7 days before the earliest arrival; once that day has passed the guest is told it no longer applies
+  const arrivals = items.map(item => toDate(item.querySelector('p:has(> ion-icon[name="enter-outline"])')?.textContent)).filter((d): d is Date => !!d);
+  const deadline = arrivals.length ? new Date(Math.min(...arrivals.map(d => d.getTime()))) : null;
+  deadline?.setDate(deadline.getDate() - 7);
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const late = !!deadline && deadline < today;
+  // some languages end the date itself with a full stop
+  const cancelText = !deadline ? '' : late ? t('reservation.lateCancellation') : t('reservation.freeCancellation', { date: deadline.toLocaleDateString(intl, { day: 'numeric', month: 'long' }) }).replace(/\.\.$/, '.');
+  if (cancel && cancelRow) {
+    if (cancel.textContent !== cancelText) cancel.textContent = cancelText;
+    if (cancelRow.hidden !== !cancelText) cancelRow.hidden = !cancelText;
+    if (cancelRow.dataset.late !== String(late)) cancelRow.dataset.late = String(late);
+  }
   // one clear message per field instead of Sohis's generic "Wartość wymagana"
   const errors = [
     ['name', 'errName'], ['surname', 'errSurname'], ['phone', 'errPhone'], ['email', 'errEmail'],
@@ -222,6 +242,15 @@ const decorateCart = (root: ShadowRoot, i18n: I18n) => {
   ] as const;
   errors.forEach(([field, key]) => root.querySelectorAll(`form [name="${field}"] ~ .invalid-feedback`).forEach(el => setText(el, t(`reservation.${key}`))));
   root.querySelectorAll('.form-check:has(> [id^="consent-"]) > .invalid-feedback').forEach(el => setText(el, t('reservation.errConsent')));
+  // the right phone keyboard and the browser's own suggestions for the guest's details
+  const autofill = { name: 'given-name', surname: 'family-name', phone: 'tel-national', email: 'email' };
+  Object.entries(autofill).forEach(([field, value]) => {
+    const input = root.querySelector<HTMLInputElement>(`form:has(#inputName) input[name="${field}"]`);
+    if (!input || input.autocomplete === value) return;
+    input.autocomplete = value;
+    if (field === 'phone') input.inputMode = 'tel';
+    if (field === 'email') input.inputMode = 'email';
+  });
   const notes = root.querySelector<HTMLTextAreaElement>('#inputComments');
   const hint = t('reservation.commentsHint');
   if (notes && notes.placeholder !== hint) notes.placeholder = hint;
@@ -322,6 +351,7 @@ const addGuestSteppers = (root: ShadowRoot) => {
     input.before(minus);
     input.after(stepControl(1, '+'));
     if (Number(input.value) < min) input.value = String(min);
+    input.addEventListener('input', refresh);
     refresh();
     // typing is turned off only once both buttons are in place
     input.readOnly = true;
@@ -353,6 +383,28 @@ const Reservation = () => {
     params.delete('id_room');
     setSearchParams(params);
   };
+  // dates changed in the widget go to the address, so a refresh or coming back keeps them
+  const keepStay = useRef((_stay: Stay) => {});
+  keepStay.current = ({ from, to }) => {
+    if (searchParams.get('dateFrom') === from && searchParams.get('dateTo') === to) return;
+    const params = new URLSearchParams(searchParams);
+    params.set('dateFrom', from);
+    params.set('dateTo', to);
+    setSearchParams(params, { replace: true });
+  };
+  // restarts the widget for the dates now shown and the same guests
+  const [restarts, setRestarts] = useState(0);
+  const carriedGroup = useRef<People | null>(null);
+  const restartForGroup = useRef((_people: People, _stay: Stay, _keepRoom: boolean) => {});
+  restartForGroup.current = (people, stay, keepRoom) => {
+    const params = new URLSearchParams(searchParams);
+    if (!keepRoom) params.delete('id_room');
+    params.set('dateFrom', stay.from);
+    params.set('dateTo', stay.to);
+    carriedGroup.current = people;
+    setSearchParams(params);
+    if (!roomId || keepRoom) setRestarts(count => count + 1);
+  };
   const [helpInWidget, setHelpInWidget] = useState(false);
   useEffect(loadBookingWidget, []);
   // without dates the widget offers tonight, when minimum stays hide most apartments, so start from next weekend
@@ -368,12 +420,13 @@ const Reservation = () => {
   useEffect(() => {
     const widget = widgetRef.current;
     let observer: MutationObserver | undefined;
+    let groupBooking: ReturnType<typeof createGroupBooking> | undefined;
     setWidgetReady(false);
     setWidgetFailed(false);
     setHelpInWidget(false);
     customElements.whenDefined('sohis-booking').then(() => {
       const root = widget?.shadowRoot;
-      if (!root || root.getElementById(WIDGET_THEME_ID)) return;
+      if (!widget || !root || root.getElementById(WIDGET_THEME_ID)) return;
       const style = document.createElement('style');
       style.id = WIDGET_THEME_ID;
       style.textContent = widgetTheme;
@@ -382,19 +435,27 @@ const Reservation = () => {
       const run = (name: string, change: () => void) => {
         try { change(); } catch (error) { console.warn(`Booking widget: "${name}" skipped`, error); }
       };
+      const group = createGroupBooking(root, widget, () => text.current, {
+        lang, initial: carriedGroup.current, roomId: Number(roomId) || null, restart: (...args) => restartForGroup.current(...args), onStay: stay => keepStay.current(stay), formatMoney,
+      });
+      carriedGroup.current = null;
+      groupBooking = group;
+      root.addEventListener('click', rememberOpenedRoom, true);
       observer = new MutationObserver(() => {
         // ready once Sohis shows anything, so a renamed element never leaves the placeholder over a working widget
         if (root.getElementById('sohis-booking-header') || Array.from(root.children).some(el => el.tagName !== 'STYLE' && el.textContent?.trim())) setWidgetReady(true);
         run('prices', () => decoratePrices(root, text.current));
         run('cards', () => decorateCards(root, text.current));
+        run('texts', () => translateWidget(root, text.current));
         run('dates', () => decorateDates(root, text.current));
         run('cart', () => decorateCart(root, text.current));
         run('thanks', () => decorateThanks(root, text.current));
+        run('group', group.tick);
         run('guests', () => addGuestSteppers(root));
         // opened for one apartment: a bar above the results brings back the full list
         run('show all', () => {
           const results = root.querySelector('.text-center.mt-5');
-          if (!roomId || !results || results.previousElementSibling?.classList.contains('site-show-all')) return;
+          if (!roomId || !results || root.querySelector('.site-show-all')) return;
           const params = new URLSearchParams(window.location.search);
           params.delete('id_room');
           const bar = document.createElement('div');
@@ -446,16 +507,17 @@ const Reservation = () => {
           tab.click();
         });
       });
-      observer.observe(root, { childList: true, characterData: true, subtree: true });
+      // aria-expanded tells when the calendar closes
+      observer.observe(root, { childList: true, characterData: true, subtree: true, attributeFilter: ['aria-expanded'] });
     });
-    return () => observer?.disconnect();
-  }, [lang, hasDates, roomId]);
+    return () => { observer?.disconnect(); groupBooking?.stop(); };
+  }, [lang, hasDates, roomId, restarts]);
   // Sohis down, blocked by an ad-blocker or a slow connection: stop showing the loading placeholder forever
   useEffect(() => {
     if (widgetReady || !hasDates) return;
     const timer = setTimeout(() => setWidgetFailed(true), WIDGET_TIMEOUT_MS);
     return () => clearTimeout(timer);
-  }, [widgetReady, hasDates, lang, roomId]);
+  }, [widgetReady, hasDates, lang, roomId, restarts]);
   useEffect(() => {
     if (openDocument === 'none') return;
     documentPanel.current?.focus();
@@ -533,7 +595,7 @@ const Reservation = () => {
         )}
         {/* texts the widget theme shows in place of Sohis's own (guest picker heading, search bar labels) */}
         {/* the widget reads id_room only when it starts, so it restarts when the filter is removed */}
-        {hasDates && <sohis-booking ref={widgetRef} key={`${lang}-${roomId ?? 'all'}`} id-place="690" lang={lang} sort="asc" className="reservation-page__widget"
+        {hasDates && <sohis-booking ref={widgetRef} key={`${lang}-${roomId ?? 'all'}-${restarts}`} id-place={PLACE_ID} lang={lang} sort="asc" className="reservation-page__widget"
           style={{
             '--guests-title': JSON.stringify(t('reservation.guestsTitle')),
             '--dates-label': JSON.stringify(t('reservation.datesLabel')),

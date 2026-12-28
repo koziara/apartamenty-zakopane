@@ -14,6 +14,7 @@ import PageMeta, { SITE_URL } from '../../seo/PageMeta';
 import { apartmentJsonLd } from '../../seo/structuredData';
 import ApartmentDescription from './ApartmentDescription';
 import ApartmentEquipment from './ApartmentEquipment';
+import ApartmentLinks from '../apartmentLinks/ApartmentLinks';
 import whenIdle from '../../elements/whenIdle';
 import { preloadBookingWidget } from '../reservation/bookingWidget';
 import 'react-image-gallery/styles/css/image-gallery.css';
@@ -190,6 +191,9 @@ useEffect(() => {
             </section>
           </div>
         </section>
+        <div className='apartment-more'>
+          <ApartmentLinks heading={t('details.otherApartments')} excludeId={apartment.apartmentId} />
+        </div>
         <Footer visible={true}/>
       </div>
     )

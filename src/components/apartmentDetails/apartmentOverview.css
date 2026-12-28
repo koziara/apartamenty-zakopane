@@ -155,3 +155,6 @@
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+/* same background as the overview above it */
+.apartment-more { background: #faf8f3; }

@@ -174,6 +174,8 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 .alert-danger { padding: 24px 28px !important; background-color: #faf6f0 !important; border: 1px solid #e4dace !important; border-left: 4px solid #9a6d35 !important; border-radius: 12px; color: #5f574d !important; }
 .alert-danger .alert-heading { margin-bottom: 6px; font-family: 'Lora', serif; font-size: 20px; font-weight: 500; color: #332d25; }
 .alert-danger .alert-heading * { color: #9a6d35; }
+.alert-danger:has(> .site-min-stay) > :not(.site-min-stay) { display: none; }
+.site-min-stay p { margin: 0; }
 /* step 3: the "thank you" box in a soft sage green that sits with the site's warm colours instead of Bootstrap green */
 .alert-success { padding: 28px 32px !important; background: linear-gradient(135deg, #f3f7f1 0%, #fbfaf6 100%) !important; border: 1px solid #d5e2d1 !important; border-radius: 16px; box-shadow: 0 6px 20px rgba(51, 45, 37, 0.05); color: #4f5a4c !important; font-size: 16px; line-height: 1.6; text-align: center; }
 .alert-success .alert-heading { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 8px; font-family: 'Lora', serif; font-size: 26px; font-weight: 500; color: #2f4630; }
@@ -191,6 +193,57 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 .site-show-all a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 10px; background: #9a6d35; color: #fff9ef; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 12px rgba(154, 109, 53, 0.25); transition: background-color .2s; }
 .site-show-all a:hover { background: #805a32; color: #fff9ef; }
 @media (max-width: 600px) { .site-show-all a { flex: 1 1 100%; justify-content: center; } }
+
+/* a group too big for one apartment: a ready-made set drawn by the page instead of Sohis's list, sorting and cart */
+:host([data-group="full"]) .alert-danger, :host([data-group="cart"]) .toast-success { display: none; }
+:host(:is([data-group="busy"], [data-group="set"], [data-group="adding"], [data-group="done"])) :is(.text-center.mt-5, .alert-danger, .bg-cart-bar, .toast-container, .row:has(> .col-md-6 #sorting-options-dropdown-component), #sohis-booking-header .row:has(.nav-item) > .col-md-4) { display: none !important; }
+.site-set { margin-top: 24px; background: #fff; border: 1px solid #e4dace; border-radius: 16px; box-shadow: 0 8px 24px rgba(51, 45, 37, 0.06); color: #332d25; text-align: start; }
+.site-set__head { padding: 24px 28px; }
+.site-set__head h2 { margin: 0; font-family: 'Lora', serif; font-size: 24px; font-weight: 500; line-height: 1.3; }
+.site-set__head p { margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: #5f574d; }
+.site-set__head p:empty { display: none; }
+.site-set__rows { margin: 0; padding: 0; list-style: none; }
+.site-set__row { display: grid; grid-template-columns: 148px 1fr auto; gap: 0 20px; align-items: center; padding: 18px 28px; border-top: 1px solid #efe7dc; }
+.site-set__photo { display: block; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 12px; background: #f1e7d8; }
+.site-set__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.site-set__info { min-width: 0; }
+.site-set__info > strong { display: block; font-family: 'Lora', serif; font-size: 20px; font-weight: 500; line-height: 1.3; }
+.site-set__info > span { display: block; margin-top: 4px; font-size: 15px; color: #5f574d; }
+.site-set__links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 4px; }
+.site-set__links a, .site-set__change { display: inline-flex; align-items: center; min-height: 36px; padding: 0; border: 0; background: none; color: #805a32; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.site-set__links a:hover, .site-set__change:hover { color: #332d25; }
+.site-set__price { font-size: 18px; font-weight: 600; text-align: end; white-space: nowrap; }
+.site-set__price small { display: block; margin-top: 2px; font-size: 13px; font-weight: 500; color: #3f7a4a; }
+.site-set__options { grid-column: 1 / -1; display: grid; gap: 8px; margin-top: 16px; }
+.site-set__option { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 10px 16px; border: 1px solid #e4dace; border-radius: 12px; background: #faf8f3; color: #332d25; text-align: start; cursor: pointer; }
+.site-set__option:hover { border-color: #9a6d35; background: #f8f2e9; }
+.site-set__option strong { display: block; font-size: 15px; font-weight: 600; }
+.site-set__option small { font-size: 13px; color: #756c60; }
+.site-set__option b { font-size: 15px; font-weight: 600; white-space: nowrap; }
+.site-set__links a:focus-visible, .site-set__change:focus-visible, .site-set__option:focus-visible { outline: 2px solid #9a6d35; outline-offset: 2px; }
+.site-set__foot { position: sticky; bottom: 0; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 18px 28px; border-top: 1px solid #e3cfae; border-radius: 0 0 15px 15px; background: #f6ecdc; }
+.site-set__sum { display: grid; font-size: 14px; color: #5f574d; }
+.site-set__sum strong { font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; color: #332d25; }
+.site-set__sum small { font-size: 14px; }
+.site-set__before { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.site-set__before em { padding: 2px 8px; border-radius: 8px; background: #fff9ef; color: #805a32; font-size: 13px; font-style: normal; font-weight: 600; }
+.site-set__before s { color: #756c60; }
+.site-set__actions { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.site-set__actions .btn { min-height: 52px; padding: 0 28px; font-size: 16px; }
+@media (max-width: 767px) {
+  .site-set__head { padding: 20px; }
+  .site-set__head h2 { font-size: 21px; }
+  .site-set__row { grid-template-columns: 88px 1fr; gap: 0 14px; align-items: start; padding: 16px 20px; }
+  .site-set__photo { grid-row: 1 / span 2; }
+  .site-set__info > strong { font-size: 17px; }
+  .site-set__price { grid-column: 2; margin-top: 4px; font-size: 17px; text-align: start; }
+  .site-set__foot { padding: 12px 20px 16px; box-shadow: 0 -8px 24px rgba(51, 45, 37, 0.08); }
+  .site-set__sum strong { font-size: 24px; }
+  .site-set__actions { flex: 1 1 100%; align-items: stretch; }
+  .site-set__actions .site-set__change { justify-content: center; }
+}
+#sohis-booking-header .filter-person-dropdown > .dropdown-toggle span[data-group] { font-size: 0; }
+#sohis-booking-header .filter-person-dropdown > .dropdown-toggle span[data-group]::after { content: attr(data-group); display: block; font-size: 16px; }
 .site-thanks-home .btn { padding: 14px 32px; font-size: 16px; }
 @media (max-width: 575px) { .alert-success .site-thanks-contact__actions { width: 100%; } .alert-success .site-thanks-contact__actions a { flex: 1 1 100%; justify-content: center; } }
 .text-center.mt-5 > h4 { margin: 40px 0 20px !important; font-family: 'Lora', serif; font-size: 22px; font-weight: 500 !important; color: #332d25 !important; }
@@ -297,9 +350,13 @@ footer.pt-3 .row > .col-lg-4:nth-child(2) { flex: 0 0 100%; max-width: 100%; }
 .btn-action .btn-text::first-letter { text-transform: uppercase; }
 /* the page writes this label already cased ("Potwierdzam rezerwację"), with "Teraz nic nie płacisz…" under it */
 .cart-sidebar .btn-action .btn-text { text-transform: none; }
-.site-pay-note { display: grid; grid-template-columns: 24px 1fr; column-gap: 10px; margin-top: 14px; padding: 12px 14px; border: 1px solid #dde7d8; border-radius: 12px; background: #f3f7f0; font-size: 13px; line-height: 1.5; color: #5f574d; }
-.site-pay-note::before { content: "✓"; grid-row: span 2; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #3f7a4a; color: #fff; font-size: 13px; font-weight: 700; }
-.site-pay-note strong { font-size: 14px; font-weight: 600; color: #2f5d38; }
+.site-pay-note { display: grid; grid-template-columns: 26px 1fr; column-gap: 12px; margin-top: 14px; padding: 14px 16px; border: 1px solid #e3ebdd; border-radius: 12px; background: #f5f8f2; font-size: 13px; line-height: 1.45; color: #5f574d; }
+.site-pay-note > i { display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: #3f7a4a; color: #fff; }
+.site-pay-note > i svg { width: 14px; height: 14px; stroke-width: 2.6; }
+.site-pay-note strong { display: block; margin-top: 2px; font-size: 14px; font-weight: 600; color: #2f5d38; }
+.site-pay-cancel { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #dde7d8; font-size: 13px; font-weight: 500; color: #3f6b45; }
+.site-pay-cancel[hidden] { display: none; }
+.site-pay-cancel svg { flex: none; width: 14px; height: 14px; margin-top: 2px; stroke-width: 2.2; }
 
 /* step 2: the map and Sohis's own help box are hidden (the page has a help card) */
 .row:has(> .col-lg-6 > iframe) > .col-lg-6:has(> iframe) { display: none; }

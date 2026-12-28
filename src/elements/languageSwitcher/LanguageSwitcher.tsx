@@ -1,9 +1,12 @@
-import { useEffect, useId, useRef, useState } from 'react';
+import { MouseEvent, useEffect, useId, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { Lang, languages, useI18n } from '../../i18n';
+import { localizePath } from '../../i18n/routing';
 import './languageSwitcher.css';
 
 const LanguageSwitcher = () => {
   const { lang, setLang, t } = useI18n();
+  const { pathname, search, hash } = useLocation();
   const [open, setOpen] = useState(false);
   const container = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -29,7 +32,10 @@ const LanguageSwitcher = () => {
     };
   }, [open]);
 
-  const choose = (code: Lang) => {
+  const choose = (event: MouseEvent, code: Lang) => {
+    // let the browser handle "open in a new tab"
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
     setLang(code);
     setOpen(false);
     trigger.current?.focus();
@@ -50,23 +56,23 @@ const LanguageSwitcher = () => {
       >
         <span aria-hidden='true'>{languages[lang].flag}</span>
       </button>
-      {open && (
-        <div className='language-switcher__panel' id={panelId} role='group' aria-label={t('language.label')} dir='ltr'>
-          {(Object.keys(languages) as Lang[]).map(code => (
-            <button
-              key={code}
-              type='button'
-              lang={code}
-              title={languages[code].name}
-              aria-label={languages[code].name}
-              aria-pressed={code === lang}
-              onClick={() => choose(code)}
-            >
-              <span aria-hidden='true'>{languages[code].flag}</span>
-            </button>
-          ))}
-        </div>
-      )}
+      {/* always rendered, so search engines can follow the links to every language */}
+      <div className='language-switcher__panel' id={panelId} role='group' aria-label={t('language.label')} dir='ltr' hidden={!open}>
+        {(Object.keys(languages) as Lang[]).map(code => (
+          <Link
+            key={code}
+            to={localizePath(pathname, code) + search + hash}
+            lang={code}
+            hrefLang={code}
+            title={languages[code].name}
+            aria-label={languages[code].name}
+            aria-current={code === lang ? 'true' : undefined}
+            onClick={event => choose(event, code)}
+          >
+            <span aria-hidden='true'>{languages[code].flag}</span>
+          </Link>
+        ))}
+      </div>
     </div>
   );
 };
